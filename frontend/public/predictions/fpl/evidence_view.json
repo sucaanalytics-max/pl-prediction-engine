@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T18:31:16.350584Z",
+  "generated_at": "2026-11-29T05:16:30.246819Z",
   "gameweek": 13,
   "players": [
     {
@@ -196,6 +196,76 @@
       "needs_attention": false
     },
     {
+      "element_id": 108,
+      "player_name": "Wilson",
+      "club": "Brentford",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "tier_precedence",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "6b0352bf508bc0f8",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-11-28T16:30:05.448452Z",
+              "observed_at": "2026-11-28T18:31:43.342111Z",
+              "quote": "Ankle injury - 75% chance of playing",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "3506d155b33083b2",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-11-28T16:30:05.448452Z",
+              "observed_at": "2026-11-28T18:31:43.342111Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "6dcee22e73cbe086",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-11-28T16:30:05.448452Z",
+              "observed_at": "2026-11-28T18:31:43.342111Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 1,
+      "needs_attention": false
+    },
+    {
       "element_id": 126,
       "player_name": "O'Riley",
       "club": "Brighton",
@@ -356,6 +426,87 @@
       "needs_attention": false
     },
     {
+      "element_id": 330,
+      "player_name": "Bogle",
+      "club": "Leeds",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 0,
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "b8192a48fcfcfdf7",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 0,
+              "claimed_at": "2026-11-28T16:30:05.673310Z",
+              "observed_at": "2026-11-28T18:31:43.342111Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "s",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "64b251cb3debc445",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "s",
+              "claimed_at": "2026-11-28T16:30:05.673310Z",
+              "observed_at": "2026-11-28T18:31:43.342111Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "unavailable_until",
+          "resolved_value": "2026-12-05",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "8060f3c207d21d21",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "unavailable_until",
+              "value": "2026-12-05",
+              "claimed_at": "2026-11-28T16:30:05.673310Z",
+              "observed_at": "2026-11-28T18:31:43.342111Z",
+              "quote": "Suspended until 5 Dec",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
+    },
+    {
       "element_id": 520,
       "player_name": "Bergvall",
       "club": "Spurs",
@@ -414,10 +565,10 @@
     }
   ],
   "counts": {
-    "n_claims": 79,
-    "n_players_with_claims": 13,
-    "n_players_shown": 6,
+    "n_claims": 131,
+    "n_players_with_claims": 28,
+    "n_players_shown": 8,
     "n_escalations": 0,
-    "n_players_resolved": 9
+    "n_players_resolved": 14
   }
 }
