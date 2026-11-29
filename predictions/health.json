@@ -1,7 +1,7 @@
 {
-  "validated_at": "2026-11-22T17:44:46.022918+00:00",
+  "validated_at": "2026-11-29T18:39:23.802453+00:00",
   "artifact_contract": "valid",
-  "prediction_age_hours": 3.9837944527777776,
+  "prediction_age_hours": 3.936867703888889,
   "ledger_integrity": {
     "gw01": "verified",
     "gw03": "verified",
@@ -12,11 +12,12 @@
     "gw08": "verified",
     "gw09": "verified",
     "gw10": "verified",
-    "gw11": "verified"
+    "gw11": "verified",
+    "gw12": "verified"
   },
   "ledger_integrity_ok": true,
   "missing_seals": {
-    "expected_through": 10,
+    "expected_through": 11,
     "sealed": [
       1,
       3,
@@ -27,7 +28,8 @@
       8,
       9,
       10,
-      11
+      11,
+      12
     ],
     "missing": [
       2
@@ -35,27 +37,27 @@
     "note": "A gameweek below the current one with no sealed forecast is permanently unscoreable. A seal is only meaningful if it provably predated the deadline, so this is never repaired by writing one now."
   },
   "eval_targets": {
-    "n_evaluated_matches": 100,
+    "n_evaluated_matches": 110,
     "backtest_min_matches": 100,
     "assessable": true,
     "brier": {
-      "actual": 0.228331,
+      "actual": 0.232793,
       "target": 0.22,
       "meets_target": false
     },
     "log_loss": {
-      "actual": 0.649301,
+      "actual": 0.658414,
       "target": 1.0,
       "meets_target": true
     },
     "calibration_error": {
-      "actual": 0.077296,
+      "actual": 0.052679,
       "target": 0.05,
       "meets_target": false
     },
     "all_targets_met": false
   },
-  "last_updated": "2026-11-29T14:43:16.905065Z",
+  "last_updated": "2026-11-29T14:43:10.927960Z",
   "gameweek": 12,
   "n_predictions": 1,
   "status": "healthy",
