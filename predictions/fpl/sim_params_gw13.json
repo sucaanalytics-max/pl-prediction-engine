@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "season": "2627",
+  "gameweek": 13,
+  "generated_at": "2026-11-30T17:39:45.587443Z",
+  "seed_entropy": 3331028901,
+  "n_draws": 5000,
+  "parameters": {
+    "dixon_coles.promoted_attack_offset": {
+      "value": -0.3,
+      "tier": "F"
+    },
+    "dixon_coles.promoted_defence_offset": {
+      "value": -0.24,
+      "tier": "F"
+    },
+    "dixon_coles.promoted_new_club_shrink": {
+      "value": 0.5,
+      "tier": "C"
+    },
+    "dixon_coles.team_effect_sigma": {
+      "value": 0.3,
+      "tier": "F"
+    },
+    "elo.promoted_start_offset": {
+      "value": -110.0,
+      "tier": "F"
+    },
+    "events.rate_shrinkage_per90": {
+      "value": 450.0,
+      "tier": "F"
+    },
+    "events.recency_half_life_fixtures": {
+      "value": 40.0,
+      "tier": "F"
+    },
+    "market.blend_weight": {
+      "value": 0.55,
+      "tier": "F"
+    },
+    "market.prior_only_weight": {
+      "value": 0.9,
+      "tier": "C"
+    },
+    "minutes.doubtful_default": {
+      "value": 0.75,
+      "tier": "S"
+    },
+    "minutes.fit_now_absence_credit": {
+      "value": 1.0,
+      "tier": "S"
+    },
+    "minutes.h0_start_target_keep": {
+      "value": 1.0,
+      "tier": "C"
+    },
+    "minutes.h0_start_target_min_settled_gw": {
+      "value": 10,
+      "tier": "C"
+    },
+    "minutes.horizon_availability_floor": {
+      "value": 0.8,
+      "tier": "F"
+    },
+    "minutes.horizon_availability_rho": {
+      "value": 0.73,
+      "tier": "F"
+    },
+    "minutes.horizon_start_reversion_cap": {
+      "value": 0.447,
+      "tier": "F"
+    },
+    "minutes.horizon_start_reversion_rho": {
+      "value": 0.541,
+      "tier": "F"
+    },
+    "minutes.horizon_start_target_half_life": {
+      "value": 12.0,
+      "tier": "S"
+    },
+    "minutes.horizon_start_target_rho": {
+      "value": 0.8,
+      "tier": "S"
+    },
+    "minutes.impairment_persistence_graded": {
+      "value": 0.45,
+      "tier": "S"
+    },
+    "minutes.impairment_persistence_open": {
+      "value": 0.85,
+      "tier": "S"
+    },
+    "minutes.injured_default": {
+      "value": 0.1,
+      "tier": "S"
+    },
+    "minutes.injury_exit_p60_strength": {
+      "value": 1.0,
+      "tier": "S"
+    },
+    "minutes.minutes_shrinkage": {
+      "value": 2.0,
+      "tier": "F"
+    },
+    "minutes.news_staleness_days": {
+      "value": 21.0,
+      "tier": "C"
+    },
+    "minutes.p60_shrinkage": {
+      "value": 0.25,
+      "tier": "F"
+    },
+    "minutes.recency_half_life_fixtures": {
+      "value": 1.5,
+      "tier": "F"
+    },
+    "minutes.return_ramp_floor": {
+      "value": 0.6,
+      "tier": "S"
+    },
+    "minutes.return_ramp_weeks": {
+      "value": 2.0,
+      "tier": "S"
+    },
+    "minutes.start_shrinkage": {
+      "value": 0.25,
+      "tier": "F"
+    },
+    "minutes.substitutes_per_fixture": {
+      "value": 4.14,
+      "tier": "F"
+    },
+    "minutes.unavailable_fixture_retention": {
+      "value": 1.0,
+      "tier": "S"
+    },
+    "simulation.value_path_seed": {
+      "value": 20261025,
+      "tier": "C"
+    },
+    "xgboost.holdout_fraction": {
+      "value": 0.15,
+      "tier": "C"
+    },
+    "xgboost.holdout_min_rows": {
+      "value": 190,
+      "tier": "C"
+    },
+    "xgboost.refit_on_all_rows": {
+      "value": 1.0,
+      "tier": "C"
+    }
+  },
+  "fixtures": [
+    {
+      "match_id": "125",
+      "gameweek": 13,
+      "home_team": "Coventry City",
+      "away_team": "Ipswich",
+      "lambda_home": 1.686654,
+      "mu_away": 1.398309,
+      "rate_source": "market_blend"
+    },
+    {
+      "match_id": "124",
+      "gameweek": 13,
+      "home_team": "Chelsea",
+      "away_team": "Crystal Palace",
+      "lambda_home": 2.159554,
+      "mu_away": 1.185546,
+      "rate_source": "market_blend"
+    },
+    {
+      "match_id": "126",
+      "gameweek": 13,
+      "home_team": "Hull City",
+      "away_team": "Nott'm Forest",
+      "lambda_home": 1.168659,
+      "mu_away": 1.3459,
+      "rate_source": "market_blend"
+    },
+    {
+      "match_id": "127",
+      "gameweek": 13,
+      "home_team": "Liverpool",
+      "away_team": "Sunderland",
+      "lambda_home": 2.032618,
+      "mu_away": 0.863824,
+      "rate_source": "market_blend"
+    },
+    {
+      "match_id": "128",
+      "gameweek": 13,
+      "home_team": "Man City",
+      "away_team": "Leeds",
+      "lambda_home": 1.882887,
+      "mu_away": 1.05703,
+      "rate_source": "market_blend"
+    },
+    {
+      "match_id": "121",
+      "gameweek": 13,
+      "home_team": "Aston Villa",
+      "away_team": "Everton",
+      "lambda_home": 1.622747,
+      "mu_away": 1.152611,
+      "rate_source": "market_blend"
+    },
+    {
+      "match_id": "122",
+      "gameweek": 13,
+      "home_team": "Bournemouth",
+      "away_team": "Brighton",
+      "lambda_home": 1.547253,
+      "mu_away": 1.332768,
+      "rate_source": "market_blend"
+    },
+    {
+      "match_id": "123",
+      "gameweek": 13,
+      "home_team": "Brentford",
+      "away_team": "Arsenal",
+      "lambda_home": 1.15952,
+      "mu_away": 1.547044,
+      "rate_source": "market_blend"
+    },
+    {
+      "match_id": "129",
+      "gameweek": 13,
+      "home_team": "Newcastle",
+      "away_team": "Man United",
+      "lambda_home": 1.809558,
+      "mu_away": 1.486304,
+      "rate_source": "market_blend"
+    },
+    {
+      "match_id": "130",
+      "gameweek": 13,
+      "home_team": "Tottenham",
+      "away_team": "Fulham",
+      "lambda_home": 1.579054,
+      "mu_away": 1.046126,
+      "rate_source": "market_blend"
+    }
+  ]
+}
