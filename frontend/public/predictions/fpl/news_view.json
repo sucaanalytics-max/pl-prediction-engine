@@ -1,49 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T10:17:51.069650Z",
-  "n_dropped": 194,
+  "generated_at": "2026-11-30T23:32:19.704713Z",
+  "n_dropped": 188,
   "dropped_by_source": {
-    "bbc_football": 68,
-    "fantasyfootballscout": 4,
-    "hayters": 29,
-    "sky_football": 93
+    "bbc_football": 61,
+    "fantasyfootballscout": 3,
+    "hayters": 33,
+    "sky_football": 91
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 284,
+  "n_articles": 278,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
-    {
-      "digest": "0ec8d016a4c05c02",
-      "headline": "FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start",
-      "summary": "We pick out the biggest FPL talking points from Bournemouth\u2019s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Foot",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-tavernier-evanilson-again-kluivert-ban-kroupi-start",
-      "claimed_at": "2026-11-30T08:30:00Z",
-      "players": [
-        {
-          "element_id": 68,
-          "name": "Tavernier",
-          "club": "BOU",
-          "held": true
-        },
-        {
-          "element_id": 70,
-          "name": "Kluivert",
-          "club": "BOU",
-          "held": false
-        },
-        {
-          "element_id": 78,
-          "name": "Kroupi.Jr",
-          "club": "BOU",
-          "held": false
-        }
-      ],
-      "touches_squad": true
-    },
     {
       "digest": "df9c7189a3c9cb1e",
       "headline": "FPL notes: Manzambi superb, McGinn unlucky + two iffy defences",
@@ -93,6 +63,24 @@
           "element_id": 504,
           "name": "Vuskovic",
           "club": "BHA",
+          "held": false
+        }
+      ],
+      "touches_squad": true
+    },
+    {
+      "digest": "90cf986edfc6c834",
+      "headline": "Brighton beaten again as Newcastle secure big win for Jaissle",
+      "summary": "High-flying Brighton suffered a second successive Premier League defeat as Harvey Barnes' early penalty earned Newcastle a 1-0 success at the Amex Stadium.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/report/559555",
+      "claimed_at": "2026-11-29T16:00:00Z",
+      "players": [
+        {
+          "element_id": 453,
+          "name": "Barnes",
+          "club": "NEW",
           "held": true
         }
       ],
@@ -249,24 +237,6 @@
       "touches_squad": true
     },
     {
-      "digest": "80bccec493fce291",
-      "headline": "Brighton's perfect blend: The duo key to Seagulls' rise",
-      "summary": "It was a painful Sunday afternoon at Hull, but by the time Brighton pair Luka Vuskovic&#160;and Pascal Gross arrived at the beachside restaurant on Tuesday, you got the impression they didn't need too much of the bracing near-frozen sea air to",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13616787/pascal-gross-and-luka-vuskovic-helping-drive-fabian-hurzelers-brighton-and-their-stunning-premier-league-start",
-      "claimed_at": "2026-11-27T10:00:00Z",
-      "players": [
-        {
-          "element_id": 504,
-          "name": "Vuskovic",
-          "club": "BHA",
-          "held": true
-        }
-      ],
-      "touches_squad": true
-    },
-    {
       "digest": "5222bdeeec920a50",
       "headline": "Wirtz v Szoboszlai: Which Liverpool midfielder to buy in FPL?",
       "summary": "Liverpool have hit an excellent run of form with some great fixtures on the horizon The post Wirtz v Szoboszlai: Which Liverpool midfielder to buy in FPL? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fant",
@@ -369,88 +339,562 @@
       "touches_squad": true
     },
     {
-      "digest": "c84e992708a4b0c8",
-      "headline": "Isak scores twice as clinical Liverpool beat Brugge",
-      "summary": "Liverpool defeat Club Brugge in a clinical performance thanks to goals from Alexander Isak and Florian Wirtz, bouncing back after a defeat in their last Champions League match.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg28l0z8mro?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-11-25T22:12:19Z",
-      "players": [
-        {
-          "element_id": 366,
-          "name": "Wirtz",
-          "club": "LIV",
-          "held": true
-        }
-      ],
-      "touches_squad": true
-    },
-    {
-      "digest": "4f1c4c0732d098ad",
-      "headline": "Isak and Wirtz power Liverpool to easy victory at Club Brugge",
-      "summary": "Liverpool recovered from their shock defeat to Fenerbahce in their last Champions League outing to beat Club Brugge 3-0 and improve their chances of a top-eight league phase finish.",
+      "digest": "2ee751077de1a8b2",
+      "headline": "Papers: Palace and Sunderland eye Spurs' Richarlison",
+      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
       "source": "sky_football",
       "tier": 3,
-      "url": "https://www.skysports.com/football/club-brugge-vs-liverpool/report/577679",
-      "claimed_at": "2026-11-25T21:50:00Z",
+      "url": "https://www.skysports.com/football/news/11095/13618590/richarlison-transfer-news-crystal-palace-and-sunderland-eye-january-move-for-spurs-striker",
+      "claimed_at": "2026-11-30T23:00:00Z",
       "players": [
         {
-          "element_id": 366,
-          "name": "Wirtz",
-          "club": "LIV",
-          "held": true
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
     },
     {
-      "digest": "e2a15ce54253180b",
-      "headline": "Leeds latest: Calvert-Lewin on verge of new contract",
+      "digest": "87c058bbca2d91bf",
+      "headline": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+      "summary": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak, plus more.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-11-30T22:31:20Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "d89b88ccecd199af",
+      "headline": "Man City complain about five incidents in draw at Arsenal",
+      "summary": "Manchester City have complained about five separate incidents from their 2-2 draw at Arsenal in a formal letter written to Pro Ref on Monday, Sky Sports News&#160;understands.&#160;",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
+      "claimed_at": "2026-11-30T18:51:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "a34f8705e3f98fc5",
+      "headline": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+      "summary": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-11-30T18:28:53Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "0064a9cf2803b1b5",
+      "headline": "Pochettino: We need to stop being toxic at Man Utd",
+      "summary": "Mauricio Pochettino has called on everyone at Manchester United to \"stop being toxic\".",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality",
+      "claimed_at": "2026-11-30T18:23:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "e704a20eee7b906d",
+      "headline": "Man City contact Pro Ref over five incidents in Arsenal draw",
+      "summary": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-11-30T18:08:40Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "a14c2282bfb633bb",
+      "headline": "Palace latest: Frank reveals Henderson led players-only meeting on problems",
       "summary": null,
       "source": "sky_football",
       "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-11-25T20:10:00Z",
+      "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "claimed_at": "2026-11-30T17:46:00Z",
       "players": [
         {
-          "element_id": 346,
-          "name": "Calvert-Lewin",
-          "club": "LEE",
-          "held": true
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
     },
     {
-      "digest": "c2815937cff3b0cf",
-      "headline": "FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again",
-      "summary": "The Champions League action of Man City and Aston Villa The post FPL notes: Haaland + Jackson quiet, Cherki 90, City defence poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Footba",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/25/fpl-notes-haaland-jackson-quiet-cherki-90-city-defence-poor-again",
-      "claimed_at": "2026-11-25T20:00:00Z",
+      "digest": "41674a91affd139c",
+      "headline": "Pochettino confident new Man Utd signings will arrive in January",
+      "summary": "Mauricio Pochettino says \u201call the options are open\u201d when it comes to Manchester United\u2019s plans for the January transfer window. The United boss confirmed he expects to be heavily involved in discussions over recruitment as the club loo",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/pochettino-confident-new-man-utd-signings-will-arrive-in-january/",
+      "claimed_at": "2026-11-30T17:12:12Z",
       "players": [
         {
-          "element_id": 166,
-          "name": "N.Jackson",
-          "club": "AVL",
-          "held": true
-        },
-        {
-          "element_id": 399,
-          "name": "Cherki",
-          "club": "MCI",
-          "held": false
-        },
-        {
-          "element_id": 411,
-          "name": "Haaland",
-          "club": "MCI",
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
+    },
+    {
+      "digest": "d6a04118e17d4b64",
+      "headline": "Sunderland considering Meunier red card appeal",
+      "summary": "Sunderland are considering appealing Thomas Meunier\u2019s red card, with Regis Le Bris questioning the consistency of refereeing decisions following the defender\u2019s dismissal. Meunier was initially shown a yellow card for a challenge on Tottenham's Omar Marm",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/sunderland-considering-meunier-red-card-appeal/",
+      "claimed_at": "2026-11-30T17:03:04Z",
+      "players": [
+        {
+          "element_id": 401,
+          "name": "Marmoush",
+          "club": "TOT",
+          "held": false
+        },
+        {
+          "element_id": 541,
+          "name": "Meunier",
+          "club": "SUN",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "615a4639cd2f0904",
+      "headline": "Greenwood signs new deal at Man City",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+      "claimed_at": "2026-11-30T17:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "bf8be399a4de6a7d",
+      "headline": "Crystal Palace defender closing in on return in boost for Frank",
+      "summary": "Takehiro Tomiyasu is closing in on a return to action for Crystal Palace, boss Thomas Frank says. The Japan international has been sidelined since late September through injury but has now returned to first-team training. Palace boss Th",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/crystal-palace-defender-closing-in-on-return-in-boost-for-frank/",
+      "claimed_at": "2026-11-30T16:57:13Z",
+      "players": [
+        {
+          "element_id": 577,
+          "name": "Tomiyasu",
+          "club": "CRY",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "50d667d4729166e3",
+      "headline": "Why Manchester City\u2019s Premier League stumble made weekend football unmissable across Europe",
+      "summary": "Manchester City rarely make a weekend feel messy. That was the shock. Their dropped points in the Premier League did more than dent a title chase; they changed the mood of the whole weekend. Neutral fans kept",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/why-manchester-citys-premier-league-stumble-made-weekend-football-unmissable-across-europe/",
+      "claimed_at": "2026-11-30T16:34:29Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "8a8f0d6b6efc45ca",
+      "headline": "Why Chelsea are backing Alonso despite another difficult run",
+      "summary": "Xabi Alonso's start at Chelsea has drawn comparisons to predecessor Liam Rosenior, but despite some concerns over performances and tactics, the club's hierarchy remain firmly behind their manager.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-11-30T16:33:34Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "b9e1ec43bb836388",
+      "headline": "Who Will Be the Next Premier League Manager to Be Sacked?",
+      "summary": "The managerial axe has finally dropped in the Premier League. It took longer than it has in recent seasons, but the November international break got the job done. Michael Carrick is out at Manchester United, with the club sitting in the releg",
+      "source": "premierfantasytools",
+      "tier": 3,
+      "url": "https://www.premierfantasytools.com/who-will-be-the-next-premier-league-manager-to-be-sacked/",
+      "claimed_at": "2026-11-30T16:26:52Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "a73355d9a1e5d29e",
+      "headline": "Coventry City handed potential injury boost ahead of Ipswich clash",
+      "summary": "Coventry City have been handed a fitness boost ahead of their clash with Ipswich Town after Frank Lampard confirmed Caleb Yirenkyi could return. The Coventry boss provided an update on his squad ahead of Tuesday's game and revealed Y",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/coventry-city-handed-potential-injury-boost-ahead-of-ipswich-clash/",
+      "claimed_at": "2026-11-30T16:24:01Z",
+      "players": [
+        {
+          "element_id": 575,
+          "name": "Yirenkyi",
+          "club": "COV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f7fda6c0cf4be61f",
+      "headline": "#AskKaveh: VAR, Alonso's future and what relegation could cost Man Utd",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
+      "claimed_at": "2026-11-30T16:17:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "0fc92f8cd3894e5e",
+      "headline": "Nottingham Forest defender nearing return to action",
+      "summary": "Nottingham Forest have been handed an injury boost with Nicol\u00f2 Savona stepping up his recovery by returning to first-team training. The Italian defender has yet to feature this season after undergoing knee surgery towards the end of the previous ca",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/nottingham-forest-defender-nearing-return-to-action/",
+      "claimed_at": "2026-11-30T16:14:10Z",
+      "players": [
+        {
+          "element_id": 475,
+          "name": "Savona",
+          "club": "NFO",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "2b0bf9e0a5f4add8",
+      "headline": "Le Bris issues encouraging update on Le Fee \u2013 and provides latest on other Sunderland injuries",
+      "summary": "Sunderland are hopeful Enzo Le F\u00e9e has avoided a serious injury, although the midfielder is still expected to miss the upcoming games against Liverpool and Newcastle United. Le F\u00e9e\u2019s injury against Spurs h",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/le-bris-issues-encouraging-update-on-le-fee-and-provides-latest-on-other-sunderland-injuries/",
+      "claimed_at": "2026-11-30T16:11:22Z",
+      "players": [
+        {
+          "element_id": 542,
+          "name": "E.Le F\u00e9e",
+          "club": "SUN",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "e11c87461146cd0d",
+      "headline": "Pochettino insists he will not drop struggling Lammens",
+      "summary": "Mauricio Pochettino has backed young Manchester United goalkeeper Senne Lammens and insists the club have a clear plan to help him develop. Lammens has come under scrutiny following recent mistakes, but Pochettino says he has no intention of rea",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/pochettino-insists-he-will-not-drop-struggling-lammens/",
+      "claimed_at": "2026-11-30T16:01:32Z",
+      "players": [
+        {
+          "element_id": 412,
+          "name": "Lammens",
+          "club": "MUN",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "be65120109a392c5",
+      "headline": "Man Utd defender a doubt for Newcastle clash",
+      "summary": "Manchester United boss Mauricio Pochettino has revealed Noussair Mazraoui is a doubt for the clash with Newcastle after being sent home feeling unwell. Mazraoui began to feel ill while on the bench during United\u2019s defeat to Brentford and was sent home at",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/man-utd-defender-a-doubt-for-newcastle-clash/",
+      "claimed_at": "2026-11-30T15:53:36Z",
+      "players": [
+        {
+          "element_id": 422,
+          "name": "Mazraoui",
+          "club": "MUN",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "55652f0b548c2961",
+      "headline": "Arsenal latest: Kroenke in London with transfer talks on the agenda",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-11-30T15:37:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "2d27f52b49ca1571",
+      "headline": "Leeds near full strength for Man City despite Bogle absence",
+      "summary": "Leeds boss Daniel Farke says he has several options available to replace the suspended Jayden Bogle ahead of their clash with Manchester City. Bogle will miss out again, but Farke otherwise expects to have a fully fit squad available after",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/leeds-near-full-strength-for-man-city-despite-bogle-absence/",
+      "claimed_at": "2026-11-30T15:35:53Z",
+      "players": [
+        {
+          "element_id": 330,
+          "name": "Bogle",
+          "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "27735cabda7becc6",
+      "headline": "Man Utd are in a relegation battle but can they adjust to that reality?",
+      "summary": "Manchester United are not too good to go down. But they are playing the football of a team who believe they are. That could be a problem if they are unable to adjust their approach because the other teams down the bottom know th",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13618326/man-utd-are-in-a-relegation-battle-under-mauricio-pochettino-but-are-not-playing-like-a-team-who-realise-it-time-to-adapt",
+      "claimed_at": "2026-11-30T15:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "b203f356c9242291",
+      "headline": "Man Utd latest: Poch warns club can't spend their way out of trouble",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-11-30T14:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "45d92e0549b194ef",
+      "headline": "Man Utd to boost transfer funds in January to avoid relegation fight",
+      "summary": "Manchester United are ready to intensify their January transfer plans and make more money available to strengthen the squad - in a determined effort to stave off a Premier League relegation battle.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
+      "claimed_at": "2026-11-30T12:24:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "e96e81b3aff39235",
+      "headline": "Gary Neville: How Man Utd can improve and what they need in January",
+      "summary": "Gary Neville has shared his insights on how Manchester United can improve under Mauricio Pochettino and has urged the club to sign defenders in January.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13618305/gary-neville-how-man-utd-can-improve-under-mauricio-pochettino-struggling-defence-and-january-transfer-window",
+      "claimed_at": "2026-11-30T11:20:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "22fac8092c838047",
+      "headline": "FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out",
+      "summary": "Erling Haaland ends his Premier League mini-drought as City and Arsenal draw 2-2 The post FPL notes: Rice injury update, Arteta on Raya + why Cherki was left out appeared first on Best FPL Tips, Advice, Team News, Picks, and Sta",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-rice-injury-update-why-cherki-was-left-out",
+      "claimed_at": "2026-11-30T11:10:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "9020b2b21e07f5d6",
+      "headline": "Ref Watch: Man City denied 'obvious' penalty for Gyokeres handball",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+      "claimed_at": "2026-11-30T10:40:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "ab3b66e7517659c1",
+      "headline": "Merson: Alonso is in trouble if Chelsea lose to Palace",
+      "summary": "In his latest Sky Sports column, Paul Merson previews a \"massive\" game between Chelsea and Crystal Palace, which he believes could have huge ramifications for Xabi Alonso's future.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13618306/xabi-alonso-is-in-trouble-if-chelsea-lose-to-crystal-palace-this-week-says-paul-merson",
+      "claimed_at": "2026-11-30T10:20:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "0ec8d016a4c05c02",
+      "headline": "FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start",
+      "summary": "We pick out the biggest FPL talking points from Bournemouth\u2019s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Foot",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/11/30/fpl-notes-tavernier-evanilson-again-kluivert-ban-kroupi-start",
+      "claimed_at": "2026-11-30T08:30:00Z",
+      "players": [
+        {
+          "element_id": 68,
+          "name": "Tavernier",
+          "club": "BOU",
+          "held": false
+        },
+        {
+          "element_id": 70,
+          "name": "Kluivert",
+          "club": "BOU",
+          "held": false
+        },
+        {
+          "element_id": 78,
+          "name": "Kroupi.Jr",
+          "club": "BOU",
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "1d880129a0eb27fc",
@@ -843,42 +1287,6 @@
       "touches_squad": false
     },
     {
-      "digest": "f629d18c4fd6cfe4",
-      "headline": "Bournemouth continue incredible run with win at Fulham",
-      "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-11-29T20:00:05Z",
-      "players": [
-        {
-          "element_id": 70,
-          "name": "Kluivert",
-          "club": "BOU",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "5f7868ee14ce463f",
-      "headline": "Hull hold off late Palace push for back-to-back wins",
-      "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-11-29T20:00:02Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "a854ae8b3dd38c3f",
       "headline": "Transfer Centre LIVE! Wright wants Arsenal to make significant January signing",
       "summary": null,
@@ -886,228 +1294,6 @@
       "tier": 3,
       "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
       "claimed_at": "2026-11-29T20:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "b12a4c5f0920b58d",
-      "headline": "Transfer Centre LIVE! Wright wants Arsenal to make signing of significance in January",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "claimed_at": "2026-11-29T20:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "e9cb828e77c2a6d0",
-      "headline": "Newcastle earn needed win against high-flying Brighton",
-      "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-11-29T19:59:57Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "922b3acb921c08c7",
-      "headline": "Jamie Carragher and Gary Neville stumped by City pen decision",
-      "summary": "Speaking on The Gary Neville Podcast, Jamie Carragher and Gary Neville discuss why they believe Manchester City should have been awarded a penalty late on against Arsenal.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13618164/gary-neville-podcast-jamie-carragher-and-gary-neville-stumped-by-manchester-city-pen-decision",
-      "claimed_at": "2026-11-29T19:32:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "8618bc1ed2b2581e",
-      "headline": "Man City latest: Club to demand 'full explanation' over refereeing calls in Arsenal draw",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-11-29T19:15:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "9a64ffe11eacfb45",
-      "headline": "Arsenal latest: The ball hit my hip - Timber on his equaliser",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-11-29T19:15:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d7eb3faeda29a769",
-      "headline": "Arsenal latest: 'The ball hit my hip,' claims Timber on equaliser",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-11-29T19:15:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "88c1fc46189ee212",
-      "headline": "Liverpool remain in transition as Maddison's magic helps Spurs revival",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses",
-      "claimed_at": "2026-11-29T19:00:00Z",
-      "players": [
-        {
-          "element_id": 515,
-          "name": "Maddison",
-          "club": "TOT",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "312df27a610cace8",
-      "headline": "Arsenal rescue draw vs Man City in controversy-packed game",
-      "summary": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester City.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
-      "claimed_at": "2026-11-29T18:53:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "b8e2e28e182b358f",
-      "headline": "Should Man City have been awarded a penalty?",
-      "summary": "Man City were denied a penalty as VAR deemed that Viktor Gyokeres had his arms in a natural position after Josko Gvardiol's stoppage time shot was blocked by the Arsenal striker.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13618123/pen-appeal-j-gvardiol-arsenal-2-2-manchester-city",
-      "claimed_at": "2026-11-29T18:35:00Z",
-      "players": [
-        {
-          "element_id": 25,
-          "name": "Gy\u00f6keres",
-          "club": "ARS",
-          "held": false
-        },
-        {
-          "element_id": 391,
-          "name": "Gvardiol",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "259fd21bcaeb5a90",
-      "headline": "Man City denied by 'shocking' VAR decision in Arsenal draw",
-      "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal",
-      "claimed_at": "2026-11-29T18:29:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "928e1088286a56e3",
-      "headline": "'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy",
-      "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal",
-      "claimed_at": "2026-11-29T18:29:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d0a6780e49048fba",
-      "headline": "Man City denied late penalty by VAR in stormy draw with Arsenal",
-      "summary": "Manchester City were controversially denied a stoppage-time penalty in an incident-packed 2-2 draw with Premier League leaders Arsenal at the Emirates Stadium.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
-      "claimed_at": "2026-11-29T18:15:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1239,48 +1425,6 @@
       "touches_squad": false
     },
     {
-      "digest": "3231a56c7d27f057",
-      "headline": "Spurs boss De Zerbi: We are lucky to have James Maddison",
-      "summary": "Roberto De Zerbi hailed the impact of James Maddison after the midfielder scored twice in Tottenham\u2019s 2-0 win over Sunderland. Maddison was the difference-maker for Spurs, opening the scoring from Andy Robertson's cross before scoring directly",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/spurs-boss-de-zerbi-we-are-lucky-to-have-james-maddison/",
-      "claimed_at": "2026-11-29T17:31:38Z",
-      "players": [
-        {
-          "element_id": 502,
-          "name": "Robertson",
-          "club": "TOT",
-          "held": false
-        },
-        {
-          "element_id": 515,
-          "name": "Maddison",
-          "club": "TOT",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "2f7ec40982deca40",
-      "headline": "Arteta gives update on Rice injury as Arsenal midfielder misses Man City game",
-      "summary": "Mikel Arteta says Declan Rice is expected to be sidelined for only a matter of days after missing Arsenal\u2019s clash with Manchester City through injury. Rice had tried to prove his fitness after suffering a dead leg but was",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/arteta-gives-update-on-rice-injury-as-arsenal-midfielder-misses-man-city-game/",
-      "claimed_at": "2026-11-29T16:31:02Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "9685c5e1f501a503",
       "headline": "Ineligible to face parent club - Expected back 5 Dec",
       "summary": null,
@@ -1299,24 +1443,6 @@
       "touches_squad": false
     },
     {
-      "digest": "b8fbcd560fb89819",
-      "headline": "Maresca confirms training performances behind Cherki\u2019s Arsenal omission",
-      "summary": "Manchester City boss Enzo Maresca says Rayan Cherki has been left out of his squad against Arsenal because he was unhappy with the attacker's work in training over the last two days. Maresca stressed there had been no disciplina",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/maresca-confirms-training-performances-behind-cherkis-arsenal-omission/",
-      "claimed_at": "2026-11-29T16:25:32Z",
-      "players": [
-        {
-          "element_id": 399,
-          "name": "Cherki",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "bb1559da692432cc",
       "headline": "Arsenal v Man City team news: Raya starts, no Rice or Cherki",
       "summary": "How the sides line up in north London The post Arsenal v Man City team news: Raya starts, no Rice or Cherki appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1329,30 +1455,6 @@
           "element_id": 399,
           "name": "Cherki",
           "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "8bfde1f4aebf3f1f",
-      "headline": "Iraola says Merseyside derby draw \u2018not a good point\u2019 \u2013 and defends Frimpong after costly error",
-      "summary": "Andoni Iraola admits Liverpool\u2019s 1-1 draw with Everton was \u201cnot a good point\u201d after feeling his side had done enough to win the Merseyside derby. Liverpool took the lead through Dominik Szoboszlai after ju",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/iraola-says-merseyside-derby-draw-not-a-good-point-and-defends-frimpong-after-costly-error/",
-      "claimed_at": "2026-11-29T15:15:46Z",
-      "players": [
-        {
-          "element_id": 357,
-          "name": "Frimpong",
-          "club": "LIV",
-          "held": false
-        },
-        {
-          "element_id": 368,
-          "name": "Szoboszlai",
-          "club": "LIV",
           "held": false
         }
       ],
@@ -1413,66 +1515,6 @@
       "touches_squad": false
     },
     {
-      "digest": "92e5520e824e3351",
-      "headline": "\u2018Building for the future\u2019 \u2013 Emery remains positive after draw with Ipswich",
-      "summary": "Unai Emery says Aston Villa are getting \u201ccloser to winning\u201d on a more consistent basis despite being held to a 2-2 draw by Ipswich Town. Villa twice took the lead through Alysson and Joao Gomes but goals from Emersonn and Lei",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/building-for-the-future-emery-remains-positive-after-draw-with-ipswich/",
-      "claimed_at": "2026-11-28T20:25:42Z",
-      "players": [
-        {
-          "element_id": 54,
-          "name": "Gomes",
-          "club": "AVL",
-          "held": false
-        },
-        {
-          "element_id": 305,
-          "name": "Davis",
-          "club": "IPS",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "1101ffa25270eff8",
-      "headline": "Andrews hails Brentford\u2019s \u2018maturity\u2019 in dealing with Old Trafford atmosphere after thrashing Man Utd",
-      "summary": "Keith Andrews praised Brentford\u2019s maturity after securing an emphatic 4-0 victory over Manchester United at Old Trafford. The Bees boss was particularly pleased with the way his side handled the atmo",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/andrews-hails-brentfords-maturity-in-dealing-with-old-trafford-atmosphere-after-thrashing-man-utd/",
-      "claimed_at": "2026-11-28T18:41:56Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "62efd680462900e1",
-      "headline": "\u2018We need to change something in our minds\u2019 \u2013 Pochettino after Man Utd\u2019s heavy home defeat to Brentford",
-      "summary": "Mauricio Pochettino says Manchester United cannot rely on their \u201cbadge and history\u201d to turn things around after suffering a 4-0 home defeat to Brentford. United were comfortably beaten at Old Traff",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/we-need-to-change-something-in-our-minds-pochettino-after-man-utds-heavy-home-defeat-to-brentford/",
-      "claimed_at": "2026-11-28T18:34:08Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "528b414d5181103d",
       "headline": "Ipswich v Aston Villa team news: Manzambi starts",
       "summary": "Three changes for the hosts, one for Villa The post Ipswich v Aston Villa team news: Manzambi starts appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1509,78 +1551,6 @@
           "element_id": 427,
           "name": "Mbeumo",
           "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "88190f433d3c0355",
-      "headline": "Man Utd v Brentford LIVE \u2013 team news, updates and reaction",
-      "summary": "&#8220;{rsn-live-v2}&#8221; The post Man Utd v Brentford LIVE - team news, updates and reaction appeared first on Hayters.",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/man-utd-v-brentford-live-team-news-updates-and-reaction-2/",
-      "claimed_at": "2026-11-28T13:21:36Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d2cfc6522440b9b8",
-      "headline": "Man Utd 0-4 Brentford LIVE \u2013 Pochettino thrashed in his first Old Trafford game",
-      "summary": "&#8220;{rsn-live-v2}&#8221; The post Man Utd 0-4 Brentford LIVE - Pochettino thrashed in his first Old Trafford game appeared first on Hayters.",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/man-utd-v-brentford-live-team-news-updates-and-reaction-2/",
-      "claimed_at": "2026-11-28T13:21:36Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f15f8f01747a2039",
-      "headline": "Alonso on Chelsea fans\u2019 Fofana chants and defeat to Nottingham Forest",
-      "summary": "Xabi Alonso has called for Chelsea to stay united after supporters sang negatively about Wesley Fofana during their 3-2 defeat to Nottingham Forest. Chelsea suffered a third successive loss at the City Ground, with Alonso insistin",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/alonso-on-chelsea-fans-fofana-chants-and-defeat-to-nottingham-forest/",
-      "claimed_at": "2026-11-27T23:35:45Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d7f1b114ab7ab2cf",
-      "headline": "Arteta insists he will not take risks with Raya",
-      "summary": "Mikel Arteta says David Raya will need to be \u201cvery, very close to 100%\u201d to feature for Arsenal against Manchester City. The goalkeeper remains a doubt for Sunday\u2019s Premier League clash, with Arteta set to make a decision on his involvement closer to Su",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/arteta-insists-he-will-not-take-risks-with-raya/",
-      "claimed_at": "2026-11-27T22:31:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
           "held": false
         }
       ],
@@ -1737,14 +1707,8 @@
       "source": "fpl_news_parse",
       "tier": 1,
       "url": null,
-      "claimed_at": "2026-11-25T16:00:05.519144Z",
+      "claimed_at": "2026-11-26T21:00:05.979236Z",
       "players": [
-        {
-          "element_id": 114,
-          "name": "Boscagli",
-          "club": "BHA",
-          "held": false
-        },
         {
           "element_id": 78,
           "name": "Kroupi.Jr",
