@@ -1,7 +1,565 @@
 {
-  "generated_at": "2026-12-01T04:14:41.018808Z",
-  "n_messages": 186,
+  "generated_at": "2026-12-01T14:46:26.855132Z",
+  "n_messages": 193,
   "messages": [
+    {
+      "id": "gw13-decision-owner",
+      "gameweek": 13,
+      "kind": "decision",
+      "severity": "info",
+      "title": "GW13 \u2014 owner team ready",
+      "body": "4 transfer(s), 0 hit(s) taken. Deadline in 3.7 hours. Nothing has been submitted for you \u2014 the agent has no write access to FPL by design.",
+      "created_at": "2026-12-01T14:46:26.855132Z",
+      "detail": {
+        "gameweek": 13,
+        "entry_label": "owner",
+        "objective": "season",
+        "generated_at": "2026-12-01T14:46:26.735255Z",
+        "deadline": "2026-12-01T18:30:00Z",
+        "xp_snapshot": {
+          "34": 3.6801,
+          "53": 3.4896,
+          "68": 5.2152,
+          "112": 4.7693,
+          "115": 3.6575,
+          "124": 3.8631,
+          "154": 6.6525,
+          "166": 4.5711,
+          "249": 3.8846,
+          "334": 2.7843,
+          "346": 3.9417,
+          "356": 5.6453,
+          "366": 5.5536,
+          "379": 4.6818,
+          "385": 2.6494,
+          "427": 2.4843,
+          "480": 4.8387,
+          "496": 3.522,
+          "504": 1.8187
+        },
+        "decision": {
+          "plan": {
+            "squad": [
+              34,
+              68,
+              112,
+              115,
+              124,
+              154,
+              166,
+              249,
+              334,
+              346,
+              356,
+              366,
+              385,
+              480,
+              496
+            ],
+            "xi": [
+              68,
+              112,
+              115,
+              124,
+              154,
+              166,
+              346,
+              356,
+              366,
+              480,
+              496
+            ],
+            "captain": 154,
+            "vice": 356,
+            "transfers_in": [
+              68,
+              154,
+              249,
+              356
+            ],
+            "transfers_out": [
+              53,
+              379,
+              427,
+              504
+            ],
+            "hits": 0,
+            "bank_after": 0,
+            "objective": 0.0,
+            "free_transfers_banked": 1,
+            "free_transfers_after": 2
+          },
+          "n_draws": 10000,
+          "mean_points": 59.1226,
+          "sd_points": 16.1639,
+          "objective": 60.8726,
+          "quantiles": {
+            "q10": 39.0,
+            "q25": 47.0,
+            "q50": 58.0,
+            "q75": 69.0,
+            "q90": 81.0,
+            "q99": 101.0
+          },
+          "tails": {
+            "p_ge_40": 0.8977,
+            "p_ge_50": 0.7069,
+            "p_ge_60": 0.4624,
+            "p_ge_70": 0.2488,
+            "p_ge_80": 0.1124,
+            "p_ge_90": 0.0403
+          },
+          "autosub_rate": 0.0662,
+          "vice_rate": 0.0296
+        },
+        "optimism_gap": 0.1677,
+        "credible_margin": true,
+        "pool": {
+          "n_candidates": 568,
+          "n_excluded": 107,
+          "excluded_by_reason": {
+            "status_u": 106,
+            "status_n": 1
+          },
+          "held_missing_purchase_price": [],
+          "price_uncertain": false,
+          "n_zero_xp": 76
+        },
+        "horizon": {
+          "eval_horizon": 8,
+          "transfer_horizon": 6,
+          "provisional": [
+            {
+              "squad": [
+                34,
+                68,
+                85,
+                115,
+                124,
+                154,
+                166,
+                249,
+                334,
+                346,
+                356,
+                366,
+                385,
+                480,
+                496
+              ],
+              "xi": [
+                68,
+                115,
+                154,
+                166,
+                249,
+                334,
+                346,
+                356,
+                366,
+                385,
+                480
+              ],
+              "captain": 346,
+              "vice": 68,
+              "transfers_in": [
+                85
+              ],
+              "transfers_out": [
+                112
+              ],
+              "hits": 0,
+              "bank_after": 2,
+              "objective": 0.0,
+              "free_transfers_banked": 1,
+              "free_transfers_after": 2
+            },
+            {
+              "squad": [
+                4,
+                34,
+                68,
+                85,
+                115,
+                124,
+                127,
+                154,
+                166,
+                249,
+                346,
+                356,
+                366,
+                385,
+                496
+              ],
+              "xi": [
+                4,
+                85,
+                115,
+                124,
+                127,
+                154,
+                166,
+                346,
+                356,
+                366,
+                385
+              ],
+              "captain": 4,
+              "vice": 115,
+              "transfers_in": [
+                4,
+                127
+              ],
+              "transfers_out": [
+                334,
+                480
+              ],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 0,
+              "free_transfers_after": 1
+            },
+            {
+              "squad": [
+                4,
+                34,
+                68,
+                85,
+                115,
+                124,
+                127,
+                154,
+                166,
+                249,
+                346,
+                356,
+                366,
+                385,
+                496
+              ],
+              "xi": [
+                4,
+                68,
+                85,
+                115,
+                124,
+                127,
+                154,
+                346,
+                356,
+                366,
+                385
+              ],
+              "captain": 68,
+              "vice": 115,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 1,
+              "free_transfers_after": 2
+            },
+            {
+              "squad": [
+                4,
+                34,
+                68,
+                85,
+                115,
+                124,
+                127,
+                154,
+                166,
+                249,
+                346,
+                356,
+                366,
+                385,
+                496
+              ],
+              "xi": [
+                4,
+                68,
+                85,
+                124,
+                154,
+                166,
+                249,
+                346,
+                356,
+                366,
+                385
+              ],
+              "captain": 154,
+              "vice": 4,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 2,
+              "free_transfers_after": 3
+            },
+            {
+              "squad": [
+                4,
+                34,
+                68,
+                85,
+                115,
+                124,
+                127,
+                154,
+                166,
+                249,
+                346,
+                356,
+                366,
+                385,
+                496
+              ],
+              "xi": [
+                4,
+                68,
+                85,
+                124,
+                127,
+                154,
+                166,
+                346,
+                356,
+                366,
+                385
+              ],
+              "captain": 154,
+              "vice": 68,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 3,
+              "free_transfers_after": 4
+            },
+            {
+              "squad": [
+                4,
+                34,
+                68,
+                85,
+                115,
+                124,
+                127,
+                154,
+                166,
+                249,
+                346,
+                356,
+                366,
+                385,
+                496
+              ],
+              "xi": [
+                4,
+                68,
+                85,
+                115,
+                124,
+                127,
+                154,
+                346,
+                356,
+                366,
+                385
+              ],
+              "captain": 4,
+              "vice": 366,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 4,
+              "free_transfers_after": 5
+            },
+            {
+              "squad": [
+                4,
+                34,
+                68,
+                85,
+                115,
+                124,
+                127,
+                154,
+                166,
+                249,
+                346,
+                356,
+                366,
+                385,
+                496
+              ],
+              "xi": [
+                4,
+                68,
+                115,
+                124,
+                127,
+                154,
+                249,
+                346,
+                356,
+                366,
+                385
+              ],
+              "captain": 154,
+              "vice": 4,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 5,
+              "free_transfers_after": 5
+            }
+          ]
+        },
+        "field_model": "uncalibrated",
+        "warnings": [],
+        "execution": "propose_only",
+        "evidence": {
+          "measured_on": {
+            "seasons": [
+              "2023-24",
+              "2024-25",
+              "2025-26"
+            ],
+            "gameweeks": "8-38 each, 93 paired observations",
+            "harness": "pipeline/learning/backtest_decisions.py",
+            "note": "transcribed by hand from a manual run; re-run the harness after any change to the projection or the optimiser, and update these figures with it. Seasons before 2022-23 are unusable: the archive has no `starts` column, and 2022-23 only populates it from GW16"
+          },
+          "beats_doing_nothing": {
+            "verdict": "established",
+            "margin_2023_24": 411,
+            "margin_2024_25": 560,
+            "margin_2025_26": 184,
+            "note": "positive in all three seasons; pooled +12.42/GW over 93 gameweeks, se 1.91, t=+6.49"
+          },
+          "beats_greedy_transfers": {
+            "verdict": "not established",
+            "margin_2023_24": 67,
+            "margin_2024_25": 60,
+            "margin_2025_26": -66,
+            "note": "pooled +0.66/GW over 93 gameweeks, se 1.20, t=+0.55 \u2014 positive in two seasons of three. At this effect size and variance, resolving it at t=2 would need roughly 1,200 gameweeks, about 30 seasons"
+          },
+          "projection_calibration": {
+            "verdict": "established",
+            "note": "31 gameweeks, 24,265 player-weeks, coverage 1.000: every published tail within 0.0024 of realised frequency"
+          }
+        },
+        "sealed": true
+      }
+    },
+    {
+      "id": "gw13-warning-availability-conflict-632",
+      "gameweek": 13,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW13 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 100 (2026-09-09T10:00:08.919489Z) while fpl_news_parse says 50 (2026-09-09T10:00:08.919489Z). Used the more conservative 50. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-01T14:46:26.855132Z",
+      "detail": {
+        "element_id": 632,
+        "claim_type": "chance_of_playing",
+        "value": 50,
+        "detail": "chance_of_playing: fpl_bootstrap says 100 (2026-09-09T10:00:08.919489Z) while fpl_news_parse says 50 (2026-09-09T10:00:08.919489Z). Used the more conservative 50.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw13-warning-availability-conflict-440",
+      "gameweek": 13,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW13 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: bbc_football says \"Richarlison on Man Utd's radar for January - Monday's gossip\\nManchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.\" (2026-11-29T21:16:24Z) while sky_football says \"How much worse can it possibly get for Man Utd?\\nMauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until Saturday. He is not very good.\" (2026-11-28T22:30:00Z). Used the more conservative \"Richarlison on Man Utd's radar for January - Monday's gossip\\nManchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-01T14:46:26.855132Z",
+      "detail": {
+        "element_id": 440,
+        "claim_type": "unparsed_news",
+        "value": "Richarlison on Man Utd's radar for January - Monday's gossip\nManchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+        "detail": "unparsed_news: bbc_football says \"Richarlison on Man Utd's radar for January - Monday's gossip\\nManchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.\" (2026-11-29T21:16:24Z) while sky_football says \"How much worse can it possibly get for Man Utd?\\nMauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until Saturday. He is not very good.\" (2026-11-28T22:30:00Z). Used the more conservative \"Richarlison on Man Utd's radar for January - Monday's gossip\\nManchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw13-warning-availability-conflict-264",
+      "gameweek": 13,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW13 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-11-28T23:00:06.007355Z) while fpl_news_parse says 25 (2026-11-28T23:00:06.007355Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-01T14:46:26.855132Z",
+      "detail": {
+        "element_id": 264,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-11-28T23:00:06.007355Z) while fpl_news_parse says 25 (2026-11-28T23:00:06.007355Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw13-warning-availability-conflict-236",
+      "gameweek": 13,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW13 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: sky_football says 'Everton latest: Toffees showed right mentality in derby, says Dewsbury-Hall' (2026-11-29T19:31:00Z) while bbc_football says \"Dewsbury-Hall is Everton's jewel - but will he ever play for England?\\nKiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?\" (2026-11-29T15:43:50Z). Used the more conservative 'Everton latest: Toffees showed right mentality in derby, says Dewsbury-Hall'. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-01T14:46:26.855132Z",
+      "detail": {
+        "element_id": 236,
+        "claim_type": "unparsed_news",
+        "value": "Everton latest: Toffees showed right mentality in derby, says Dewsbury-Hall",
+        "detail": "unparsed_news: sky_football says 'Everton latest: Toffees showed right mentality in derby, says Dewsbury-Hall' (2026-11-29T19:31:00Z) while bbc_football says \"Dewsbury-Hall is Everton's jewel - but will he ever play for England?\\nKiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?\" (2026-11-29T15:43:50Z). Used the more conservative 'Everton latest: Toffees showed right mentality in derby, says Dewsbury-Hall'.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw13-warning-availability-conflict-295",
+      "gameweek": 13,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW13 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: bbc_football says \"In-form McBurnie leading 'surprise package' Hull's rise\\nBBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.\" (2026-11-30T07:37:15Z) while sky_football says \"McBurnie inspires Hull win as Palace remain rock-bottom\\nOli McBurnie continued his remarkable run of form with a goal and an assist as Hull City stunned Crystal Palace 3-2 at Selhurst Park, extending the Eagles' Premier League losing run to six matches and leaving Thomas Frank's side rooted to the b\" (2026-11-29T16:00:00Z). Used the more conservative \"In-form McBurnie leading 'surprise package' Hull's rise\\nBBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-01T14:46:26.855132Z",
+      "detail": {
+        "element_id": 295,
+        "claim_type": "unparsed_news",
+        "value": "In-form McBurnie leading 'surprise package' Hull's rise\nBBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
+        "detail": "unparsed_news: bbc_football says \"In-form McBurnie leading 'surprise package' Hull's rise\\nBBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.\" (2026-11-30T07:37:15Z) while sky_football says \"McBurnie inspires Hull win as Palace remain rock-bottom\\nOli McBurnie continued his remarkable run of form with a goal and an assist as Hull City stunned Crystal Palace 3-2 at Selhurst Park, extending the Eagles' Premier League losing run to six matches and leaving Thomas Frank's side rooted to the b\" (2026-11-29T16:00:00Z). Used the more conservative \"In-form McBurnie leading 'surprise package' Hull's rise\\nBBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw13-warning-availability-conflict-70",
+      "gameweek": 13,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW13 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: fantasyfootballscout says 'FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start\\nWe pick out the biggest FPL talking points from Bournemouth\u2019s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Foot' (2026-11-30T08:30:00Z) while bbc_football says 'Bournemouth continue incredible run with win at Fulham\\nBournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.' (2026-11-29T20:00:05Z). Used the more conservative 'FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start\\nWe pick out the biggest FPL talking points from Bournemouth\u2019s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Foot'. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-01T14:46:26.855132Z",
+      "detail": {
+        "element_id": 70,
+        "claim_type": "unparsed_news",
+        "value": "FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start\nWe pick out the biggest FPL talking points from Bournemouth\u2019s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Foot",
+        "detail": "unparsed_news: fantasyfootballscout says 'FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start\\nWe pick out the biggest FPL talking points from Bournemouth\u2019s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Foot' (2026-11-30T08:30:00Z) while bbc_football says 'Bournemouth continue incredible run with win at Fulham\\nBournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.' (2026-11-29T20:00:05Z). Used the more conservative 'FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start\\nWe pick out the biggest FPL talking points from Bournemouth\u2019s 2-1 The post FPL notes: Tavernier + Evanilson again, Kluivert ban, Kroupi start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Foot'.",
+        "applied": false
+      }
+    },
     {
       "id": "gw12-status-settled",
       "gameweek": 12,
