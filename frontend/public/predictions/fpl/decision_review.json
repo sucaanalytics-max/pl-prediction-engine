@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "producer_version": 1,
-  "generated_at": "2026-11-24T15:06:15.339850+00:00",
+  "generated_at": "2026-12-01T04:14:44.346533+00:00",
   "season": "2627",
-  "observations": 10,
+  "observations": 11,
   "minimum_observations": 6,
   "aggregate": {
-    "gameweeks": 10,
-    "points_forgone_on_bench": 73,
-    "foreseeable_bench_errors": 8,
-    "captain_agreement_rate": 0.6,
+    "gameweeks": 11,
+    "points_forgone_on_bench": 93,
+    "foreseeable_bench_errors": 9,
+    "captain_agreement_rate": 0.6364,
     "captain_points_vs_engine": -16
   },
   "aggregate_reason": null,
@@ -808,6 +808,85 @@
         "agreed": true,
         "points_delta": 0
       }
+    },
+    {
+      "gameweek": 12,
+      "sealed_at": "2026-11-27T14:35:52.544948+00:00",
+      "seconds_before_deadline": 14047.455052,
+      "sealed_universe": 516,
+      "points": 61,
+      "fpl_points_on_bench": 24,
+      "transfers": 0,
+      "hit_cost": 0,
+      "submitted_eleven": [
+        53,
+        112,
+        115,
+        124,
+        166,
+        334,
+        346,
+        366,
+        379,
+        385,
+        427
+      ],
+      "submitted_bench": [
+        496,
+        480,
+        504,
+        34
+      ],
+      "selection": {
+        "worst_starter": 53,
+        "best_bench": 480,
+        "bench_rated_higher": [
+          480,
+          504
+        ],
+        "gap": 1.5791,
+        "misordered": true
+      },
+      "bench": [
+        {
+          "bench_element": 496,
+          "starter_element": 427,
+          "kind": "cost",
+          "points_forgone": 5,
+          "verdict": "defensible",
+          "is_lesson": false
+        },
+        {
+          "bench_element": 480,
+          "starter_element": 427,
+          "kind": "cost",
+          "points_forgone": 12,
+          "verdict": "foreseeable",
+          "is_lesson": true
+        },
+        {
+          "bench_element": 504,
+          "starter_element": null,
+          "kind": "correct",
+          "points_forgone": 0,
+          "verdict": null,
+          "is_lesson": false
+        },
+        {
+          "bench_element": 34,
+          "starter_element": 427,
+          "kind": "cost",
+          "points_forgone": 3,
+          "verdict": "defensible",
+          "is_lesson": false
+        }
+      ],
+      "captain": {
+        "chosen": 346,
+        "sealed_best": 346,
+        "agreed": true,
+        "points_delta": 0
+      }
     }
   ],
   "entry_id": 20945,
@@ -816,11 +895,13 @@
     "1": "Raya",
     "4": "Gabriel",
     "12": "Saka",
+    "34": "Pau",
     "53": "Manzambi",
     "166": "N.Jackson",
     "566": "Silva",
     "106": "Thiago",
     "113": "F.Kad\u0131o\u011flu",
+    "115": "De Cuyper",
     "124": "Gro\u00df",
     "504": "Vuskovic",
     "40": "Rogers",
@@ -830,6 +911,10 @@
     "173": "Thomas",
     "249": "Barry",
     "569": "Gonzalo",
+    "334": "Muharemovi\u0107",
+    "346": "Calvert-Lewin",
+    "385": "Trafford",
+    "366": "Wirtz",
     "368": "Szoboszlai",
     "379": "Isak",
     "237": "Ndiaye",
@@ -840,6 +925,7 @@
     "427": "Mbeumo",
     "445": "Thiaw",
     "464": "Wissa",
+    "480": "Gibbs-White",
     "112": "Van Hecke",
     "496": "Kinsky",
     "497": "Dubravka",
