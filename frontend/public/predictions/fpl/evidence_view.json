@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T17:52:16.696451Z",
+  "generated_at": "2026-12-03T19:18:19.661779Z",
   "gameweek": 14,
   "players": [
     {
@@ -10,9 +10,9 @@
       "entries": [
         {
           "claim_type": "chance_of_playing",
-          "resolved_value": 25,
-          "rule": "tier_precedence",
-          "n_conflicts": 3,
+          "resolved_value": 50,
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 4,
           "n_dropped": 0,
           "unresolved": false,
           "escalation": null,
@@ -27,8 +27,8 @@
               "observed_at": "2026-12-01T22:42:50.134195Z",
               "quote": null,
               "url": null,
-              "verdict": "won",
-              "beaten_by": null
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
             },
             {
               "claim_id": "dd8d78af435690f8",
@@ -41,7 +41,7 @@
               "quote": "Calf injury - 25% chance of playing",
               "url": null,
               "verdict": "lost",
-              "beaten_by": "tier_precedence"
+              "beaten_by": "live_bootstrap_authority"
             },
             {
               "claim_id": "ee97f7ba1aa33bc1",
@@ -54,7 +54,7 @@
               "quote": null,
               "url": null,
               "verdict": "lost",
-              "beaten_by": "tier_precedence"
+              "beaten_by": "live_bootstrap_authority"
             },
             {
               "claim_id": "dd8d78af435690f8",
@@ -67,12 +67,12 @@
               "quote": "Calf injury - 25% chance of playing",
               "url": null,
               "verdict": "lost",
-              "beaten_by": "tier_precedence"
+              "beaten_by": "live_bootstrap_authority"
             }
           ]
         }
       ],
-      "total_conflicts": 3,
+      "total_conflicts": 4,
       "needs_attention": false
     },
     {
@@ -166,6 +166,39 @@
       "needs_attention": false
     },
     {
+      "element_id": 264,
+      "player_name": "Bobb",
+      "club": "Fulham",
+      "entries": [
+        {
+          "claim_type": "return_date",
+          "resolved_value": "2027-01-16",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "a285b763f64620a2",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "return_date",
+              "value": "2027-01-16",
+              "claimed_at": "2026-11-28T23:00:06.007355Z",
+              "observed_at": "2026-12-02T17:52:36.457904Z",
+              "quote": "Groin injury - Expected back 16 Jan",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
+    },
+    {
       "element_id": 634,
       "player_name": "Fernandez-Pardo",
       "club": "Newcastle",
@@ -224,10 +257,10 @@
     }
   ],
   "counts": {
-    "n_claims": 44,
-    "n_players_with_claims": 19,
-    "n_players_shown": 4,
-    "n_escalations": 0,
-    "n_players_resolved": 4
+    "n_claims": 105,
+    "n_players_with_claims": 37,
+    "n_players_shown": 5,
+    "n_escalations": 3,
+    "n_players_resolved": 5
   }
 }
