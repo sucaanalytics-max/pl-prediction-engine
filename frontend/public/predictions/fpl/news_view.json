@@ -1,18 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T17:15:01.579877Z",
-  "n_dropped": 142,
+  "generated_at": "2026-12-04T23:57:35.471641Z",
+  "n_dropped": 104,
   "dropped_by_source": {
-    "bbc_football": 50,
-    "hayters": 29,
-    "sky_football": 63
+    "bbc_football": 37,
+    "hayters": 19,
+    "sky_football": 48
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 232,
+  "n_articles": 194,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
+    {
+      "digest": "1d6375212e68c6c6",
+      "headline": "FPL notes: Why van Hecke was subbed + Maddison didn\u2019t play",
+      "summary": "A round-up of Spurs 1-1 Fulham The post FPL notes: Why van Hecke was subbed + Maddison didn't play appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/fpl-notes-why-van-hecke-was-subbed-maddison-didnt-play",
+      "claimed_at": "2026-12-04T05:00:00Z",
+      "players": [
+        {
+          "element_id": 112,
+          "name": "Van Hecke",
+          "club": "TOT",
+          "held": true
+        },
+        {
+          "element_id": 515,
+          "name": "Maddison",
+          "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": true
+    },
     {
       "digest": "898da208e767370a",
       "headline": "FPL notes: Another Wirtz haul, Isak defies rotation but leggy",
@@ -146,28 +170,106 @@
       "touches_squad": true
     },
     {
-      "digest": "0a7e21d226990cd4",
-      "headline": "FPL notes: Vuskovic + Mitoma injury updates, Barnes on pens",
-      "summary": "Maxim De Cuyper and Pascal Gross go close but Brighton lose again The post FPL notes: Vuskovic + Mitoma injury updates, Barnes on pens appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
+      "digest": "c2dca9ab6bc8854f",
+      "headline": "European giants eye Donnarumma - Saturday's gossip",
+      "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+      "source": "bbc_football",
       "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/11/29/fpl-notes-vuskovic-mitoma-injury-updates-barnes-on-pens",
-      "claimed_at": "2026-11-29T23:45:00Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-04T22:51:24Z",
       "players": [
         {
-          "element_id": 115,
-          "name": "De Cuyper",
-          "club": "BHA",
-          "held": true
+          "element_id": 56,
+          "name": "Abraham",
+          "club": "AVL",
+          "held": false
         },
         {
-          "element_id": 504,
-          "name": "Vuskovic",
-          "club": "BHA",
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        },
+        {
+          "element_id": 579,
+          "name": "Araujo",
+          "club": "LIV",
           "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
+    },
+    {
+      "digest": "cfa2edc4f8d7732f",
+      "headline": "Andrews: How fearless Brentford are disrupting the elite",
+      "summary": "Keith Andrews cracks a smile when told that Brentford, riding high in sixth in the Premier League after thrashing Manchester United and holding champions Arsenal in their last two games, would actually be top had they held on to their leads th",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13619894/keith-andrews-exclusive-interview-how-fearless-brentford-are-disrupting-the-premier-leagues-elite",
+      "claimed_at": "2026-12-04T19:29:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "5b467c5dd38f8996",
+      "headline": "Pochettino warns Fernandes to improve his 'manners' with referees",
+      "summary": "Mauricio Pochettino has told Bruno Fernandes he needs to improve his \"manners\" when dealing with referees after the Manchester United captain was booked for dissent during Wednesday's defeat at Newcastle.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13620070/bruno-fernandes-mauricio-pochettino-tells-man-utd-captain-to-improve-his-manners-with-referees",
+      "claimed_at": "2026-12-04T19:02:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "dabe1583a17b649b",
+      "headline": "Fans will start to trust me when Man Utd win games - Pochettino",
+      "summary": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-04T18:49:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "42a3191e9c1426e8",
+      "headline": "De Zerbi: I was at Spurs' last win over Arsenal - and I want to repeat it",
+      "summary": "It has been over four years since Tottenham last beat Arsenal.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13620012/tottenham-vs-arsenal-roberto-de-zerbi-aiming-to-earn-spurs-first-win-over-north-london-rivals-in-four-years",
+      "claimed_at": "2026-12-04T17:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "332acd4cf32ee9bc",
@@ -242,6 +344,24 @@
           "element_id": 375,
           "name": "Nyoni",
           "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "80afeb1165198bec",
+      "headline": "Fernandes needs to show calmness and manners with officials - Pochettino",
+      "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-04T15:14:51Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
@@ -470,6 +590,24 @@
           "element_id": 375,
           "name": "Nyoni",
           "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "51a5a2862a09153a",
+      "headline": "PL talking points: Man Utd in spotlight with two huge derbies on Sunday",
+      "summary": "December might bring festive cheer for some... But for others the fixture congestion presents a cruel mistress. Ahead of this weekend's packed Premier League card, Sky Sports' writers analyse the big talking points...",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13619573/manchester-united-in-the-spotlight-again-and-two-massive-derbies-on-sunday-premier-league-talking-points",
+      "claimed_at": "2026-12-04T13:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
@@ -1028,42 +1166,6 @@
       "touches_squad": false
     },
     {
-      "digest": "7359386927d844ec",
-      "headline": "Man Utd latest: Shaw says team-mates failed to follow Poch 'rules'",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-03T12:45:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "ebe882ae4e85dde4",
-      "headline": "Ex-players call for FIFA votes in open letter to Infantino",
-      "summary": "Some of the world's most famous ex-footballers, headed by former Arsenal midfielder Mathieu Flamini, have come together to launch a new organisation to lobby FIFA for a voice and a vote in future footballing decisions.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13619561/didier-drogba-gary-lineker-and-alex-scott-among-ex-players-joining-the-players-council-asking-fifa-for-a-vote-in-football-decisions",
-      "claimed_at": "2026-12-03T12:20:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "5626b5b3b6789d2f",
       "headline": "Pro Ref admits VAR error over Gyokeres handball",
       "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
@@ -1082,30 +1184,6 @@
       "touches_squad": false
     },
     {
-      "digest": "d1298d6a9fe52042",
-      "headline": "Bassey to Man Utd? Could Fulham defender help fix Europe's leakiest defence?",
-      "summary": "Calvin Bassey has already replaced Lisandro Martinez once. Now, Manchester United could be considering him as the man to fill a similar void at Old Trafford.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13619406/calvin-bassey-to-man-utd-could-the-fulham-defender-be-the-solution-to-europes-leakiest-defence",
-      "claimed_at": "2026-12-03T10:50:00Z",
-      "players": [
-        {
-          "element_id": 257,
-          "name": "Bassey",
-          "club": "FUL",
-          "held": false
-        },
-        {
-          "element_id": 419,
-          "name": "Martinez",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "76f7b868627a5fa2",
       "headline": "What are the latest comeback wins in Premier League history?",
       "summary": "Chelsea's dramatic win over Crystal Palace saw them produce one of the latest comebacks in Premier League history.",
@@ -1113,24 +1191,6 @@
       "tier": 3,
       "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o?at_medium=RSS&at_campaign=rss",
       "claimed_at": "2026-12-03T10:38:12Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "2b01a7fc4271f2ca",
-      "headline": "Man City latest: No apology from Pro Ref over Gyokeres 'handball'",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-03T10:30:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1496,72 +1556,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "b21e10b7619b7aaa",
-      "headline": "Maresca finds solution to Fernandez problem as Man City's \u00a3125m man shines",
-      "summary": "Enzo Maresca's decision to drop Rayan Cherki for Manchester City's match at Arsenal felt like a seismic moment in his managerial reign, as Enzo Fernandez's talents have come to the fore.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-02T23:05:43Z",
-      "players": [
-        {
-          "element_id": 155,
-          "name": "Enzo",
-          "club": "MCI",
-          "held": false
-        },
-        {
-          "element_id": 399,
-          "name": "Cherki",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "c518490399075f75",
-      "headline": "Maresca finds solution to Fernandez problem as Man City's \u00a3125m man shines",
-      "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-02T23:05:43Z",
-      "players": [
-        {
-          "element_id": 155,
-          "name": "Enzo",
-          "club": "MCI",
-          "held": false
-        },
-        {
-          "element_id": 399,
-          "name": "Cherki",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "75f54676369a29b6",
-      "headline": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
-      "summary": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-02T23:00:02Z",
-      "players": [
-        {
-          "element_id": 582,
-          "name": "Madjo",
-          "club": "AVL",
           "held": false
         }
       ],
