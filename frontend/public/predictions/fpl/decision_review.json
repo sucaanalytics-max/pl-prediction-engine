@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "producer_version": 1,
-  "generated_at": "2026-12-01T04:14:44.346533+00:00",
+  "generated_at": "2026-12-04T18:49:49.981932+00:00",
   "season": "2627",
-  "observations": 11,
+  "observations": 12,
   "minimum_observations": 6,
   "aggregate": {
-    "gameweeks": 11,
+    "gameweeks": 12,
     "points_forgone_on_bench": 93,
     "foreseeable_bench_errors": 9,
-    "captain_agreement_rate": 0.6364,
+    "captain_agreement_rate": 0.6667,
     "captain_points_vs_engine": -16
   },
   "aggregate_reason": null,
@@ -887,6 +887,48 @@
         "agreed": true,
         "points_delta": 0
       }
+    },
+    {
+      "gameweek": 13,
+      "sealed_at": "2026-12-01T14:43:20.400675+00:00",
+      "seconds_before_deadline": 13599.599325,
+      "sealed_universe": 511,
+      "points": 84,
+      "fpl_points_on_bench": 0,
+      "transfers": 2,
+      "hit_cost": 0,
+      "submitted_eleven": [
+        1,
+        4,
+        40,
+        53,
+        112,
+        124,
+        166,
+        173,
+        249,
+        366,
+        411,
+        453,
+        496,
+        504,
+        566
+      ],
+      "submitted_bench": [],
+      "selection": {
+        "worst_starter": null,
+        "best_bench": null,
+        "bench_rated_higher": [],
+        "gap": null,
+        "misordered": false
+      },
+      "bench": [],
+      "captain": {
+        "chosen": 411,
+        "sealed_best": 411,
+        "agreed": true,
+        "points_delta": 0
+      }
     }
   ],
   "entry_id": 20945,
@@ -924,6 +966,7 @@
     "426": "B.Fernandes",
     "427": "Mbeumo",
     "445": "Thiaw",
+    "453": "Barnes",
     "464": "Wissa",
     "480": "Gibbs-White",
     "112": "Van Hecke",
