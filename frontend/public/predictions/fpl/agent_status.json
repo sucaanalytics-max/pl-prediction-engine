@@ -1,18 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:29:45.856166Z",
-  "phase": "refit",
-  "gameweek": 13,
-  "deadline": null,
-  "seconds_to_deadline": null,
-  "reason": "GW13 is settled but not scored",
+  "generated_at": "2026-12-05T07:07:28.558069Z",
+  "phase": "seal",
+  "gameweek": 14,
+  "deadline": "2026-12-05T11:00:00+00:00",
+  "seconds_to_deadline": 13951.713977,
+  "reason": "GW14 deadline in 3.9h",
   "needs_work": true,
-  "outstanding": [
-    {
-      "gameweek": 13,
-      "action": "score"
-    }
-  ],
+  "outstanding": [],
   "agent_ran": true,
   "explains_absence": "The agent computes projections, the evidence view and the message feed. It self-gates on phase, so those artifacts are absent \u2014 not broken \u2014 whenever nothing is due."
 }
