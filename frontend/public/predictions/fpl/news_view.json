@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T23:17:52.299643Z",
-  "n_dropped": 33,
+  "generated_at": "2026-12-10T11:26:11.510789Z",
+  "n_dropped": 44,
   "dropped_by_source": {
-    "bbc_football": 23,
-    "sky_football": 10
+    "bbc_football": 26,
+    "sky_football": 18
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 123,
+  "n_articles": 134,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
@@ -85,24 +85,6 @@
       "touches_squad": true
     },
     {
-      "digest": "10e63725d957cd06",
-      "headline": "Liverpool latest: Iraola reveals Van Dijk injury concern",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-08T14:00:00Z",
-      "players": [
-        {
-          "element_id": 356,
-          "name": "Virgil",
-          "club": "LIV",
-          "held": true
-        }
-      ],
-      "touches_squad": true
-    },
-    {
       "digest": "811132783ed77891",
       "headline": "How Kinsky became Tottenham's 'warrior' goalkeeper",
       "summary": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
@@ -119,6 +101,300 @@
         }
       ],
       "touches_squad": true
+    },
+    {
+      "digest": "27c6cb4fe3e6fdfe",
+      "headline": "Emery signs new Villa deal until 2031",
+      "summary": "Aston Villa manager Unai Emery signs a new contract that runs until 2031.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-10T11:03:43Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "22ce709022143c83",
+      "headline": "Emery signs new contract as Aston Villa boss",
+      "summary": "Aston Villa have announced that Unai Emery has signed a new long-term contract until 2031. The Spaniard has been in charge at Villa Park since November 2022, overseeing a spell of significant success at the club. He guided the club to the Europa League ti",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/emery-signs-new-contract-as-aston-villa-boss/",
+      "claimed_at": "2026-12-10T11:01:48Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "6df746aec47de3cd",
+      "headline": "Errors at the back, short in attack - Arsenal's issues exposed",
+      "summary": "Arsenal were handed a reality check by Real Madrid on Wednesday, thumped 4-2 at home in the Champions League.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13622232/arsenal-were-opened-up-by-real-madrid-but-champions-league-loss-also-highlighted-need-for-attacking-investment",
+      "claimed_at": "2026-12-10T10:45:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "4f3ca878bbcb3c87",
+      "headline": "Emery signs new long-term Aston Villa deal",
+      "summary": "Unai Emery has committed his future to Aston Villa by signing a new five-year deal at the club.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
+      "claimed_at": "2026-12-10T10:41:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "c28167b4e6ebfe5d",
+      "headline": "Man City latest: Should Cherki be starting ahead of 'coach's son' Fernandez?",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-10T10:30:00Z",
+      "players": [
+        {
+          "element_id": 155,
+          "name": "Enzo",
+          "club": "MCI",
+          "held": false
+        },
+        {
+          "element_id": 399,
+          "name": "Cherki",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "06724783b7562b10",
+      "headline": "Arsenal latest: How short-corner tactics against Real Madrid confused fans",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-10T10:22:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "a11027a07c621904",
+      "headline": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
+      "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-10T09:53:57Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "ba7d2de3a729bef2",
+      "headline": "CL: Who makes the top eight? Premier League clubs' route to the last 16",
+      "summary": "None of the Premier League teams won in matchweek six of the Champions League which leaves Liverpool as the only English side in the top eight with two matches to play.&#160;",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need",
+      "claimed_at": "2026-12-10T08:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "1d15fb45fdbb9de8",
+      "headline": "Arsenal equal unwanted 63-year record as winless run goes on",
+      "summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-10T00:19:27Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "896bf4934f17f6d9",
+      "headline": "How Liverpool's comeback kings were dethroned",
+      "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-10T00:18:14Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f360d5f705f19df5",
+      "headline": "What went wrong for Liverpool late on against Porto?",
+      "summary": "Champions League analysts Stephen Warnock, Nedum Onuoha and Rory Smith look at what went wrong for Liverpool after they conceded two late goals to lose at home to Porto.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-09T23:42:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "687760a892d74856",
+      "headline": "Iraola on van Dijk injury worry and Liverpool\u2019s defeat to Porto",
+      "summary": "Liverpool captain Virgil van Dijk missed the 2-1 Champions League defeat to Porto because of a swollen knee, Andoni Iraola has confirmed. The defender was left out of the squad after feeling pain following the weekend defeat to Chelsea",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/iraola-on-van-dijk-injury-worry-and-liverpools-defeat-to-porto/",
+      "claimed_at": "2026-12-09T23:28:28Z",
+      "players": [
+        {
+          "element_id": 356,
+          "name": "Virgil",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "c15ef6498015eff3",
+      "headline": "Papers: Man Utd not expecting director of football to be in place for January",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13622130/man-utd-not-expecting-director-of-football-to-be-in-place-for-january-transfer-window-paper-talk",
+      "claimed_at": "2026-12-09T23:22:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "165e8ebc9c20c62c",
+      "headline": "Arteta concerned by \u2018very unusual\u2019 Arsenal display in defeat to Real Madrid",
+      "summary": "Mikel Arteta says some aspects of Arsenal's performance in their 4-2 defeat to Real Madrid were &#8220;really strange&#8221;. The Gunners found themselves 2-0 down inside five minutes at the Emirates Stadium as they were han",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/arteta-concerned-by-very-unusual-arsenal-display-after-defeat-to-real-madrid/",
+      "claimed_at": "2026-12-09T23:19:08Z",
+      "players": [
+        {
+          "element_id": 25,
+          "name": "Gy\u00f6keres",
+          "club": "ARS",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "1fd4d6252c016ae4",
+      "headline": "How 'ruthless' Real Madrid were able to beat Arsenal",
+      "summary": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-09T23:17:37Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "80ed9956bbb032b9",
+      "headline": "Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose masterclass",
+      "summary": "Jose Mourinho revealed his Real Madrid team \"exploited Arsenal's DNA\" after the Spanish giants hammered the Gunners 4-2 in the Champions League.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
+      "claimed_at": "2026-12-09T23:02:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "976d817dc20e63ef",
@@ -697,6 +973,24 @@
       "touches_squad": false
     },
     {
+      "digest": "8d2a600eeeecd365",
+      "headline": "Villa latest: Emery signs new long-term deal",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-08T22:33:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "60eb0097f50ef922",
       "headline": "Why is Crystal Palace v Man United at 7pm on Sunday?",
       "summary": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
@@ -727,6 +1021,24 @@
           "element_id": 0,
           "name": null,
           "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "10e63725d957cd06",
+      "headline": "Liverpool latest: Iraola reveals Van Dijk injury concern",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-08T14:00:00Z",
+      "players": [
+        {
+          "element_id": 356,
+          "name": "Virgil",
+          "club": "LIV",
           "held": false
         }
       ],
@@ -985,24 +1297,6 @@
       "touches_squad": false
     },
     {
-      "digest": "fea3d842004f23c5",
-      "headline": "The lowest-quality title race in years? Man City and Co stumble again",
-      "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-05T23:50:16Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "2b398afeb7837098",
       "headline": "Brentford latest: The SCARY symmetry between the Bees' last two goals!",
       "summary": null,
@@ -1010,42 +1304,6 @@
       "tier": 3,
       "url": "https://www.skysports.com/football/live-blog/11095/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
       "claimed_at": "2026-12-05T23:35:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "3d99bec5c3fd27df",
-      "headline": "'No other team has our spirit' - Andrews on Man City draw",
-      "summary": "Brentford manager Keith Andrews believes his side showed a \"never say die\" attitude after a late equaliser earned them a point at home against Manchester City.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwj05nlp0nvvo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-05T23:21:46Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "951f3e6e792a6df9",
-      "headline": "Chaos, confusion and a game that nearly didn't happen",
-      "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-05T22:58:35Z",
       "players": [
         {
           "element_id": 0,
@@ -1069,42 +1327,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "31a8cc8fd0b108b8",
-      "headline": "Forest and Brighton both miss chances in goalless draw",
-      "summary": "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-05T22:46:33Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d2ead9207248b7a4",
-      "headline": "Calvert-Lewin double sees Leeds overcome Ipswich",
-      "summary": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-05T22:46:16Z",
-      "players": [
-        {
-          "element_id": 346,
-          "name": "Calvert-Lewin",
-          "club": "LEE",
           "held": false
         }
       ],
@@ -1201,42 +1423,6 @@
       "touches_squad": false
     },
     {
-      "digest": "586bb729d0c7ba41",
-      "headline": "Man Utd protests explained: Background, impact and what's next",
-      "summary": "Manchester United fans have been protesting against their owners for 21 years but the chaotic scenes at Carrington on Saturday represent a significant development in their ongoing campaign to force the Glazer family and Jim Ratcliffe out",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership",
-      "claimed_at": "2026-12-05T20:30:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "59f769cc5b039d9c",
-      "headline": "Poch vows to build bridges with fans after latest chapter in Man Utd chaos",
-      "summary": "Mauricio Pochettino said it is his job to build bridges between the club's hierarchy and fans in response to the protests that delayed Manchester United's 3-1 win over Coventry.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13620580/mauricio-pochettino-expresses-desire-to-build-bridges-between-man-utd-and-fans-after-training-ground-protest",
-      "claimed_at": "2026-12-05T20:07:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "c48339f0ea6648ed",
       "headline": "Pochettino hoping to \u2018build a bridge\u2019 with Man Utd fans amid protests before win over Coventry",
       "summary": "Mauricio Pochettino says he wants to \u201cbuild a bridge\u201d between Manchester United and their supporters after fan protests delayed kick-off before Saturday\u2019s 3-1 victory over Coventry City. United\u2019s preparati",
@@ -1244,24 +1430,6 @@
       "tier": 2,
       "url": "https://hayters.com/pochettino-hoping-to-build-a-bridge-with-man-utd-fans-amid-protests-before-win-over-coventry/",
       "claimed_at": "2026-12-05T20:04:54Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "0c2d7fe6181fff3b",
-      "headline": "Brighton held at Forest and now four PL games without a win",
-      "summary": "Nottingham Forest and Brighton had to settle for a point apiece after an entertaining goalless draw at the City Ground.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/report/559582",
-      "claimed_at": "2026-12-05T19:30:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1351,42 +1519,6 @@
       "touches_squad": false
     },
     {
-      "digest": "5973a542ff86f9bf",
-      "headline": "Man Utd claim first PL win since August after dramatic delays",
-      "summary": "FREE TO WATCH: Highlights from Manchester United's match against Coventry in the Premier League.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13620534/manchester-united-3-1-coventry-premier-league-highlights",
-      "claimed_at": "2026-12-05T18:45:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "3a3a27cc9b085ee0",
-      "headline": "Man Utd earn first win under Pochettino after protests delay game vs Coventry",
-      "summary": "Manchester United ended their 11-game winless run with a 3-1 victory over Coventry at Old Trafford despite fan protests delaying the kick-off time.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
-      "claimed_at": "2026-12-05T18:35:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "47d67d079bea720c",
       "headline": "Farke hails Leeds\u2019 mentality and gives update on Okafor after late win over Ipswich",
       "summary": "Daniel Farke has played down concerns over Noah Okafor after the Leeds United attacker was forced off at half-time during their dramatic win over Ipswich Town. Okafor was suffering with a calf injury and was unable t",
@@ -1405,60 +1537,6 @@
       "touches_squad": false
     },
     {
-      "digest": "968870ca0e071294",
-      "headline": "Hits and misses: Caicedo energises Chelsea while Liverpool's progress stalls",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses",
-      "claimed_at": "2026-12-05T18:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "ece07a6b6699bcf7",
-      "headline": "Palace crumble again to surrender three-goal lead at Villa",
-      "summary": "Crystal Palace suffered a second late collapse in four days as they conspired to blow a three-goal lead in the final 16 minutes and draw 3-3 at Aston Villa to remain rooted to the bottom of the Premier League.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/report/559574",
-      "claimed_at": "2026-12-05T17:25:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "b9b68b0a18d345fa",
-      "headline": "Villa stage dramatic three goal second-half comeback to draw with Palace",
-      "summary": "FREE TO WATCH: Highlights from Aston Villa's match against Crystal Palace in the Premier League.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13620476/aston-villa-3-3-crystal-palace-premier-league-highlights",
-      "claimed_at": "2026-12-05T17:23:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "67d8a736893320a9",
       "headline": "Nottm Forest v Brighton team news: Kostoulas benched",
       "summary": "Two changes for Brighton, one for Forest The post Nottm Forest v Brighton team news: Kostoulas benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1471,30 +1549,6 @@
           "element_id": 138,
           "name": "Kostoulas",
           "club": "BHA",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "84401b89c1e9cfb5",
-      "headline": "Calvert-Lewin's late strike snatches win for Leeds",
-      "summary": "Dominic Calvert-Lewin scored twice as Leeds beat Ipswich 2-1 at Elland Road, his second goal sealing the win when he headed home Lukas Nmecha's cross in stoppage time after Florentino had brought the visitors level.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/report/559579",
-      "claimed_at": "2026-12-05T17:15:00Z",
-      "players": [
-        {
-          "element_id": 346,
-          "name": "Calvert-Lewin",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 347,
-          "name": "Nmecha",
-          "club": "LEE",
           "held": false
         }
       ],
@@ -1628,60 +1682,6 @@
       "tier": 3,
       "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/chelsea-v-liverpool-team-news-three-changes-apiece",
       "claimed_at": "2026-12-05T11:35:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "8a1022f9bee8f480",
-      "headline": "Chelsea 3-0 Liverpool LIVE \u2013 Barcola sent off as Estevao seals win for Chelsea",
-      "summary": "&#8220;{rsn-live-v2}&#8221; The post Chelsea 3-0 Liverpool LIVE - Barcola sent off as Estevao seals win for Chelsea appeared first on Hayters.",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/chelsea-v-liverpool-live-team-news-updates-and-reaction/",
-      "claimed_at": "2026-12-05T10:38:51Z",
-      "players": [
-        {
-          "element_id": 627,
-          "name": "Barcola",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "04f1977782fb3ff2",
-      "headline": "Is Man Utd\u2019s fixture reason enough to Free Hit in Gameweek 14?",
-      "summary": "FPL Milanista, who has 11 top 25k finishes, shares his thoughts The post Is Man Utd's fixture reason enough to Free Hit in Gameweek 14? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/05/is-man-utds-fixture-reason-enough-to-free-hit-in-gameweek-14",
-      "claimed_at": "2026-12-05T01:45:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "58a685fbffb6a91f",
-      "headline": "Joao Pedro set to return in FPL Gameweek 15 or 16",
-      "summary": "An update on the Chelsea striker from Joao Pedro The post Joao Pedro set to return in FPL Gameweek 15 or 16 appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/04/joao-pedro-set-to-return-in-fpl-gameweek-15-or-16",
-      "claimed_at": "2026-12-04T23:55:00Z",
       "players": [
         {
           "element_id": 0,
