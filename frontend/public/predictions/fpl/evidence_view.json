@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T13:42:05.440231Z",
+  "generated_at": "2026-12-10T04:38:15.043793Z",
   "gameweek": 15,
   "players": [
     {
@@ -440,6 +440,76 @@
       "needs_attention": true
     },
     {
+      "element_id": 367,
+      "player_name": "Gakpo",
+      "club": "Liverpool",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 100,
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 2,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "ad6ec358662505a1",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-11-22T16:30:05.520808Z",
+              "observed_at": "2026-12-08T15:59:22.690140Z",
+              "quote": "Calf injury - 50% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            },
+            {
+              "claim_id": "a725151bcd9308eb",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-11-22T16:30:05.520808Z",
+              "observed_at": "2026-12-08T15:59:22.690140Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        },
+        {
+          "claim_type": "return_date",
+          "resolved_value": "2026-12-12",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "0b65b2a4708a84cb",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "return_date",
+              "value": "2026-12-12",
+              "claimed_at": "2026-11-22T16:30:05.520808Z",
+              "observed_at": "2026-12-06T16:53:58.150495Z",
+              "quote": "Calf injury - Expected back 12 Dec",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 2,
+      "needs_attention": false
+    },
+    {
       "element_id": 268,
       "player_name": "King",
       "club": "Fulham",
@@ -569,76 +639,6 @@
               "claimed_at": "2026-12-06T14:30:06.458086Z",
               "observed_at": "2026-12-06T16:53:58.150495Z",
               "quote": null,
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        }
-      ],
-      "total_conflicts": 1,
-      "needs_attention": false
-    },
-    {
-      "element_id": 367,
-      "player_name": "Gakpo",
-      "club": "Liverpool",
-      "entries": [
-        {
-          "claim_type": "chance_of_playing",
-          "resolved_value": 50,
-          "rule": "tier_precedence",
-          "n_conflicts": 1,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "ad6ec358662505a1",
-              "source": "fpl_news_parse",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 50,
-              "claimed_at": "2026-11-22T16:30:05.520808Z",
-              "observed_at": "2026-12-08T15:59:22.690140Z",
-              "quote": "Calf injury - 50% chance of playing",
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            },
-            {
-              "claim_id": "a725151bcd9308eb",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 50,
-              "claimed_at": "2026-11-22T16:30:05.520808Z",
-              "observed_at": "2026-12-08T15:59:22.690140Z",
-              "quote": null,
-              "url": null,
-              "verdict": "lost",
-              "beaten_by": "tier_precedence"
-            }
-          ]
-        },
-        {
-          "claim_type": "return_date",
-          "resolved_value": "2026-12-12",
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "0b65b2a4708a84cb",
-              "source": "fpl_news_parse",
-              "source_tier": 1,
-              "claim_type": "return_date",
-              "value": "2026-12-12",
-              "claimed_at": "2026-11-22T16:30:05.520808Z",
-              "observed_at": "2026-12-06T16:53:58.150495Z",
-              "quote": "Calf injury - Expected back 12 Dec",
               "url": null,
               "verdict": "won",
               "beaten_by": null
@@ -1200,63 +1200,6 @@
       "needs_attention": false
     },
     {
-      "element_id": 357,
-      "player_name": "Frimpong",
-      "club": "Liverpool",
-      "entries": [
-        {
-          "claim_type": "chance_of_playing",
-          "resolved_value": 75,
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "10b79b9945e4b471",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-05T12:30:05.588486Z",
-              "observed_at": "2026-12-05T18:28:09.434399Z",
-              "quote": null,
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        },
-        {
-          "claim_type": "status",
-          "resolved_value": "d",
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "a6c8496a9ee81407",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "status",
-              "value": "d",
-              "claimed_at": "2026-12-05T12:30:05.588486Z",
-              "observed_at": "2026-12-05T18:28:09.434399Z",
-              "quote": null,
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        }
-      ],
-      "total_conflicts": 0,
-      "needs_attention": false
-    },
-    {
       "element_id": 372,
       "player_name": "Mac Allister",
       "club": "Liverpool",
@@ -1639,10 +1582,10 @@
     }
   ],
   "counts": {
-    "n_claims": 202,
-    "n_players_with_claims": 51,
-    "n_players_shown": 23,
-    "n_escalations": 6,
+    "n_claims": 248,
+    "n_players_with_claims": 62,
+    "n_players_shown": 22,
+    "n_escalations": 7,
     "n_players_resolved": 37
   }
 }
