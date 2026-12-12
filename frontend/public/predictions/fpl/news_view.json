@@ -1,17 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T21:27:56.395390Z",
-  "n_dropped": 32,
+  "generated_at": "2026-12-12T11:24:56.903257Z",
+  "n_dropped": 47,
   "dropped_by_source": {
-    "bbc_football": 14,
-    "sky_football": 18
+    "bbc_football": 21,
+    "fantasyfootballscout": 1,
+    "sky_football": 25
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 122,
+  "n_articles": 137,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
+    {
+      "digest": "f1069d5adcd11b1a",
+      "headline": "Man City & Liverpool eye Kayode - Saturday's gossip",
+      "summary": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-11T22:11:22Z",
+      "players": [
+        {
+          "element_id": 88,
+          "name": "Kayode",
+          "club": "BRE",
+          "held": false
+        },
+        {
+          "element_id": 411,
+          "name": "Haaland",
+          "club": "MCI",
+          "held": true
+        },
+        {
+          "element_id": 464,
+          "name": "Wissa",
+          "club": "NEW",
+          "held": false
+        }
+      ],
+      "touches_squad": true
+    },
     {
       "digest": "fc11ad0b0ec97797",
       "headline": "Why has Liverpool's uptick stalled under Iraola?",
@@ -97,10 +128,262 @@
           "element_id": 481,
           "name": "Anderson",
           "club": "MCI",
-          "held": false
+          "held": true
         }
       ],
       "touches_squad": true
+    },
+    {
+      "digest": "6b93e2cab2348a69",
+      "headline": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-12T08:06:20Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "df519aeb34fdc5a6",
+      "headline": "Maresca faces Chelsea reunion after bitter separation",
+      "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-12T07:54:23Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "aa622f07551ef052",
+      "headline": "Busy schedule exposes Liverpool squad - will they act in January?",
+      "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-12T07:33:23Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "afa334ad16d1fa6c",
+      "headline": "Ipswich v Newcastle predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Ipswich v Newcastle predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/ipswich-v-newcastle-predicted-line-ups-fpl-team-news",
+      "claimed_at": "2026-12-12T02:26:43Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "855ff1897817b985",
+      "headline": "Fulham v Brentford predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Fulham v Brentford predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/fulham-v-brentford-predicted-line-ups-fpl-team-news",
+      "claimed_at": "2026-12-12T02:26:40Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "687851ee2e4c09be",
+      "headline": "Liverpool v Leeds predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Liverpool v Leeds predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/liverpool-v-leeds-predicted-line-ups-fpl-team-news",
+      "claimed_at": "2026-12-12T02:25:57Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "88319a7a18b56ee7",
+      "headline": "Arsenal v Bournemouth predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Arsenal v Bournemouth predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/arsenal-v-bournemouth-predicted-line-ups-fpl-team-news-2",
+      "claimed_at": "2026-12-12T02:24:55Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "6f4a98bda82572d1",
+      "headline": "Brighton v Everton predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Brighton v Everton predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/brighton-v-everton-predicted-line-ups-fpl-team-news-2",
+      "claimed_at": "2026-12-12T02:24:43Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "385f6d2f7741ddef",
+      "headline": "Man City v Chelsea predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Man City v Chelsea predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/man-city-v-chelsea-predicted-line-ups-fpl-team-news",
+      "claimed_at": "2026-12-12T02:24:29Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "a67b5e1caf94bbf5",
+      "headline": "Sunderland v Nott\u2019m Forest predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Sunderland v Nott'm Forest predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/sunderland-v-nottm-forest-predicted-line-ups-fpl-team-news-2",
+      "claimed_at": "2026-12-12T02:23:10Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "8d8e658238c9fefb",
+      "headline": "Coventry v Aston Villa predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Coventry v Aston Villa predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/coventry-v-aston-villa-predicted-line-ups-fpl-team-news",
+      "claimed_at": "2026-12-12T02:22:32Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "74d5425e7c684d87",
+      "headline": "Crystal Palace v Man United predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Crystal Palace v Man United predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/crystal-palace-v-man-united-predicted-line-ups-fpl-team-news-2",
+      "claimed_at": "2026-12-12T02:22:06Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "4d1d60b6533e35a7",
+      "headline": "Hull v Tottenham predicted line-ups + FPL team news",
+      "summary": "Team form, absentees and our predicted XIs The post Hull v Tottenham predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/hull-v-tottenham-predicted-line-ups-fpl-team-news",
+      "claimed_at": "2026-12-12T02:21:50Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "943350bfb7c52ea4",
+      "headline": "Former France and Spurs keeper Lloris retires at 39",
+      "summary": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-11T22:03:32Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "23edd2fced8c5824",
@@ -379,6 +662,24 @@
       "touches_squad": false
     },
     {
+      "digest": "9a0c5f47bde8a656",
+      "headline": "Knock - Unknown return date",
+      "summary": null,
+      "source": "fpl_news_parse",
+      "tier": 1,
+      "url": null,
+      "claimed_at": "2026-12-11T15:00:06.153300Z",
+      "players": [
+        {
+          "element_id": 93,
+          "name": "Schuster",
+          "club": "BRE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "943a96f97152ffc3",
       "headline": "Investigation opened into Man City accountants",
       "summary": null,
@@ -565,6 +866,24 @@
       "touches_squad": false
     },
     {
+      "digest": "1a040c26ba02d2e3",
+      "headline": "Robertson's Man City education helping him excel in new role at Cardiff",
+      "summary": "Alex Robertson casually reels off the names of Rodri, Kevin De Bruyne and Ilkay Gundogan as though it is completely normal to count the three elite midfielders as former team-mates.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13622320/alex-robertson-exclusive-cardiff-city-midfielder-on-flourishing-in-his-new-role-under-brian-barry-murphy",
+      "claimed_at": "2026-12-11T10:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "5a630039346760df",
       "headline": "207? 77? 42? Calculating how many points Man City could be deducted",
       "summary": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?",
@@ -613,6 +932,24 @@
           "element_id": 0,
           "name": null,
           "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "0db27eedc28c5d58",
+      "headline": "Calm, balance & line-breaking passing: What Nyoni brings to Liverpool's midfield",
+      "summary": "Curtis Jones' departure from Anfield last summer left Liverpool looking short of options in midfield - but Trey Nyoni's emergence this season has extinguished any such concerns, while also giving head coach Andoni Iraol",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
+      "claimed_at": "2026-12-11T08:00:00Z",
+      "players": [
+        {
+          "element_id": 375,
+          "name": "Nyoni",
+          "club": "LIV",
           "held": false
         }
       ],
@@ -901,6 +1238,18 @@
           "element_id": 643,
           "name": "Chilwell",
           "club": "CRY",
+          "held": false
+        },
+        {
+          "element_id": 347,
+          "name": "Nmecha",
+          "club": "LEE",
+          "held": false
+        },
+        {
+          "element_id": 491,
+          "name": "Igor Jesus",
+          "club": "NFO",
           "held": false
         }
       ],
@@ -1201,102 +1550,6 @@
       "touches_squad": false
     },
     {
-      "digest": "6df746aec47de3cd",
-      "headline": "Errors at the back, short in attack - Arsenal's issues exposed",
-      "summary": "Arsenal were handed a reality check by Real Madrid on Wednesday, thumped 4-2 at home in the Champions League.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13622232/arsenal-were-opened-up-by-real-madrid-but-champions-league-loss-also-highlighted-need-for-attacking-investment",
-      "claimed_at": "2026-12-10T10:45:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "4f3ca878bbcb3c87",
-      "headline": "Emery signs new long-term Aston Villa deal",
-      "summary": "Unai Emery has committed his future to Aston Villa by signing a new five-year deal at the club.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
-      "claimed_at": "2026-12-10T10:41:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "c28167b4e6ebfe5d",
-      "headline": "Man City latest: Should Cherki be starting ahead of 'coach's son' Fernandez?",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-10T10:30:00Z",
-      "players": [
-        {
-          "element_id": 155,
-          "name": "Enzo",
-          "club": "MCI",
-          "held": false
-        },
-        {
-          "element_id": 399,
-          "name": "Cherki",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "06724783b7562b10",
-      "headline": "Arsenal latest: How short-corner tactics against Real Madrid confused fans",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-10T10:22:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "91f74184116a0d90",
-      "headline": "Arsenal latest: Arteta gives timeframe for Saka's return from injury",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-10T10:22:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "a11027a07c621904",
       "headline": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
       "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
@@ -1304,78 +1557,6 @@
       "tier": 3,
       "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
       "claimed_at": "2026-12-10T09:53:57Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "ba7d2de3a729bef2",
-      "headline": "CL: Who makes the top eight? Premier League clubs' route to the last 16",
-      "summary": "None of the Premier League teams won in matchweek six of the Champions League which leaves Liverpool as the only English side in the top eight with two matches to play.&#160;",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13621929/champions-league-last-16-qualification-and-play-offs-what-arsenal-liverpool-villa-man-city-and-man-utd-need",
-      "claimed_at": "2026-12-10T08:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "1d15fb45fdbb9de8",
-      "headline": "Arsenal equal unwanted 63-year record as winless run goes on",
-      "summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-10T00:19:27Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "896bf4934f17f6d9",
-      "headline": "How Liverpool's comeback kings were dethroned",
-      "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-10T00:18:14Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f360d5f705f19df5",
-      "headline": "What went wrong for Liverpool late on against Porto?",
-      "summary": "Champions League analysts Stephen Warnock, Nedum Onuoha and Rory Smith look at what went wrong for Liverpool after they conceded two late goals to lose at home to Porto.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-09T23:42:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1405,24 +1586,6 @@
       "touches_squad": false
     },
     {
-      "digest": "2088527be701fb7a",
-      "headline": "Papers: Arsenal drop Vini Jr move",
-      "summary": "The top stories and transfer rumours from Friday's newspapers...",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
-      "claimed_at": "2026-12-09T23:22:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "165e8ebc9c20c62c",
       "headline": "Arteta concerned by \u2018very unusual\u2019 Arsenal display in defeat to Real Madrid",
       "summary": "Mikel Arteta says some aspects of Arsenal's performance in their 4-2 defeat to Real Madrid were &#8220;really strange&#8221;. The Gunners found themselves 2-0 down inside five minutes at the Emirates Stadium as they were han",
@@ -1441,84 +1604,6 @@
       "touches_squad": false
     },
     {
-      "digest": "1fd4d6252c016ae4",
-      "headline": "How 'ruthless' Real Madrid were able to beat Arsenal",
-      "summary": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-09T23:17:37Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "976d817dc20e63ef",
-      "headline": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-      "summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-09T22:40:46Z",
-      "players": [
-        {
-          "element_id": 418,
-          "name": "Maguire",
-          "club": "MUN",
-          "held": false
-        },
-        {
-          "element_id": 419,
-          "name": "Martinez",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "526a4730c32ae575",
-      "headline": "Liverpool stunned as Porto fight back to win at Anfield",
-      "summary": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-09T22:26:09Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "5ae9db60f08dfdfd",
-      "headline": "Real Madrid beat Arsenal in six-goal Champions League thriller",
-      "summary": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-09T22:17:22Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "761763bcad148997",
       "headline": "Real Madrid hand Arsenal their first Champions League defeat of campaign",
       "summary": "Arsenal suffered their first Champions League defeat of the season as Real Madrid claimed a 4-2 victory in a frantic encounter at the Emirates Stadium. Kylian Mbapp\u00e9 scored twice for Jose Mourinho\u2019s side, while Yan Diomande and",
@@ -1526,60 +1611,6 @@
       "tier": 2,
       "url": "https://hayters.com/real-madrid-hand-arsenal-their-first-champions-league-defeat-of-campaign/",
       "claimed_at": "2026-12-09T22:04:27Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "5fa9bfd1550af3af",
-      "headline": "'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes",
-      "summary": "Kylian Mbappe and Yan Diomande fire Real Madrid two goals up in the opening four minutes as they take on Arsenal in the Champions League.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-09T21:59:44Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "6db9c9f3975a197f",
-      "headline": "Barcelona strike late to beat Manchester City",
-      "summary": "Raphinha scores late winner for Barcelona as they edge past Manchester City 2-1 at the Camp Nou, to make it five wins from six in the league phase of the Champions League.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-09T21:59:38Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "84e170ebd1643afe",
-      "headline": "Villa fall short of impressive win as PSG snatch late draw",
-      "summary": "Aston Villa fall just short of a memorable win as Paris St-Germain score an 88th minute equaliser to snatch a 1-1 draw at Villa Park to maintain their unbeaten record in the league phase of the Champions League.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-09T21:59:35Z",
       "players": [
         {
           "element_id": 0,
@@ -1687,24 +1718,6 @@
           "element_id": 416,
           "name": "De Ligt",
           "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "13186a8d9938c67d",
-      "headline": "Is it time to buy Brentford players in FPL \u2013 and which ones?",
-      "summary": "The Bees top the ticker over the next five Gameweeks The post Is it time to buy Brentford players in FPL - and which ones? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/09/is-it-time-to-buy-brentford-players-in-fpl-and-which-ones",
-      "claimed_at": "2026-12-09T11:45:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
           "held": false
         }
       ],
