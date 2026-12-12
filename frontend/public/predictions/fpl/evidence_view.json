@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T10:21:09.937939Z",
+  "generated_at": "2026-12-12T03:34:59.471557Z",
   "gameweek": 15,
   "players": [
     {
@@ -440,6 +440,146 @@
       "needs_attention": true
     },
     {
+      "element_id": 268,
+      "player_name": "King",
+      "club": "Fulham",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 0,
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 2,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "6e658afed23f1a1c",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-06T17:00:06.555944Z",
+              "observed_at": "2026-12-06T23:04:58.129214Z",
+              "quote": "Ankle injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            },
+            {
+              "claim_id": "244eb5bf6dba5958",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-06T17:00:06.555944Z",
+              "observed_at": "2026-12-06T23:04:58.129214Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "i",
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "5baab4c0f0e82d56",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-06T17:00:06.555944Z",
+              "observed_at": "2026-12-06T23:04:58.129214Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 3,
+      "needs_attention": false
+    },
+    {
+      "element_id": 269,
+      "player_name": "Sessegnon",
+      "club": "Fulham",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 0,
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 2,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "dea2321c75c0c324",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-06T14:30:06.458086Z",
+              "observed_at": "2026-12-06T16:53:58.150495Z",
+              "quote": "Thigh injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            },
+            {
+              "claim_id": "7b7f45c4436f5d7d",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-06T14:30:06.458086Z",
+              "observed_at": "2026-12-06T16:53:58.150495Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "i",
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "f9c5f7b7bdb6fdb0",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-06T14:30:06.458086Z",
+              "observed_at": "2026-12-06T16:53:58.150495Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 3,
+      "needs_attention": false
+    },
+    {
       "element_id": 367,
       "player_name": "Gakpo",
       "club": "Liverpool",
@@ -643,114 +783,171 @@
       "needs_attention": true
     },
     {
-      "element_id": 268,
-      "player_name": "King",
+      "element_id": 635,
+      "player_name": "Larsson",
       "club": "Fulham",
       "entries": [
         {
           "claim_type": "chance_of_playing",
-          "resolved_value": 75,
-          "rule": "tier_precedence",
+          "resolved_value": 0,
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 2,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "524ff2bb94a52b15",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-06T15:00:05.894880Z",
+              "observed_at": "2026-12-06T16:53:58.150495Z",
+              "quote": "Unspecified injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            },
+            {
+              "claim_id": "3cb4a444481235c0",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-06T15:00:05.894880Z",
+              "observed_at": "2026-12-06T16:53:58.150495Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "i",
+          "rule": "live_bootstrap_authority",
           "n_conflicts": 1,
           "n_dropped": 0,
           "unresolved": false,
           "escalation": null,
           "claims": [
             {
-              "claim_id": "6e658afed23f1a1c",
-              "source": "fpl_news_parse",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-06T17:00:06.555944Z",
-              "observed_at": "2026-12-06T23:04:58.129214Z",
-              "quote": "Ankle injury - 75% chance of playing",
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            },
-            {
-              "claim_id": "244eb5bf6dba5958",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-06T17:00:06.555944Z",
-              "observed_at": "2026-12-06T23:04:58.129214Z",
-              "quote": null,
-              "url": null,
-              "verdict": "lost",
-              "beaten_by": "tier_precedence"
-            }
-          ]
-        },
-        {
-          "claim_type": "status",
-          "resolved_value": "d",
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "5baab4c0f0e82d56",
+              "claim_id": "f1dca814e929e3df",
               "source": "fpl_bootstrap",
               "source_tier": 1,
               "claim_type": "status",
               "value": "d",
-              "claimed_at": "2026-12-06T17:00:06.555944Z",
-              "observed_at": "2026-12-06T23:04:58.129214Z",
+              "claimed_at": "2026-12-06T15:00:05.894880Z",
+              "observed_at": "2026-12-06T16:53:58.150495Z",
               "quote": null,
               "url": null,
-              "verdict": "won",
-              "beaten_by": null
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
             }
           ]
         }
       ],
-      "total_conflicts": 1,
+      "total_conflicts": 3,
       "needs_attention": false
     },
     {
-      "element_id": 269,
-      "player_name": "Sessegnon",
-      "club": "Fulham",
+      "element_id": 336,
+      "player_name": "Okafor",
+      "club": "Leeds",
       "entries": [
         {
           "claim_type": "chance_of_playing",
-          "resolved_value": 75,
-          "rule": "tier_precedence",
+          "resolved_value": 0,
+          "rule": "live_bootstrap_authority",
           "n_conflicts": 1,
           "n_dropped": 0,
           "unresolved": false,
           "escalation": null,
           "claims": [
             {
-              "claim_id": "dea2321c75c0c324",
-              "source": "fpl_news_parse",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-06T14:30:06.458086Z",
-              "observed_at": "2026-12-06T16:53:58.150495Z",
-              "quote": "Thigh injury - 75% chance of playing",
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            },
-            {
-              "claim_id": "7b7f45c4436f5d7d",
+              "claim_id": "0f6a2ee0a86dc518",
               "source": "fpl_bootstrap",
               "source_tier": 1,
               "claim_type": "chance_of_playing",
               "value": 75,
-              "claimed_at": "2026-12-06T14:30:06.458086Z",
-              "observed_at": "2026-12-06T16:53:58.150495Z",
+              "claimed_at": "2026-12-05T19:00:05.944794Z",
+              "observed_at": "2026-12-06T07:59:27.561436Z",
               "quote": null,
               "url": null,
               "verdict": "lost",
-              "beaten_by": "tier_precedence"
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "i",
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "3809aa2e69830479",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-05T19:00:05.944794Z",
+              "observed_at": "2026-12-06T07:59:27.561436Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 2,
+      "needs_attention": false
+    },
+    {
+      "element_id": 356,
+      "player_name": "Virgil",
+      "club": "Liverpool",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 50,
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 2,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "976a85df5b20e88c",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-10T07:00:06.082425Z",
+              "observed_at": "2026-12-10T20:16:43.264596Z",
+              "quote": "Knee injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            },
+            {
+              "claim_id": "0b2657115aa29a8c",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-10T07:00:06.082425Z",
+              "observed_at": "2026-12-10T20:16:43.264596Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
             }
           ]
         },
@@ -764,13 +961,13 @@
           "escalation": null,
           "claims": [
             {
-              "claim_id": "f9c5f7b7bdb6fdb0",
+              "claim_id": "3467a7d7c747e0e7",
               "source": "fpl_bootstrap",
               "source_tier": 1,
               "claim_type": "status",
               "value": "d",
-              "claimed_at": "2026-12-06T14:30:06.458086Z",
-              "observed_at": "2026-12-06T16:53:58.150495Z",
+              "claimed_at": "2026-12-10T07:00:06.082425Z",
+              "observed_at": "2026-12-10T20:16:43.264596Z",
               "quote": null,
               "url": null,
               "verdict": "won",
@@ -779,7 +976,77 @@
           ]
         }
       ],
-      "total_conflicts": 1,
+      "total_conflicts": 2,
+      "needs_attention": false
+    },
+    {
+      "element_id": 419,
+      "player_name": "Martinez",
+      "club": "Man Utd",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 25,
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 2,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "7623a75a556c1516",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-07T15:00:06.115927Z",
+              "observed_at": "2026-12-08T15:59:22.690140Z",
+              "quote": "Unspecified injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            },
+            {
+              "claim_id": "1462b391a4d1ae27",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-07T15:00:06.115927Z",
+              "observed_at": "2026-12-08T15:59:22.690140Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "c3d0df6fadfc6a25",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-07T15:00:06.115927Z",
+              "observed_at": "2026-12-08T15:59:22.690140Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 2,
       "needs_attention": false
     },
     {
@@ -840,76 +1107,6 @@
               "claim_type": "status",
               "value": "d",
               "claimed_at": "2026-11-23T12:00:05.467109Z",
-              "observed_at": "2026-12-10T20:16:43.264596Z",
-              "quote": null,
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        }
-      ],
-      "total_conflicts": 1,
-      "needs_attention": false
-    },
-    {
-      "element_id": 356,
-      "player_name": "Virgil",
-      "club": "Liverpool",
-      "entries": [
-        {
-          "claim_type": "chance_of_playing",
-          "resolved_value": 75,
-          "rule": "tier_precedence",
-          "n_conflicts": 1,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "976a85df5b20e88c",
-              "source": "fpl_news_parse",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-10T07:00:06.082425Z",
-              "observed_at": "2026-12-10T20:16:43.264596Z",
-              "quote": "Knee injury - 75% chance of playing",
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            },
-            {
-              "claim_id": "0b2657115aa29a8c",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-10T07:00:06.082425Z",
-              "observed_at": "2026-12-10T20:16:43.264596Z",
-              "quote": null,
-              "url": null,
-              "verdict": "lost",
-              "beaten_by": "tier_precedence"
-            }
-          ]
-        },
-        {
-          "claim_type": "status",
-          "resolved_value": "d",
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "3467a7d7c747e0e7",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "status",
-              "value": "d",
-              "claimed_at": "2026-12-10T07:00:06.082425Z",
               "observed_at": "2026-12-10T20:16:43.264596Z",
               "quote": null,
               "url": null,
@@ -993,9 +1190,9 @@
       "needs_attention": false
     },
     {
-      "element_id": 419,
-      "player_name": "Martinez",
-      "club": "Man Utd",
+      "element_id": 536,
+      "player_name": "Reinildo",
+      "club": "Sunderland",
       "entries": [
         {
           "claim_type": "chance_of_playing",
@@ -1007,27 +1204,27 @@
           "escalation": null,
           "claims": [
             {
-              "claim_id": "7623a75a556c1516",
-              "source": "fpl_news_parse",
+              "claim_id": "ad9fff54d8573663",
+              "source": "fpl_bootstrap",
               "source_tier": 1,
               "claim_type": "chance_of_playing",
               "value": 75,
-              "claimed_at": "2026-12-07T15:00:06.115927Z",
-              "observed_at": "2026-12-08T15:59:22.690140Z",
-              "quote": "Unspecified injury - 75% chance of playing",
+              "claimed_at": "2026-12-11T07:30:06.365141Z",
+              "observed_at": "2026-12-11T10:21:39.461530Z",
+              "quote": null,
               "url": null,
               "verdict": "won",
               "beaten_by": null
             },
             {
-              "claim_id": "1462b391a4d1ae27",
-              "source": "fpl_bootstrap",
+              "claim_id": "52b7152f7a55cb19",
+              "source": "fpl_news_parse",
               "source_tier": 1,
               "claim_type": "chance_of_playing",
               "value": 75,
-              "claimed_at": "2026-12-07T15:00:06.115927Z",
-              "observed_at": "2026-12-08T15:59:22.690140Z",
-              "quote": null,
+              "claimed_at": "2026-12-11T07:30:06.365141Z",
+              "observed_at": "2026-12-11T10:21:39.461530Z",
+              "quote": "Unspecified injury - 75% chance of playing",
               "url": null,
               "verdict": "lost",
               "beaten_by": "tier_precedence"
@@ -1044,13 +1241,13 @@
           "escalation": null,
           "claims": [
             {
-              "claim_id": "c3d0df6fadfc6a25",
+              "claim_id": "ba8bac7d086204ab",
               "source": "fpl_bootstrap",
               "source_tier": 1,
               "claim_type": "status",
               "value": "d",
-              "claimed_at": "2026-12-07T15:00:06.115927Z",
-              "observed_at": "2026-12-08T15:59:22.690140Z",
+              "claimed_at": "2026-12-11T07:30:06.365141Z",
+              "observed_at": "2026-12-11T10:21:39.461530Z",
               "quote": null,
               "url": null,
               "verdict": "won",
@@ -1063,9 +1260,9 @@
       "needs_attention": false
     },
     {
-      "element_id": 635,
-      "player_name": "Larsson",
-      "club": "Fulham",
+      "element_id": 545,
+      "player_name": "Sadiki",
+      "club": "Sunderland",
       "entries": [
         {
           "claim_type": "chance_of_playing",
@@ -1077,27 +1274,27 @@
           "escalation": null,
           "claims": [
             {
-              "claim_id": "524ff2bb94a52b15",
-              "source": "fpl_news_parse",
+              "claim_id": "86a43368f36605f3",
+              "source": "fpl_bootstrap",
               "source_tier": 1,
               "claim_type": "chance_of_playing",
               "value": 75,
-              "claimed_at": "2026-12-06T15:00:05.894880Z",
-              "observed_at": "2026-12-06T16:53:58.150495Z",
-              "quote": "Unspecified injury - 75% chance of playing",
+              "claimed_at": "2026-12-10T21:30:06.667726Z",
+              "observed_at": "2026-12-11T10:21:39.461530Z",
+              "quote": null,
               "url": null,
               "verdict": "won",
               "beaten_by": null
             },
             {
-              "claim_id": "3cb4a444481235c0",
-              "source": "fpl_bootstrap",
+              "claim_id": "3216b5a279e0f758",
+              "source": "fpl_news_parse",
               "source_tier": 1,
               "claim_type": "chance_of_playing",
               "value": 75,
-              "claimed_at": "2026-12-06T15:00:05.894880Z",
-              "observed_at": "2026-12-06T16:53:58.150495Z",
-              "quote": null,
+              "claimed_at": "2026-12-10T21:30:06.667726Z",
+              "observed_at": "2026-12-11T10:21:39.461530Z",
+              "quote": "Calf injury - 75% chance of playing",
               "url": null,
               "verdict": "lost",
               "beaten_by": "tier_precedence"
@@ -1114,13 +1311,13 @@
           "escalation": null,
           "claims": [
             {
-              "claim_id": "f1dca814e929e3df",
+              "claim_id": "d88984131e0d88b2",
               "source": "fpl_bootstrap",
               "source_tier": 1,
               "claim_type": "status",
               "value": "d",
-              "claimed_at": "2026-12-06T15:00:05.894880Z",
-              "observed_at": "2026-12-06T16:53:58.150495Z",
+              "claimed_at": "2026-12-10T21:30:06.667726Z",
+              "observed_at": "2026-12-11T10:21:39.461530Z",
               "quote": null,
               "url": null,
               "verdict": "won",
@@ -1335,63 +1532,6 @@
               "claimed_at": "2026-12-06T14:30:06.430550Z",
               "observed_at": "2026-12-06T16:53:58.150495Z",
               "quote": "Suspended until 19 Dec",
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        }
-      ],
-      "total_conflicts": 0,
-      "needs_attention": false
-    },
-    {
-      "element_id": 336,
-      "player_name": "Okafor",
-      "club": "Leeds",
-      "entries": [
-        {
-          "claim_type": "chance_of_playing",
-          "resolved_value": 75,
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "0f6a2ee0a86dc518",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-05T19:00:05.944794Z",
-              "observed_at": "2026-12-06T07:59:27.561436Z",
-              "quote": null,
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        },
-        {
-          "claim_type": "status",
-          "resolved_value": "d",
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "3809aa2e69830479",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "status",
-              "value": "d",
-              "claimed_at": "2026-12-05T19:00:05.944794Z",
-              "observed_at": "2026-12-06T07:59:27.561436Z",
-              "quote": null,
               "url": null,
               "verdict": "won",
               "beaten_by": null
@@ -1899,10 +2039,10 @@
     }
   ],
   "counts": {
-    "n_claims": 329,
-    "n_players_with_claims": 75,
-    "n_players_shown": 26,
-    "n_escalations": 10,
-    "n_players_resolved": 43
+    "n_claims": 375,
+    "n_players_with_claims": 84,
+    "n_players_shown": 28,
+    "n_escalations": 11,
+    "n_players_resolved": 45
   }
 }
