@@ -2,27 +2,27 @@
   "gameweek": 16,
   "entry_label": "owner",
   "objective": "season",
-  "generated_at": "2026-12-13T08:00:10.340559Z",
+  "generated_at": "2026-12-13T23:32:59.105326Z",
   "deadline": "2026-12-19T11:00:00Z",
   "xp_snapshot": {
-    "1": 3.9405,
-    "4": 5.3222,
-    "40": 4.2376,
-    "53": 2.8695,
-    "112": 2.8092,
-    "124": 5.449,
-    "127": 5.6984,
-    "154": 5.8769,
-    "166": 3.7738,
-    "173": 2.35,
-    "249": 3.7755,
-    "346": 5.0836,
-    "366": 4.9136,
-    "411": 6.5296,
-    "453": 4.0457,
-    "496": 2.3269,
-    "504": 4.889,
-    "566": 4.7382
+    "1": 4.0188,
+    "4": 5.3768,
+    "40": 4.2602,
+    "53": 2.8196,
+    "112": 2.8666,
+    "124": 5.331,
+    "127": 5.6461,
+    "154": 5.8215,
+    "166": 3.6874,
+    "173": 2.2422,
+    "249": 3.7282,
+    "346": 5.0849,
+    "366": 4.8939,
+    "411": 6.5934,
+    "453": 4.0684,
+    "496": 2.3857,
+    "504": 4.904,
+    "566": 4.8124
   },
   "decision": {
     "plan": {
@@ -75,35 +75,36 @@
       "free_transfers_after": 3
     },
     "n_draws": 10000,
-    "mean_points": 63.4122,
-    "sd_points": 16.7485,
-    "objective": 66.5122,
+    "mean_points": 63.557,
+    "sd_points": 16.6135,
+    "objective": 66.657,
     "quantiles": {
       "q10": 43.0,
-      "q25": 51.0,
-      "q50": 62.0,
+      "q25": 52.0,
+      "q50": 63.0,
       "q75": 74.0,
       "q90": 86.0,
-      "q99": 105.0
+      "q99": 106.0
     },
     "tails": {
-      "p_ge_40": 0.9351,
-      "p_ge_50": 0.7874,
-      "p_ge_60": 0.5677,
-      "p_ge_70": 0.3431,
-      "p_ge_80": 0.1703,
-      "p_ge_90": 0.0699
+      "p_ge_40": 0.9363,
+      "p_ge_50": 0.7955,
+      "p_ge_60": 0.5726,
+      "p_ge_70": 0.3449,
+      "p_ge_80": 0.1706,
+      "p_ge_90": 0.0675
     },
-    "autosub_rate": 0.1062,
+    "autosub_rate": 0.1186,
     "vice_rate": 0.0
   },
-  "optimism_gap": -0.0274,
+  "optimism_gap": 0.032,
   "credible_margin": true,
   "pool": {
     "n_candidates": 576,
-    "n_excluded": 106,
+    "n_excluded": 107,
     "excluded_by_reason": {
-      "status_u": 106
+      "status_u": 106,
+      "status_n": 1
     },
     "held_missing_purchase_price": [
       1,
@@ -115,7 +116,7 @@
       566
     ],
     "price_uncertain": true,
-    "n_zero_xp": 66
+    "n_zero_xp": 65
   },
   "horizon": {
     "eval_horizon": 8,
@@ -144,10 +145,10 @@
           4,
           60,
           106,
+          127,
           154,
           249,
           346,
-          366,
           426,
           453,
           504
@@ -181,11 +182,11 @@
           173,
           249,
           346,
-          356,
           366,
           426,
           453,
           496,
+          504,
           566
         ],
         "xi": [
@@ -203,17 +204,13 @@
         ],
         "captain": 154,
         "vice": 426,
-        "transfers_in": [
-          356
-        ],
-        "transfers_out": [
-          504
-        ],
+        "transfers_in": [],
+        "transfers_out": [],
         "hits": 0,
-        "bank_after": 7,
+        "bank_after": 19,
         "objective": 0.0,
-        "free_transfers_banked": 0,
-        "free_transfers_after": 1
+        "free_transfers_banked": 1,
+        "free_transfers_after": 2
       },
       {
         "squad": [
@@ -249,10 +246,12 @@
         "captain": 4,
         "vice": 366,
         "transfers_in": [
+          356,
           368
         ],
         "transfers_out": [
-          453
+          453,
+          504
         ],
         "hits": 0,
         "bank_after": 0,
@@ -291,8 +290,8 @@
           368,
           426
         ],
-        "captain": 154,
-        "vice": 426,
+        "captain": 426,
+        "vice": 154,
         "transfers_in": [],
         "transfers_out": [],
         "hits": 0,
@@ -323,17 +322,17 @@
           1,
           4,
           60,
+          106,
           154,
           249,
-          346,
           356,
           366,
           368,
           426,
           566
         ],
-        "captain": 366,
-        "vice": 154,
+        "captain": 154,
+        "vice": 366,
         "transfers_in": [],
         "transfers_out": [],
         "hits": 0,
@@ -374,7 +373,7 @@
           426
         ],
         "captain": 426,
-        "vice": 346,
+        "vice": 4,
         "transfers_in": [],
         "transfers_out": [],
         "hits": 0,

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T07:53:22.493589Z",
+  "generated_at": "2026-12-13T23:27:30.350685Z",
   "gameweek": 16,
   "players": [
     {
@@ -11,12 +11,38 @@
         {
           "claim_type": "chance_of_playing",
           "resolved_value": 50,
-          "rule": "live_bootstrap_authority",
-          "n_conflicts": 2,
+          "rule": "tier_precedence",
+          "n_conflicts": 3,
           "n_dropped": 0,
           "unresolved": false,
           "escalation": null,
           "claims": [
+            {
+              "claim_id": "85cde014a05a17ee",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-12-12T18:00:05.679898Z",
+              "observed_at": "2026-12-13T07:54:03.526529Z",
+              "quote": "Hamstring injury - 50% chance of playing",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "3e3556f498b74bac",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-12-12T18:00:05.679898Z",
+              "observed_at": "2026-12-13T07:54:03.526529Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            },
             {
               "claim_id": "a13640f79253457c",
               "source": "fpl_bootstrap",
@@ -28,7 +54,7 @@
               "quote": null,
               "url": null,
               "verdict": "lost",
-              "beaten_by": "live_bootstrap_authority"
+              "beaten_by": "tier_precedence"
             },
             {
               "claim_id": "972c3336c4b75821",
@@ -41,7 +67,7 @@
               "quote": "Thigh injury - 75% chance of playing",
               "url": null,
               "verdict": "lost",
-              "beaten_by": "live_bootstrap_authority"
+              "beaten_by": "tier_precedence"
             }
           ]
         },
@@ -70,7 +96,7 @@
           ]
         }
       ],
-      "total_conflicts": 2,
+      "total_conflicts": 3,
       "needs_attention": false
     },
     {
@@ -186,13 +212,127 @@
       ],
       "total_conflicts": 0,
       "needs_attention": false
+    },
+    {
+      "element_id": 454,
+      "player_name": "Elanga",
+      "club": "Newcastle",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "db8f192979d48ffe",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-12T21:00:05.776843Z",
+              "observed_at": "2026-12-13T07:54:03.526529Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "413ba91db8af6ab5",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-12T21:00:05.776843Z",
+              "observed_at": "2026-12-13T07:54:03.526529Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
+    },
+    {
+      "element_id": 460,
+      "player_name": "Willock",
+      "club": "Newcastle",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "dc72be7fc7bb1907",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-12T21:00:05.788155Z",
+              "observed_at": "2026-12-13T07:54:03.526529Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "525e838e4b9d1ee9",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-12T21:00:05.788155Z",
+              "observed_at": "2026-12-13T07:54:03.526529Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
     }
   ],
   "counts": {
-    "n_claims": 72,
-    "n_players_with_claims": 24,
-    "n_players_shown": 3,
-    "n_escalations": 1,
-    "n_players_resolved": 12
+    "n_claims": 103,
+    "n_players_with_claims": 33,
+    "n_players_shown": 5,
+    "n_escalations": 2,
+    "n_players_resolved": 14
   }
 }
