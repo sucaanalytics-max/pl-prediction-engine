@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T01:43:51.146745Z",
+    "generated_at": "2026-12-16T16:27:51.374348Z",
     "season": "2026-27",
     "gameweek": 16,
     "pipeline_version": "4.1.0",
@@ -325,7 +325,7 @@
             "position": "MID",
             "side": "home",
             "base_prob": 0.25197776883849365,
-            "adjusted_prob": 0.32708652685766004,
+            "adjusted_prob": 0.32708652685766,
             "yellows_per_90": 0.29032258064516125,
             "yellow_cards": 4,
             "minutes": 1240,
@@ -339,7 +339,7 @@
             "position": "MID",
             "side": "home",
             "base_prob": 0.24081531472797835,
-            "adjusted_prob": 0.312596802771895,
+            "adjusted_prob": 0.31259680277189494,
             "yellows_per_90": 0.2755102040816326,
             "yellow_cards": 3,
             "minutes": 980,
@@ -367,7 +367,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.1928822529946107,
-            "adjusted_prob": 0.23034592136471777,
+            "adjusted_prob": 0.23034592136471774,
             "yellows_per_90": 0.21428571428571427,
             "yellow_cards": 3,
             "minutes": 1260,
@@ -381,7 +381,7 @@
             "position": "MID",
             "side": "home",
             "base_prob": 0.17579870931411423,
-            "adjusted_prob": 0.22820024766735986,
+            "adjusted_prob": 0.22820024766735977,
             "yellows_per_90": 0.19334049409237378,
             "yellow_cards": 2,
             "minutes": 931,
@@ -799,8 +799,8 @@
             "draw": 3.6
           },
           "smarkets": {
-            "home": 2.02,
-            "away": 3.8,
+            "home": 2.0,
+            "away": 3.85,
             "draw": 3.9
           },
           "coral": {
@@ -809,8 +809,8 @@
             "draw": 3.8
           },
           "betway": {
-            "home": 1.88,
-            "away": 3.4,
+            "home": 1.91,
+            "away": 3.5,
             "draw": 3.8
           },
           "ladbrokes_uk": {
@@ -839,17 +839,17 @@
             "draw": 3.75
           },
           "paddypower": {
-            "home": 1.95,
+            "home": 1.91,
             "away": 3.6,
-            "draw": 3.6
+            "draw": 3.7
           },
           "betfair_ex_uk": {
-            "home": 2.04,
+            "home": 2.02,
             "away": 3.85,
-            "draw": 3.95
+            "draw": 3.9
           },
           "skybet": {
-            "home": 1.95,
+            "home": 1.91,
             "away": 3.6,
             "draw": 3.6
           },
@@ -864,19 +864,19 @@
             "draw": 3.6
           },
           "grosvenor": {
-            "home": 1.92,
-            "away": 3.6,
-            "draw": 3.85
+            "home": 1.95,
+            "away": 3.55,
+            "draw": 3.75
           },
           "livescorebet": {
-            "home": 1.9,
-            "away": 3.5,
-            "draw": 3.7
+            "home": 1.94,
+            "away": 3.4,
+            "draw": 3.6
           },
           "virginbet": {
-            "home": 1.9,
-            "away": 3.5,
-            "draw": 3.7
+            "home": 1.94,
+            "away": 3.4,
+            "draw": 3.6
           },
           "williamhill": {
             "home": 1.91,
@@ -889,14 +889,14 @@
             "draw": 3.8
           },
           "matchbook": {
-            "home": 2.04,
-            "away": 3.85,
-            "draw": 3.95
+            "home": 2.02,
+            "away": 3.9,
+            "draw": 3.9
           },
           "betfair_sb_uk": {
             "home": 1.95,
-            "away": 3.6,
-            "draw": 3.6
+            "away": 3.75,
+            "draw": 3.8
           }
         },
         "totals": {
@@ -907,15 +907,15 @@
             "bookmaker_under": "casumo"
           },
           "2.5": {
-            "over": 1.67,
+            "over": 1.68,
             "bookmaker_over": "matchbook",
             "under": 2.46,
             "bookmaker_under": "matchbook"
           }
         },
         "bookmaker_home": "betfair_ex_uk",
-        "bookmaker_draw": "betfair_ex_uk",
-        "bookmaker_away": "betfair_ex_uk"
+        "bookmaker_draw": "smarkets",
+        "bookmaker_away": "matchbook"
       },
       "model_disagreement": 0.00696895154802446,
       "shap_features": [],
@@ -1199,7 +1199,7 @@
             "position": "MID",
             "side": "home",
             "base_prob": 0.27343848079186595,
-            "adjusted_prob": 0.3549441817971337,
+            "adjusted_prob": 0.3549441817971336,
             "yellows_per_90": 0.3194321206743567,
             "yellow_cards": 4,
             "minutes": 1127,
@@ -1213,7 +1213,7 @@
             "position": "MID",
             "side": "home",
             "base_prob": 0.26029774931148,
-            "adjusted_prob": 0.33788650151009425,
+            "adjusted_prob": 0.33788650151009414,
             "yellows_per_90": 0.3015075376884422,
             "yellow_cards": 4,
             "minutes": 1194,
@@ -1227,7 +1227,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.25338662058872197,
-            "adjusted_prob": 0.3026020988184545,
+            "adjusted_prob": 0.30260209881845446,
             "yellows_per_90": 0.29220779220779225,
             "yellow_cards": 4,
             "minutes": 1232,
@@ -1241,7 +1241,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.2351355035929884,
-            "adjusted_prob": 0.28080605332931885,
+            "adjusted_prob": 0.2808060533293188,
             "yellows_per_90": 0.26805658972449736,
             "yellow_cards": 4,
             "minutes": 1343,
@@ -1673,9 +1673,9 @@
             "draw": 4.75
           },
           "smarkets": {
-            "home": 1.41,
-            "away": 8.8,
-            "draw": 5.3
+            "home": 1.42,
+            "away": 8.6,
+            "draw": 5.2
           },
           "coral": {
             "home": 1.4,
@@ -1684,7 +1684,7 @@
           },
           "betway": {
             "home": 1.38,
-            "away": 6.5,
+            "away": 7.5,
             "draw": 4.75
           },
           "ladbrokes_uk": {
@@ -1695,10 +1695,10 @@
           "leovegas": {
             "home": 1.35,
             "away": 7.0,
-            "draw": 5.0
+            "draw": 5.2
           },
           "unibet_uk": {
-            "home": 1.4,
+            "home": 1.37,
             "away": 7.5,
             "draw": 5.25
           },
@@ -1718,9 +1718,9 @@
             "draw": 5.0
           },
           "betfair_ex_uk": {
-            "home": 1.41,
-            "away": 9.0,
-            "draw": 5.4
+            "home": 1.42,
+            "away": 8.8,
+            "draw": 5.3
           },
           "skybet": {
             "home": 1.36,
@@ -1758,38 +1758,38 @@
             "draw": 4.8
           },
           "boylesports": {
-            "home": 1.33,
-            "away": 8.5,
-            "draw": 4.75
+            "home": 1.36,
+            "away": 8.0,
+            "draw": 4.5
           },
           "matchbook": {
-            "home": 1.41,
+            "home": 1.42,
             "away": 9.0,
-            "draw": 5.4
+            "draw": 5.3
           },
           "betfair_sb_uk": {
-            "home": 1.36,
+            "home": 1.4,
             "away": 7.5,
             "draw": 5.0
           }
         },
         "totals": {
           "3.0": {
-            "over": 1.75,
+            "over": 1.8,
             "bookmaker_over": "casumo",
             "under": 1.91,
             "bookmaker_under": "casumo"
           },
           "3.5": {
-            "over": 2.32,
+            "over": 2.48,
             "bookmaker_over": "matchbook",
-            "under": 1.6,
-            "bookmaker_under": "grosvenor"
+            "under": 1.66,
+            "bookmaker_under": "matchbook"
           }
         },
         "bookmaker_home": "smarkets",
         "bookmaker_draw": "betfair_ex_uk",
-        "bookmaker_away": "betfair_ex_uk"
+        "bookmaker_away": "matchbook"
       },
       "model_disagreement": 0.015171106797075487,
       "shap_features": [],
@@ -2073,7 +2073,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.30032746262486965,
-            "adjusted_prob": 0.35866029671162314,
+            "adjusted_prob": 0.3586602967116231,
             "yellows_per_90": 0.35714285714285715,
             "yellow_cards": 5,
             "minutes": 1260,
@@ -2087,7 +2087,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.2693803354355685,
-            "adjusted_prob": 0.3496763969596322,
+            "adjusted_prob": 0.34967639695963215,
             "yellows_per_90": 0.31386224934612034,
             "yellow_cards": 4,
             "minutes": 1147,
@@ -2101,7 +2101,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.32041033339998815,
-            "adjusted_prob": 0.3270460503638932,
+            "adjusted_prob": 0.32704605036389317,
             "yellows_per_90": 0.38626609442060084,
             "yellow_cards": 5,
             "minutes": 1165,
@@ -2115,7 +2115,7 @@
             "position": "MID",
             "side": "home",
             "base_prob": 0.2340716616353513,
-            "adjusted_prob": 0.25969489086762354,
+            "adjusted_prob": 0.2596948908676235,
             "yellows_per_90": 0.26666666666666666,
             "yellow_cards": 4,
             "minutes": 1350,
@@ -2554,11 +2554,11 @@
           "casumo": {
             "away": 4.33,
             "home": 1.75,
-            "draw": 3.4
+            "draw": 3.5
           },
           "smarkets": {
             "away": 4.7,
-            "home": 1.85,
+            "home": 1.84,
             "draw": 3.8
           },
           "sport888": {
@@ -2569,12 +2569,12 @@
           "leovegas": {
             "away": 4.2,
             "home": 1.77,
-            "draw": 3.55
+            "draw": 3.6
           },
           "ladbrokes_uk": {
-            "away": 4.0,
-            "home": 1.75,
-            "draw": 3.4
+            "away": 4.33,
+            "home": 1.8,
+            "draw": 3.6
           },
           "unibet_uk": {
             "away": 4.5,
@@ -2582,9 +2582,9 @@
             "draw": 3.75
           },
           "betway": {
-            "away": 4.0,
+            "away": 4.2,
             "home": 1.77,
-            "draw": 3.6
+            "draw": 3.75
           },
           "paddypower": {
             "away": 4.5,
@@ -2598,7 +2598,7 @@
           },
           "betfair_ex_uk": {
             "away": 4.8,
-            "home": 1.86,
+            "home": 1.85,
             "draw": 3.85
           },
           "betvictor": {
@@ -2612,17 +2612,17 @@
             "draw": 3.6
           },
           "grosvenor": {
-            "away": 4.4,
+            "away": 4.5,
             "home": 1.8,
             "draw": 3.6
           },
           "livescorebet": {
-            "away": 4.3,
+            "away": 4.35,
             "home": 1.78,
             "draw": 3.5
           },
           "virginbet": {
-            "away": 4.3,
+            "away": 4.35,
             "home": 1.78,
             "draw": 3.5
           },
@@ -2638,20 +2638,20 @@
           },
           "matchbook": {
             "away": 4.8,
-            "home": 1.86,
+            "home": 1.85,
             "draw": 3.85
           },
           "betfair_sb_uk": {
-            "away": 4.5,
-            "home": 1.75,
-            "draw": 3.6
+            "away": 4.6,
+            "home": 1.8,
+            "draw": 3.7
           }
         },
         "totals": {
           "2.5": {
             "over": 2.06,
             "bookmaker_over": "matchbook",
-            "under": 1.9,
+            "under": 1.89,
             "bookmaker_under": "matchbook"
           }
         },
@@ -2672,13 +2672,13 @@
           "half_kelly": 25.0,
           "full_kelly_pct": 0.05,
           "half_kelly_pct": 0.025,
-          "edge": 0.09316637135730299,
+          "edge": 0.09184940421755083,
           "model_prob": 0.6133683915593231,
-          "implied_prob": 0.5202020202020201,
-          "raw_implied_prob": 0.5263157894736842,
-          "expected_value": 0.16539994396271385,
+          "implied_prob": 0.5215189873417723,
+          "raw_implied_prob": 0.5291005291005292,
+          "expected_value": 0.15926626004712063,
           "recommendation": "bet",
-          "decimal_odds": 1.9
+          "decimal_odds": 1.89
         }
       ],
       "narrative": "Leeds vs Fulham \u2014 Matchweek 16\n\nOur model rates Leeds as 47% favorites (fair odds: 2.15), driven primarily by form and recent results. Leeds's expected goals stand at 1.4 while Fulham are projected for 0.9 xG.\n\nThe match has a 39% chance of going over 2.5 goals, with both teams to score probability at 44%. We expect around 9 total corners and 4 cards.",
@@ -2960,7 +2960,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.3103127381716023,
-            "adjusted_prob": 0.4941133600117053,
+            "adjusted_prob": 0.49411336001170514,
             "yellows_per_90": 0.37151702786377705,
             "yellow_cards": 4,
             "minutes": 969,
@@ -2974,7 +2974,7 @@
             "position": "FWD",
             "side": "away",
             "base_prob": 0.361417870771222,
-            "adjusted_prob": 0.42536103252305363,
+            "adjusted_prob": 0.4253610325230536,
             "yellows_per_90": 0.4485049833887043,
             "yellow_cards": 6,
             "minutes": 1204,
@@ -2988,7 +2988,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.21557613092195516,
-            "adjusted_prob": 0.34326353154495937,
+            "adjusted_prob": 0.3432635315449593,
             "yellows_per_90": 0.24280575539568344,
             "yellow_cards": 3,
             "minutes": 1112,
@@ -3002,7 +3002,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.17528671475001034,
-            "adjusted_prob": 0.2791103842557857,
+            "adjusted_prob": 0.27911038425578566,
             "yellows_per_90": 0.19271948608137043,
             "yellow_cards": 2,
             "minutes": 934,
@@ -3016,7 +3016,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.1674811285716309,
-            "adjusted_prob": 0.2666814893409815,
+            "adjusted_prob": 0.26668148934098146,
             "yellows_per_90": 0.18329938900203666,
             "yellow_cards": 2,
             "minutes": 982,
@@ -3444,14 +3444,14 @@
             "draw": 6.0
           },
           "smarkets": {
-            "away": 11.0,
+            "away": 11.49,
             "home": 1.27,
-            "draw": 7.4
+            "draw": 7.6
           },
           "betway": {
-            "away": 8.5,
+            "away": 9.0,
             "home": 1.22,
-            "draw": 6.5
+            "draw": 7.0
           },
           "sport888": {
             "away": 10.0,
@@ -3459,13 +3459,13 @@
             "draw": 6.5
           },
           "unibet_uk": {
-            "away": 11.0,
+            "away": 10.0,
             "home": 1.25,
             "draw": 6.5
           },
           "leovegas": {
-            "away": 9.5,
-            "home": 1.22,
+            "away": 9.0,
+            "home": 1.23,
             "draw": 6.5
           },
           "ladbrokes_uk": {
@@ -3476,17 +3476,17 @@
           "paddypower": {
             "away": 10.0,
             "home": 1.2,
-            "draw": 6.5
+            "draw": 7.0
           },
           "skybet": {
             "away": 9.5,
             "home": 1.22,
-            "draw": 6.25
+            "draw": 6.5
           },
           "betfair_ex_uk": {
-            "away": 11.0,
+            "away": 11.5,
             "home": 1.27,
-            "draw": 7.4
+            "draw": 7.6
           },
           "betvictor": {
             "away": 8.5,
@@ -3524,27 +3524,27 @@
             "draw": 6.0
           },
           "matchbook": {
-            "away": 11.0,
+            "away": 11.5,
             "home": 1.27,
-            "draw": 7.4
+            "draw": 7.6
           },
           "betfair_sb_uk": {
             "away": 10.5,
-            "home": 1.2,
-            "draw": 6.5
+            "home": 1.22,
+            "draw": 7.0
           }
         },
         "totals": {
           "3.5": {
-            "over": 2.05,
-            "bookmaker_over": "grosvenor",
-            "under": 1.77,
-            "bookmaker_under": "leovegas"
+            "over": 2.12,
+            "bookmaker_over": "matchbook",
+            "under": 1.84,
+            "bookmaker_under": "matchbook"
           }
         },
         "bookmaker_home": "smarkets",
         "bookmaker_draw": "smarkets",
-        "bookmaker_away": "betfred_uk"
+        "bookmaker_away": "betfair_ex_uk"
       },
       "model_disagreement": 0.028994763311019106,
       "shap_features": [],
@@ -3554,18 +3554,18 @@
           "market_type": "over_under",
           "confidence": "high",
           "confidence_tier": "high",
-          "bookmaker": "leovegas",
+          "bookmaker": "matchbook",
           "full_kelly": 50.0,
           "half_kelly": 25.0,
           "full_kelly_pct": 0.05,
           "half_kelly_pct": 0.025,
-          "edge": 0.17702078674469424,
+          "edge": 0.17831646605084472,
           "model_prob": 0.7136700014043801,
-          "implied_prob": 0.5366492146596858,
-          "raw_implied_prob": 0.5649717514124294,
-          "expected_value": 0.26319590248575275,
+          "implied_prob": 0.5353535353535354,
+          "raw_implied_prob": 0.5434782608695652,
+          "expected_value": 0.3131528025840594,
           "recommendation": "bet",
-          "decimal_odds": 1.77
+          "decimal_odds": 1.84
         }
       ],
       "narrative": "Man City vs Hull City \u2014 Matchweek 16\n\nOur model rates Man City as 53% favorites (fair odds: 1.89), driven primarily by form and recent results. Man City's expected goals stand at 1.7 while Hull City are projected for 1.0 xG.\n\nThe match has a 50% chance of going over 2.5 goals, with both teams to score probability at 51%. We expect around 13 total corners and 6 cards.",
@@ -3573,47 +3573,47 @@
         {
           "market": "Draw",
           "market_type": "1x2",
-          "confidence": "medium",
-          "confidence_tier": "medium",
+          "confidence": "high",
+          "confidence_tier": "high",
           "bookmaker": "smarkets",
           "full_kelly": 0.0,
           "half_kelly": 0.0,
           "full_kelly_pct": 0.0,
           "half_kelly_pct": 0.0,
-          "edge": 0.1246973678065888,
+          "edge": 0.1272372417463321,
           "model_prob": 0.2580396097125143,
-          "implied_prob": 0.13334224190592547,
-          "raw_implied_prob": 0.13513513513513511,
-          "expected_value": 0.9094931118726056,
+          "implied_prob": 0.13080236796618216,
+          "raw_implied_prob": 0.13157894736842105,
+          "expected_value": 0.9611010338151084,
           "recommendation": "hold_for_review",
-          "decimal_odds": 7.4,
-          "market_gap_1x2": 0.24861384923281182,
+          "decimal_odds": 7.6,
+          "market_gap_1x2": 0.25441338186205253,
           "market_favourite": "home",
           "hold_reasons": [
-            "model_market_gap_1x2 (0.249 > 0.10)"
+            "model_market_gap_1x2 (0.254 > 0.10)"
           ]
         },
         {
           "market": "Away Win",
           "market_type": "1x2",
-          "confidence": "medium",
-          "confidence_tier": "medium",
-          "bookmaker": "betfred_uk",
+          "confidence": "high",
+          "confidence_tier": "high",
+          "bookmaker": "betfair_ex_uk",
           "full_kelly": 0.0,
           "half_kelly": 0.0,
           "full_kelly_pct": 0.0,
           "half_kelly_pct": 0.0,
-          "edge": 0.12391648142622311,
+          "edge": 0.1271761401157206,
           "model_prob": 0.21361944416293663,
-          "implied_prob": 0.08970296273671352,
-          "raw_implied_prob": 0.09090909090909091,
-          "expected_value": 1.3498138857923028,
+          "implied_prob": 0.08644330404721604,
+          "raw_implied_prob": 0.08695652173913043,
+          "expected_value": 1.4566236078737713,
           "recommendation": "hold_for_review",
-          "decimal_odds": 11.0,
-          "market_gap_1x2": 0.24861384923281182,
+          "decimal_odds": 11.5,
+          "market_gap_1x2": 0.25441338186205253,
           "market_favourite": "home",
           "hold_reasons": [
-            "model_market_gap_1x2 (0.249 > 0.10)"
+            "model_market_gap_1x2 (0.254 > 0.10)"
           ]
         }
       ]
@@ -3908,7 +3908,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.29762479438039824,
-            "adjusted_prob": 0.4010009803574951,
+            "adjusted_prob": 0.401000980357495,
             "yellows_per_90": 0.35328753680078506,
             "yellow_cards": 4,
             "minutes": 1019,
@@ -3922,7 +3922,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.2799734216545482,
-            "adjusted_prob": 0.3086334228061676,
+            "adjusted_prob": 0.30863342280616757,
             "yellows_per_90": 0.3284671532846716,
             "yellow_cards": 4,
             "minutes": 1096,
@@ -3936,7 +3936,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.2001451953987644,
-            "adjusted_prob": 0.26966308279466655,
+            "adjusted_prob": 0.2696630827946665,
             "yellows_per_90": 0.22332506203473945,
             "yellow_cards": 3,
             "minutes": 1209,
@@ -3950,7 +3950,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.1928822529946107,
-            "adjusted_prob": 0.2598774497448098,
+            "adjusted_prob": 0.25987744974480975,
             "yellows_per_90": 0.21428571428571427,
             "yellow_cards": 3,
             "minutes": 1260,
@@ -4363,13 +4363,13 @@
       "odds_comparison": {
         "h2h": {
           "smarkets": {
-            "home": 1.94,
+            "home": 1.95,
             "away": 4.1,
             "draw": 4.0
           },
           "leovegas": {
             "home": 1.88,
-            "away": 3.6,
+            "away": 3.65,
             "draw": 3.65
           },
           "sport888": {
@@ -4383,7 +4383,7 @@
             "draw": 3.6
           },
           "betano_uk": {
-            "home": 1.77,
+            "home": 1.75,
             "away": 3.3,
             "draw": 3.75
           },
@@ -4393,8 +4393,8 @@
             "draw": 3.8
           },
           "unibet_uk": {
-            "home": 1.93,
-            "away": 3.75,
+            "home": 1.9,
+            "away": 3.9,
             "draw": 3.75
           },
           "betfred_uk": {
@@ -4403,7 +4403,7 @@
             "draw": 3.75
           },
           "betvictor": {
-            "home": 1.77,
+            "home": 1.75,
             "away": 3.3,
             "draw": 3.75
           },
@@ -4423,18 +4423,18 @@
             "draw": 4.0
           },
           "grosvenor": {
-            "home": 1.89,
-            "away": 3.7,
-            "draw": 3.8
+            "home": 1.87,
+            "away": 3.8,
+            "draw": 3.85
           },
           "livescorebet": {
-            "home": 1.87,
-            "away": 3.55,
+            "home": 1.84,
+            "away": 3.7,
             "draw": 3.7
           },
           "virginbet": {
-            "home": 1.87,
-            "away": 3.55,
+            "home": 1.84,
+            "away": 3.7,
             "draw": 3.7
           },
           "williamhill": {
@@ -4470,7 +4470,7 @@
         },
         "totals": {
           "2.5": {
-            "over": 1.71,
+            "over": 1.72,
             "bookmaker_over": "matchbook",
             "under": 2.36,
             "bookmaker_under": "matchbook"
@@ -4482,7 +4482,7 @@
             "bookmaker_under": "casumo"
           }
         },
-        "bookmaker_home": "betfair_ex_uk",
+        "bookmaker_home": "smarkets",
         "bookmaker_draw": "smarkets",
         "bookmaker_away": "smarkets"
       },
@@ -4499,9 +4499,9 @@
           "half_kelly": 25.0,
           "full_kelly_pct": 0.05,
           "half_kelly_pct": 0.025,
-          "edge": 0.06297237185077936,
+          "edge": 0.06155116454721915,
           "model_prob": 0.48311979199819954,
-          "implied_prob": 0.4201474201474202,
+          "implied_prob": 0.4215686274509804,
           "raw_implied_prob": 0.42372881355932207,
           "expected_value": 0.1401627091157509,
           "recommendation": "bet",
@@ -4787,7 +4787,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.3702845026701421,
-            "adjusted_prob": 0.40063030362861235,
+            "adjusted_prob": 0.4006303036286123,
             "yellows_per_90": 0.4624871531346351,
             "yellow_cards": 5,
             "minutes": 973,
@@ -4829,7 +4829,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.258197739320282,
-            "adjusted_prob": 0.2664096496684863,
+            "adjusted_prob": 0.26640964966848624,
             "yellows_per_90": 0.29867256637168144,
             "yellow_cards": 3,
             "minutes": 904,
@@ -5257,28 +5257,28 @@
         "h2h": {
           "smarkets": {
             "home": 1.34,
-            "away": 11.0,
+            "away": 10.5,
             "draw": 6.0
           },
           "leovegas": {
             "home": 1.3,
             "away": 8.0,
-            "draw": 5.5
+            "draw": 5.4
           },
           "sport888": {
-            "home": 1.33,
-            "away": 7.5,
+            "home": 1.3,
+            "away": 8.5,
             "draw": 5.0
           },
           "casumo": {
-            "home": 1.3,
-            "away": 7.5,
+            "home": 1.29,
+            "away": 8.0,
             "draw": 5.0
           },
           "betano_uk": {
-            "home": 1.29,
-            "away": 7.0,
-            "draw": 5.25
+            "home": 1.25,
+            "away": 7.5,
+            "draw": 5.5
           },
           "betway": {
             "home": 1.3,
@@ -5296,43 +5296,43 @@
             "draw": 5.5
           },
           "betvictor": {
-            "home": 1.29,
-            "away": 7.0,
-            "draw": 5.25
+            "home": 1.25,
+            "away": 7.5,
+            "draw": 5.5
           },
           "paddypower": {
-            "home": 1.3,
-            "away": 8.5,
+            "home": 1.29,
+            "away": 9.5,
             "draw": 5.5
           },
           "skybet": {
-            "home": 1.3,
-            "away": 8.5,
+            "home": 1.29,
+            "away": 9.0,
             "draw": 5.5
           },
           "betfair_ex_uk": {
-            "home": 1.33,
+            "home": 1.34,
             "away": 10.5,
             "draw": 6.0
           },
           "livescorebet": {
-            "home": 1.3,
+            "home": 1.29,
             "away": 8.5,
-            "draw": 5.2
+            "draw": 5.3
           },
           "virginbet": {
-            "home": 1.3,
+            "home": 1.29,
             "away": 8.5,
-            "draw": 5.2
+            "draw": 5.3
           },
           "grosvenor": {
             "home": 1.32,
             "away": 9.0,
-            "draw": 5.4
+            "draw": 5.5
           },
           "williamhill": {
-            "home": 1.35,
-            "away": 8.0,
+            "home": 1.3,
+            "away": 8.5,
             "draw": 5.0
           },
           "boylesports": {
@@ -5348,22 +5348,22 @@
           "coral": {
             "home": 1.33,
             "away": 8.5,
-            "draw": 5.25
+            "draw": 5.5
           },
           "ladbrokes_uk": {
             "home": 1.33,
-            "away": 8.0,
+            "away": 8.5,
             "draw": 5.25
           },
           "betfair_sb_uk": {
-            "home": 1.3,
-            "away": 8.5,
+            "home": 1.29,
+            "away": 9.5,
             "draw": 5.5
           }
         },
         "totals": {
           "3.5": {
-            "over": 2.35,
+            "over": 2.33,
             "bookmaker_over": "grosvenor",
             "under": 1.59,
             "bookmaker_under": "matchbook"
@@ -5371,11 +5371,11 @@
           "3.0": {
             "over": 1.75,
             "bookmaker_over": "casumo",
-            "under": 1.91,
+            "under": 1.85,
             "bookmaker_under": "casumo"
           }
         },
-        "bookmaker_home": "williamhill",
+        "bookmaker_home": "smarkets",
         "bookmaker_draw": "smarkets",
         "bookmaker_away": "smarkets"
       },
@@ -5661,7 +5661,7 @@
             "position": "FWD",
             "side": "home",
             "base_prob": 0.3643913310677953,
-            "adjusted_prob": 0.3106490001396013,
+            "adjusted_prob": 0.31064900013960123,
             "yellows_per_90": 0.45317220543806647,
             "yellow_cards": 5,
             "minutes": 993,
@@ -5675,7 +5675,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.2551698089081843,
-            "adjusted_prob": 0.30858183251840343,
+            "adjusted_prob": 0.3085818325184033,
             "yellows_per_90": 0.2945990180032733,
             "yellow_cards": 4,
             "minutes": 1222,
@@ -5689,7 +5689,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.23256836802842595,
-            "adjusted_prob": 0.281249468732601,
+            "adjusted_prob": 0.2812494687326009,
             "yellows_per_90": 0.2647058823529412,
             "yellow_cards": 3,
             "minutes": 1020,
@@ -5703,7 +5703,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.2514534474061093,
-            "adjusted_prob": 0.27976055886706336,
+            "adjusted_prob": 0.2797605588670633,
             "yellows_per_90": 0.28962188254223653,
             "yellow_cards": 4,
             "minutes": 1243,
@@ -5717,7 +5717,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.16048179208691726,
-            "adjusted_prob": 0.17854786365173148,
+            "adjusted_prob": 0.17854786365173145,
             "yellows_per_90": 0.1749271137026239,
             "yellow_cards": 2,
             "minutes": 1029,
@@ -6136,8 +6136,8 @@
           },
           "leovegas": {
             "away": 3.3,
-            "home": 2.12,
-            "draw": 3.25
+            "home": 2.1,
+            "draw": 3.3
           },
           "sport888": {
             "away": 3.5,
@@ -6237,7 +6237,7 @@
         },
         "totals": {
           "2.5": {
-            "over": 2.1,
+            "over": 2.14,
             "bookmaker_over": "matchbook",
             "under": 1.83,
             "bookmaker_under": "matchbook"
@@ -6535,7 +6535,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.4704467187648578,
-            "adjusted_prob": 0.7098456407398743,
+            "adjusted_prob": 0.7098456407398741,
             "yellows_per_90": 0.6357214934409687,
             "yellow_cards": 7,
             "minutes": 991,
@@ -6549,7 +6549,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.18651030374655486,
-            "adjusted_prob": 0.2814208725169911,
+            "adjusted_prob": 0.28142087251699105,
             "yellows_per_90": 0.20642201834862386,
             "yellow_cards": 3,
             "minutes": 1308,
@@ -6563,7 +6563,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.1837278959817037,
-            "adjusted_prob": 0.2772225649428074,
+            "adjusted_prob": 0.27722256494280734,
             "yellows_per_90": 0.20300751879699247,
             "yellow_cards": 3,
             "minutes": 1330,
@@ -6577,7 +6577,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.1636840098701816,
-            "adjusted_prob": 0.22722052494405096,
+            "adjusted_prob": 0.22722052494405087,
             "yellows_per_90": 0.17874875868917578,
             "yellow_cards": 2,
             "minutes": 1007,
@@ -6591,7 +6591,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.21941092659272188,
-            "adjusted_prob": 0.18812214948689587,
+            "adjusted_prob": 0.18812214948689585,
             "yellows_per_90": 0.24770642201834864,
             "yellow_cards": 3,
             "minutes": 1090,
@@ -7005,11 +7005,11 @@
         "h2h": {
           "smarkets": {
             "away": 3.3,
-            "home": 2.42,
+            "home": 2.4,
             "draw": 3.4
           },
           "leovegas": {
-            "away": 2.9,
+            "away": 2.95,
             "home": 2.35,
             "draw": 3.2
           },
@@ -7049,24 +7049,24 @@
             "draw": 3.3
           },
           "paddypower": {
-            "away": 3.1,
-            "home": 2.25,
+            "away": 3.0,
+            "home": 2.3,
             "draw": 3.3
           },
           "skybet": {
-            "away": 3.1,
-            "home": 2.25,
-            "draw": 3.3
+            "away": 3.0,
+            "home": 2.3,
+            "draw": 3.25
           },
           "betfair_ex_uk": {
             "away": 3.3,
-            "home": 2.42,
+            "home": 2.4,
             "draw": 3.4
           },
           "grosvenor": {
-            "away": 3.1,
+            "away": 3.15,
             "home": 2.28,
-            "draw": 3.4
+            "draw": 3.35
           },
           "livescorebet": {
             "away": 3.0,
@@ -7090,7 +7090,7 @@
           },
           "matchbook": {
             "away": 3.3,
-            "home": 2.42,
+            "home": 2.4,
             "draw": 3.4
           },
           "coral": {
@@ -7104,14 +7104,14 @@
             "draw": 3.3
           },
           "betfair_sb_uk": {
-            "away": 3.1,
-            "home": 2.25,
+            "away": 3.0,
+            "home": 2.3,
             "draw": 3.3
           }
         },
         "totals": {
           "2.5": {
-            "over": 2.06,
+            "over": 2.08,
             "bookmaker_over": "matchbook",
             "under": 1.89,
             "bookmaker_under": "matchbook"
@@ -7403,7 +7403,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.31728609650571593,
-            "adjusted_prob": 0.4760699521978516,
+            "adjusted_prob": 0.4760699521978515,
             "yellows_per_90": 0.3816793893129771,
             "yellow_cards": 5,
             "minutes": 1179,
@@ -7417,7 +7417,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.2063910009615928,
-            "adjusted_prob": 0.33660662508898825,
+            "adjusted_prob": 0.3366066250889882,
             "yellows_per_90": 0.23116438356164384,
             "yellow_cards": 3,
             "minutes": 1168,
@@ -7431,7 +7431,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.1928822529946107,
-            "adjusted_prob": 0.31457497622271946,
+            "adjusted_prob": 0.31457497622271935,
             "yellows_per_90": 0.21428571428571427,
             "yellow_cards": 3,
             "minutes": 1260,
@@ -7445,7 +7445,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.15312738076172872,
-            "adjusted_prob": 0.22975902708080093,
+            "adjusted_prob": 0.2297590270808009,
             "yellows_per_90": 0.16620498614958448,
             "yellow_cards": 2,
             "minutes": 1083,
@@ -7459,7 +7459,7 @@
             "position": "MID",
             "side": "home",
             "base_prob": 0.14834257711138388,
-            "adjusted_prob": 0.18597682559452347,
+            "adjusted_prob": 0.1859768255945234,
             "yellows_per_90": 0.16057091882247992,
             "yellow_cards": 2,
             "minutes": 1121,
@@ -7872,9 +7872,9 @@
       "odds_comparison": {
         "h2h": {
           "smarkets": {
-            "home": 1.4,
-            "away": 8.4,
-            "draw": 5.9
+            "home": 1.41,
+            "away": 8.2,
+            "draw": 5.7
           },
           "leovegas": {
             "home": 1.33,
@@ -7887,7 +7887,7 @@
             "draw": 5.25
           },
           "betano_uk": {
-            "home": 1.29,
+            "home": 1.3,
             "away": 6.5,
             "draw": 5.25
           },
@@ -7897,7 +7897,7 @@
             "draw": 5.25
           },
           "unibet_uk": {
-            "home": 1.37,
+            "home": 1.35,
             "away": 7.5,
             "draw": 5.5
           },
@@ -7907,7 +7907,7 @@
             "draw": 5.5
           },
           "betvictor": {
-            "home": 1.29,
+            "home": 1.3,
             "away": 6.5,
             "draw": 5.25
           },
@@ -7922,33 +7922,33 @@
             "draw": 5.25
           },
           "betfair_ex_uk": {
-            "home": 1.4,
-            "away": 8.4,
-            "draw": 5.9
+            "home": 1.41,
+            "away": 8.2,
+            "draw": 5.8
           },
           "virginbet": {
-            "home": 1.33,
+            "home": 1.32,
             "away": 7.5,
-            "draw": 5.2
+            "draw": 5.3
           },
           "grosvenor": {
-            "home": 1.34,
+            "home": 1.33,
             "away": 8.0,
-            "draw": 5.4
+            "draw": 5.6
           },
           "livescorebet": {
-            "home": 1.33,
+            "home": 1.32,
             "away": 7.5,
-            "draw": 5.2
+            "draw": 5.3
           },
           "sport888": {
-            "home": 1.33,
-            "away": 8.0,
+            "home": 1.36,
+            "away": 7.5,
             "draw": 5.0
           },
           "williamhill": {
-            "home": 1.33,
-            "away": 8.0,
+            "home": 1.36,
+            "away": 7.5,
             "draw": 5.0
           },
           "boylesports": {
@@ -7967,9 +7967,9 @@
             "draw": 5.5
           },
           "matchbook": {
-            "home": 1.4,
-            "away": 8.4,
-            "draw": 5.9
+            "home": 1.41,
+            "away": 8.2,
+            "draw": 5.8
           },
           "betfair_sb_uk": {
             "home": 1.33,
@@ -7979,9 +7979,9 @@
         },
         "totals": {
           "3.5": {
-            "over": 2.25,
+            "over": 2.28,
             "bookmaker_over": "grosvenor",
-            "under": 1.72,
+            "under": 1.73,
             "bookmaker_under": "matchbook"
           },
           "3.25": {
@@ -7992,7 +7992,7 @@
           }
         },
         "bookmaker_home": "smarkets",
-        "bookmaker_draw": "smarkets",
+        "bookmaker_draw": "betfair_ex_uk",
         "bookmaker_away": "smarkets"
       },
       "model_disagreement": 0.016892181098668524,
@@ -8008,13 +8008,13 @@
           "half_kelly": 25.0,
           "full_kelly_pct": 0.05,
           "half_kelly_pct": 0.025,
-          "edge": 0.07363985059803524,
+          "edge": 0.07181192670499703,
           "model_prob": 0.6403904803209572,
-          "implied_prob": 0.566750629722922,
-          "raw_implied_prob": 0.5813953488372093,
-          "expected_value": 0.10147162615204647,
+          "implied_prob": 0.5685785536159602,
+          "raw_implied_prob": 0.5780346820809249,
+          "expected_value": 0.10787553095525604,
           "recommendation": "bet",
-          "decimal_odds": 1.72
+          "decimal_odds": 1.73
         }
       ],
       "narrative": "Arsenal vs Man United \u2014 Matchweek 16\n\nOur model rates Arsenal as 67% favorites (fair odds: 1.50), driven primarily by form and recent results. Arsenal's expected goals stand at 2.2 while Man United are projected for 0.8 xG.\n\nThe match has a 58% chance of going over 2.5 goals, with both teams to score probability at 50%. We expect around 9 total corners and 4 cards.",
@@ -8296,7 +8296,7 @@
             "position": "MID",
             "side": "home",
             "base_prob": 0.2757224800257857,
-            "adjusted_prob": 0.39767665388334483,
+            "adjusted_prob": 0.3976766538833447,
             "yellows_per_90": 0.3225806451612903,
             "yellow_cards": 4,
             "minutes": 1116,
@@ -8310,7 +8310,7 @@
             "position": "DEF",
             "side": "home",
             "base_prob": 0.270787047474765,
-            "adjusted_prob": 0.35931358222613047,
+            "adjusted_prob": 0.3593135822261304,
             "yellows_per_90": 0.31578947368421056,
             "yellow_cards": 4,
             "minutes": 1140,
@@ -8324,7 +8324,7 @@
             "position": "MID",
             "side": "away",
             "base_prob": 0.20861349652231354,
-            "adjusted_prob": 0.3147718438650293,
+            "adjusted_prob": 0.31477184386502927,
             "yellows_per_90": 0.2339688041594454,
             "yellow_cards": 3,
             "minutes": 1154,
@@ -8338,7 +8338,7 @@
             "position": "DEF",
             "side": "away",
             "base_prob": 0.22579932627346633,
-            "adjusted_prob": 0.3134468754068355,
+            "adjusted_prob": 0.31344687540683547,
             "yellows_per_90": 0.2559241706161138,
             "yellow_cards": 3,
             "minutes": 1055,
@@ -8352,7 +8352,7 @@
             "position": "MID",
             "side": "home",
             "base_prob": 0.18498230518331982,
-            "adjusted_prob": 0.2668014017067113,
+            "adjusted_prob": 0.26680140170671124,
             "yellows_per_90": 0.20454545454545456,
             "yellow_cards": 3,
             "minutes": 1320,
@@ -8766,11 +8766,11 @@
         "h2h": {
           "smarkets": {
             "away": 3.6,
-            "home": 2.08,
+            "home": 2.06,
             "draw": 3.95
           },
           "leovegas": {
-            "away": 3.25,
+            "away": 3.3,
             "home": 1.98,
             "draw": 3.7
           },
@@ -8781,7 +8781,7 @@
           },
           "unibet_uk": {
             "away": 3.4,
-            "home": 1.98,
+            "home": 2.0,
             "draw": 3.75
           },
           "betfred_uk": {
@@ -8790,12 +8790,12 @@
             "draw": 3.75
           },
           "paddypower": {
-            "away": 3.4,
+            "away": 3.3,
             "home": 2.0,
             "draw": 3.7
           },
           "skybet": {
-            "away": 3.4,
+            "away": 3.3,
             "home": 2.0,
             "draw": 3.6
           },
@@ -8805,19 +8805,19 @@
             "draw": 3.95
           },
           "virginbet": {
-            "away": 3.3,
-            "home": 1.94,
-            "draw": 3.7
+            "away": 3.35,
+            "home": 1.93,
+            "draw": 3.65
           },
           "grosvenor": {
-            "away": 3.45,
-            "home": 1.97,
-            "draw": 3.8
+            "away": 3.5,
+            "home": 1.96,
+            "draw": 3.75
           },
           "livescorebet": {
-            "away": 3.3,
-            "home": 1.94,
-            "draw": 3.7
+            "away": 3.35,
+            "home": 1.93,
+            "draw": 3.65
           },
           "betway": {
             "away": 3.3,
@@ -8836,12 +8836,12 @@
           },
           "betvictor": {
             "away": 3.0,
-            "home": 1.85,
+            "home": 1.83,
             "draw": 3.8
           },
           "betano_uk": {
             "away": 3.0,
-            "home": 1.85,
+            "home": 1.83,
             "draw": 3.8
           },
           "coral": {
@@ -8860,28 +8860,28 @@
             "draw": 3.75
           },
           "matchbook": {
-            "away": 3.6,
+            "away": 3.65,
             "home": 2.1,
             "draw": 3.95
           }
         },
         "totals": {
           "3.5": {
-            "over": 2.38,
-            "bookmaker_over": "grosvenor",
-            "under": 1.58,
-            "bookmaker_under": "matchbook"
+            "over": 2.36,
+            "bookmaker_over": "matchbook",
+            "under": 1.57,
+            "bookmaker_under": "leovegas"
           },
           "3.0": {
-            "over": 1.8,
+            "over": 1.85,
             "bookmaker_over": "casumo",
-            "under": 1.85,
+            "under": 1.8,
             "bookmaker_under": "casumo"
           }
         },
         "bookmaker_home": "betfair_ex_uk",
         "bookmaker_draw": "smarkets",
-        "bookmaker_away": "smarkets"
+        "bookmaker_away": "matchbook"
       },
       "model_disagreement": 0.002124675751975826,
       "shap_features": [],
@@ -8891,18 +8891,18 @@
           "market_type": "over_under",
           "confidence": "low",
           "confidence_tier": "low",
-          "bookmaker": "grosvenor",
+          "bookmaker": "matchbook",
           "full_kelly": 50.0,
           "half_kelly": 25.0,
           "full_kelly_pct": 0.05,
           "half_kelly_pct": 0.025,
-          "edge": 0.06450159502956421,
+          "edge": 0.06400039987188055,
           "model_prob": 0.46349149401946327,
-          "implied_prob": 0.39898989898989906,
-          "raw_implied_prob": 0.42016806722689076,
-          "expected_value": 0.10310975576632242,
+          "implied_prob": 0.3994910941475827,
+          "raw_implied_prob": 0.42372881355932207,
+          "expected_value": 0.09383992588593315,
           "recommendation": "bet",
-          "decimal_odds": 2.38
+          "decimal_odds": 2.36
         }
       ],
       "narrative": "Chelsea vs Aston Villa \u2014 Matchweek 16\n\nOur model rates Chelsea as 45% favorites (fair odds: 2.24), driven primarily by form and recent results. Chelsea's expected goals stand at 1.9 while Aston Villa are projected for 1.6 xG.\n\nThe match has a 67% chance of going over 2.5 goals, with both teams to score probability at 67%. We expect around 9 total corners and 5 cards.",
