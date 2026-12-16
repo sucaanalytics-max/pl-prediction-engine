@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "producer_version": 1,
-  "generated_at": "2026-12-07T15:33:56.656118+00:00",
+  "generated_at": "2026-12-16T03:46:28.552294+00:00",
   "season": "2627",
-  "observations": 13,
+  "observations": 14,
   "minimum_observations": 6,
   "aggregate": {
-    "gameweeks": 13,
-    "points_forgone_on_bench": 98,
+    "gameweeks": 14,
+    "points_forgone_on_bench": 106,
     "foreseeable_bench_errors": 9,
-    "captain_agreement_rate": 0.6154,
-    "captain_points_vs_engine": -18
+    "captain_agreement_rate": 0.5714,
+    "captain_points_vs_engine": -12
   },
   "aggregate_reason": null,
   "gameweeks": [
@@ -1006,6 +1006,84 @@
         "sealed_best": 166,
         "agreed": false,
         "points_delta": -2
+      }
+    },
+    {
+      "gameweek": 15,
+      "sealed_at": "2026-12-12T09:34:34.294864+00:00",
+      "seconds_before_deadline": 14125.705136,
+      "sealed_universe": 514,
+      "points": 67,
+      "fpl_points_on_bench": 12,
+      "transfers": 0,
+      "hit_cost": 0,
+      "submitted_eleven": [
+        1,
+        4,
+        53,
+        112,
+        124,
+        166,
+        249,
+        366,
+        411,
+        453,
+        504
+      ],
+      "submitted_bench": [
+        173,
+        496,
+        40,
+        566
+      ],
+      "selection": {
+        "worst_starter": 53,
+        "best_bench": 496,
+        "bench_rated_higher": [
+          496
+        ],
+        "gap": 0.1167,
+        "misordered": true
+      },
+      "bench": [
+        {
+          "bench_element": 173,
+          "starter_element": 112,
+          "kind": "rescued",
+          "points_forgone": 0,
+          "verdict": "defensible",
+          "is_lesson": false
+        },
+        {
+          "bench_element": 496,
+          "starter_element": null,
+          "kind": "correct",
+          "points_forgone": 0,
+          "verdict": null,
+          "is_lesson": false
+        },
+        {
+          "bench_element": 40,
+          "starter_element": 249,
+          "kind": "cost",
+          "points_forgone": 8,
+          "verdict": "defensible",
+          "is_lesson": false
+        },
+        {
+          "bench_element": 566,
+          "starter_element": null,
+          "kind": "correct",
+          "points_forgone": 0,
+          "verdict": null,
+          "is_lesson": false
+        }
+      ],
+      "captain": {
+        "chosen": 366,
+        "sealed_best": 411,
+        "agreed": false,
+        "points_delta": 6
       }
     }
   ],
