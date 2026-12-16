@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T08:14:19.970971Z",
+  "generated_at": "2026-12-16T22:30:10.355014Z",
   "gameweek": 16,
   "players": [
     {
@@ -170,6 +170,76 @@
       "needs_attention": false
     },
     {
+      "element_id": 147,
+      "player_name": "Tosin",
+      "club": "Spurs",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "tier_precedence",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "74bdaa6a984a302c",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-14T21:30:06.083509Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
+              "quote": "Unspecified injury - 75% chance of playing",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "262635f54050788b",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-14T21:30:06.083509Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "d8a5fb495ea66c40",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-14T21:30:06.083509Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 1,
+      "needs_attention": false
+    },
+    {
       "element_id": 159,
       "player_name": "Caicedo",
       "club": "Chelsea",
@@ -240,9 +310,9 @@
       "needs_attention": false
     },
     {
-      "element_id": 207,
-      "player_name": "Mingueza",
-      "club": "Crystal Palace",
+      "element_id": 295,
+      "player_name": "McBurnie",
+      "club": "Hull City",
       "entries": [
         {
           "claim_type": "chance_of_playing",
@@ -254,26 +324,26 @@
           "escalation": null,
           "claims": [
             {
-              "claim_id": "282bf00c5b7ae0c1",
+              "claim_id": "c833fec3dcf1b83d",
               "source": "fpl_news_parse",
               "source_tier": 1,
               "claim_type": "chance_of_playing",
               "value": 75,
-              "claimed_at": "2026-12-13T21:00:06.471328Z",
-              "observed_at": "2026-12-13T23:28:05.316627Z",
-              "quote": "Unspecified injury - 75% chance of playing",
+              "claimed_at": "2026-12-14T21:30:06.231567Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
+              "quote": "Thigh injury - 75% chance of playing",
               "url": null,
               "verdict": "won",
               "beaten_by": null
             },
             {
-              "claim_id": "17f5cd3cc839e0ab",
+              "claim_id": "0a1bba1890fff386",
               "source": "fpl_bootstrap",
               "source_tier": 1,
               "claim_type": "chance_of_playing",
               "value": 75,
-              "claimed_at": "2026-12-13T21:00:06.471328Z",
-              "observed_at": "2026-12-13T23:28:05.316627Z",
+              "claimed_at": "2026-12-14T21:30:06.231567Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
               "quote": null,
               "url": null,
               "verdict": "lost",
@@ -291,13 +361,13 @@
           "escalation": null,
           "claims": [
             {
-              "claim_id": "bcce168312adf6a2",
+              "claim_id": "55a1f5e7523c7939",
               "source": "fpl_bootstrap",
               "source_tier": 1,
               "claim_type": "status",
               "value": "d",
-              "claimed_at": "2026-12-13T21:00:06.471328Z",
-              "observed_at": "2026-12-13T23:28:05.316627Z",
+              "claimed_at": "2026-12-14T21:30:06.231567Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
               "quote": null,
               "url": null,
               "verdict": "won",
@@ -438,6 +508,76 @@
               "value": "d",
               "claimed_at": "2026-12-13T19:00:06.308632Z",
               "observed_at": "2026-12-13T23:28:05.316627Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 1,
+      "needs_attention": false
+    },
+    {
+      "element_id": 455,
+      "player_name": "Tonali",
+      "club": "Spurs",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "tier_precedence",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "f75daf2f6a27c916",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-14T20:30:05.733564Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "99346ccd59db0744",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-14T20:30:05.733564Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
+              "quote": "Unspecified injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "2b975684b74fab56",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-14T20:30:05.733564Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
               "quote": null,
               "url": null,
               "verdict": "won",
@@ -774,6 +914,63 @@
       "needs_attention": false
     },
     {
+      "element_id": 112,
+      "player_name": "Van Hecke",
+      "club": "Spurs",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "c817c6a07e765790",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-14T20:30:05.420710Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "c596e88a99b7131b",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-14T20:30:05.420710Z",
+              "observed_at": "2026-12-15T08:14:49.961790Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
+    },
+    {
       "element_id": 160,
       "player_name": "Garnacho",
       "club": "Aston Villa",
@@ -1027,10 +1224,10 @@
     }
   ],
   "counts": {
-    "n_claims": 207,
-    "n_players_with_claims": 63,
-    "n_players_shown": 15,
-    "n_escalations": 4,
-    "n_players_resolved": 36
+    "n_claims": 274,
+    "n_players_with_claims": 75,
+    "n_players_shown": 18,
+    "n_escalations": 5,
+    "n_players_resolved": 41
   }
 }
