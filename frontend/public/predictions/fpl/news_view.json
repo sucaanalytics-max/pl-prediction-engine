@@ -1,18 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T19:31:28.635296Z",
-  "n_dropped": 87,
+  "generated_at": "2026-12-17T23:05:35.516799Z",
+  "n_dropped": 74,
   "dropped_by_source": {
-    "bbc_football": 35,
-    "hayters": 9,
-    "sky_football": 43
+    "bbc_football": 28,
+    "hayters": 6,
+    "sky_football": 40
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 177,
+  "n_articles": 164,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
+    {
+      "digest": "d2b59484280ce01f",
+      "headline": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
+      "summary": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to take their place in the Carabao Cup semi-finals.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
+      "claimed_at": "2026-12-17T21:55:00Z",
+      "players": [
+        {
+          "element_id": 249,
+          "name": "Barry",
+          "club": "EVE",
+          "held": true
+        }
+      ],
+      "touches_squad": true
+    },
     {
       "digest": "5c96f85b9946cc86",
       "headline": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
@@ -162,6 +180,96 @@
         }
       ],
       "touches_squad": true
+    },
+    {
+      "digest": "b0d496abf2e14a34",
+      "headline": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-17T22:30:26Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "95625e8aacd7e893",
+      "headline": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+      "summary": "Holders Manchester City will play Everton and Liverpool will take on Crystal Palace in the Carabao Cup semi-finals.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+      "claimed_at": "2026-12-17T22:21:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "86d2f2a1f5f8ab5f",
+      "headline": "Brighton into Conference League last 16 after draw at Panathinaikos",
+      "summary": "Brighton made it to the Conference League last 16 after a 1-1 draw at Panathinaikos.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989",
+      "claimed_at": "2026-12-17T21:30:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "0df06d57ba2f74ae",
+      "headline": "Man Utd target defender Simakan - Friday's gossip",
+      "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-17T21:24:52Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "dc6119fb498286b4",
+      "headline": "Chelsea latest: Blues prioritising summer window to recruit top targets",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-17T21:11:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "c049a6f714c7ee6c",
@@ -1058,42 +1166,6 @@
       "touches_squad": false
     },
     {
-      "digest": "c2e734813cf45255",
-      "headline": "Palace latest: 'Mateta keen on Man Utd move' but Frank adamant he will stay",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "claimed_at": "2026-12-16T21:40:00Z",
-      "players": [
-        {
-          "element_id": 223,
-          "name": "Mateta",
-          "club": "CRY",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "dfd3429a1176cac9",
-      "headline": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
-      "summary": "Crystal Palace secured back-to-back victories for the first time since September as Quinten Timber's stunning strike sealed a 1-0 win over Sunderland and a place in the Carabao Cup semi-finals.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
-      "claimed_at": "2026-12-16T21:36:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "862147ab2ddddc6a",
       "headline": "'Nonsense' - clubs frustrated by potential Man City January transfers",
       "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
@@ -1101,42 +1173,6 @@
       "tier": 3,
       "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
       "claimed_at": "2026-12-16T19:05:54Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "7f32a177da94e953",
-      "headline": "WCL LIVE! Arsenal ahead early on with Chelsea, Man City in action",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/live/578279",
-      "claimed_at": "2026-12-16T19:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "95c8c4220e20ac5c",
-      "headline": "Timber fires Palace in front vs Sunderland LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/crystal-palace-vs-sunderland/live/579048",
-      "claimed_at": "2026-12-16T18:13:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1454,24 +1490,6 @@
       "touches_squad": false
     },
     {
-      "digest": "18fe52c0c636aa79",
-      "headline": "Why Liverpool and Iraola must restore Anfield fear factor",
-      "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-15T16:58:53Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "2aeb556b6ff296f4",
       "headline": "Man Utd exploring January move for Middlesbrough striker Lankshear \u2013 exclusive",
       "summary": "Manchester United are weighing up whether to make a January move for Middlesbrough forward Will Lankshear, Hayters understands. The 21-year-old has been in excellent form since joining Boro from Tottenham in the summer, s",
@@ -1520,6 +1538,24 @@
           "element_id": 0,
           "name": null,
           "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "ff0956710b1e1ef7",
+      "headline": "Illness - 75% chance of playing",
+      "summary": null,
+      "source": "fpl_news_parse",
+      "tier": 1,
+      "url": null,
+      "claimed_at": "2026-12-14T20:30:05.420710Z",
+      "players": [
+        {
+          "element_id": 112,
+          "name": "Van Hecke",
+          "club": "TOT",
           "held": false
         }
       ],
@@ -1694,54 +1730,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "516bac1ec3faeeb0",
-      "headline": "FPL notes: van Dijk injury latest, Wirtz unlucky + Isak poor again",
-      "summary": "Leeds' defence impress again in an Anfield stalemate The post FPL notes: van Dijk injury latest, Wirtz unlucky + Isak poor again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/fpl-notes-van-dijk-injury-latest-wirtz-unlucky-isak-poor-again",
-      "claimed_at": "2026-12-12T22:55:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "ff0956710b1e1ef7",
-      "headline": "Illness - 75% chance of playing",
-      "summary": null,
-      "source": "fpl_news_parse",
-      "tier": 1,
-      "url": null,
-      "claimed_at": "2026-12-12T21:00:05.776843Z",
-      "players": [
-        {
-          "element_id": 454,
-          "name": "Elanga",
-          "club": "NEW",
-          "held": false
-        },
-        {
-          "element_id": 460,
-          "name": "Willock",
-          "club": "NEW",
-          "held": false
-        },
-        {
-          "element_id": 112,
-          "name": "Van Hecke",
-          "club": "TOT",
           "held": false
         }
       ],
