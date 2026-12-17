@@ -1,18 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T14:53:41.044447Z",
-  "n_dropped": 89,
+  "generated_at": "2026-12-17T19:31:28.635296Z",
+  "n_dropped": 87,
   "dropped_by_source": {
     "bbc_football": 35,
     "hayters": 9,
-    "sky_football": 45
+    "sky_football": 43
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 179,
+  "n_articles": 177,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
+    {
+      "digest": "5c96f85b9946cc86",
+      "headline": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
+      "summary": "Chelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13624917/chelsea-transfer-news-xabi-alonso-insists-the-blues-do-not-need-a-new-striker-in-january-and-he-does-not-regret-letting-nicolas-jackson-leave",
+      "claimed_at": "2026-12-17T14:14:00Z",
+      "players": [
+        {
+          "element_id": 166,
+          "name": "N.Jackson",
+          "club": "AVL",
+          "held": true
+        }
+      ],
+      "touches_squad": true
+    },
     {
       "digest": "78df2296ba1ca35c",
       "headline": "Hull punish Spurs' early errors to extend unbeaten run",
@@ -146,6 +164,228 @@
       "touches_squad": true
     },
     {
+      "digest": "c049a6f714c7ee6c",
+      "headline": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "summary": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-17T19:24:16Z",
+      "players": [
+        {
+          "element_id": 506,
+          "name": "Udogie",
+          "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "b794962066a90a06",
+      "headline": "Arsenal latest: I always wanted to remain with Gunners, says Timber",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-17T19:07:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "6c2229391713e631",
+      "headline": "Panathinaikos vs Brighton team news LIVE!",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/live/577989",
+      "claimed_at": "2026-12-17T18:51:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "2a02f9023c48479e",
+      "headline": "Everton go strong as Fleetwood eye another upset LIVE!",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/live/579049",
+      "claimed_at": "2026-12-17T18:30:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "c2f45592c8459e9b",
+      "headline": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
+      "claimed_at": "2026-12-17T17:25:00Z",
+      "players": [
+        {
+          "element_id": 10,
+          "name": "White",
+          "club": "ARS",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "97562294a1b2c8bc",
+      "headline": "Ex-England star Ince charged with assaulting police officer",
+      "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-17T15:31:35Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "5f81c45a42624edf",
+      "headline": "Knock - 75% chance of playing",
+      "summary": null,
+      "source": "fpl_news_parse",
+      "tier": 1,
+      "url": null,
+      "claimed_at": "2026-12-17T15:30:05.729988Z",
+      "players": [
+        {
+          "element_id": 331,
+          "name": "Gudmundsson",
+          "club": "LEE",
+          "held": false
+        },
+        {
+          "element_id": 332,
+          "name": "Justin",
+          "club": "LEE",
+          "held": false
+        },
+        {
+          "element_id": 346,
+          "name": "Calvert-Lewin",
+          "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "26c8aab11e99481e",
+      "headline": "Hull City star man set for around a month out with injury in big blow for Jakirovic",
+      "summary": "Hull City striker Oli McBurnie is expected to miss at least three to four weeks with a quad injury. McBurnie was forced off in Monday's 2-0 win over Tottenham and is now set for a spell on the sidelines. \u201cI think fiv",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/hull-city-star-man-set-for-around-a-month-out-with-injury-in-big-blow-for-jakirovic/",
+      "claimed_at": "2026-12-17T15:25:08Z",
+      "players": [
+        {
+          "element_id": 295,
+          "name": "McBurnie",
+          "club": "HUL",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "65c395a1324ca730",
+      "headline": "Coventry City striker set to be out until at least February",
+      "summary": "Coventry City forward Taiwo Awoniyi is set to be sidelined until at least February after suffering a tendon injury in his ankle. The Nigeria international has missed Coventry\u2019s last four games after picking up the problem against Crystal Pa",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/coventry-city-striker-set-to-be-out-until-at-least-february/",
+      "claimed_at": "2026-12-17T15:19:55Z",
+      "players": [
+        {
+          "element_id": 492,
+          "name": "Awoniyi",
+          "club": "COV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "8633c951494a9436",
+      "headline": "Jaissle confident Newcastle United duo can feature against Brentford",
+      "summary": "Newcastle United could welcome Anthony Elanga and Joe Willock back into the squad for Saturday\u2019s trip to Brentford, Matthias Jaissle has revealed. Both players missed last weekend\u2019s 3-0 win over Ipswich Town but have returned to tr",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/jaissle-newcastle-elite-club-vision/",
+      "claimed_at": "2026-12-17T15:15:05Z",
+      "players": [
+        {
+          "element_id": 105,
+          "name": "Anthony",
+          "club": "BRE",
+          "held": false
+        },
+        {
+          "element_id": 454,
+          "name": "Elanga",
+          "club": "NEW",
+          "held": false
+        },
+        {
+          "element_id": 460,
+          "name": "Willock",
+          "club": "NEW",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "da39a999a473aec0",
+      "headline": "Chelsea striker facing \u2018a few weeks out\u2019 \u2013 but Joao Pedro could return on Monday",
+      "summary": "Chelsea boss Xabi Alonso is optimistic Joao Pedro could return against Aston Villa on Monday after the forward's return to training. The Brazil international has been sidelined for around two months but has stepped up h",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/chelsea-striker-facing-a-few-weeks-out-but-joao-pedro-could-return-on-monday/",
+      "claimed_at": "2026-12-17T15:07:44Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "d305483ac12bbd46",
       "headline": "Farke facing \u2018late decisions\u2019 for Leeds\u2019 game against Fulham",
       "summary": "Daniel Farke is hopeful Gabi Gudmundsson, James Justin and Dominic Calvert-Lewin will all be available for Leeds\u2019 game against Fulham despite nursing knocks. Farke revealed several players picked up knocks in the draw with Liverpool and ha",
@@ -170,6 +410,24 @@
           "element_id": 346,
           "name": "Calvert-Lewin",
           "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f739c02510839e3d",
+      "headline": "Man Utd make contact with Al Nassr over defender Simakan",
+      "summary": "Manchester United have made initial contact with Saudi Arabian club Al Nassr regarding centre-back Mohamed Simakan.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
+      "claimed_at": "2026-12-17T13:42:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
@@ -230,6 +488,24 @@
           "element_id": 502,
           "name": "Robertson",
           "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "7d99e30200fb81bc",
+      "headline": "Ipswich boss O'Neil's future uncertain before Brighton match",
+      "summary": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-17T12:50:33Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
@@ -764,6 +1040,24 @@
       "touches_squad": false
     },
     {
+      "digest": "6986a4c0a5cc8f07",
+      "headline": "Palace latest: Man Utd discuss Mateta move - but Eagles set to stand firm",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "claimed_at": "2026-12-16T21:40:00Z",
+      "players": [
+        {
+          "element_id": 223,
+          "name": "Mateta",
+          "club": "CRY",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "c2e734813cf45255",
       "headline": "Palace latest: 'Mateta keen on Man Utd move' but Frank adamant he will stay",
       "summary": null,
@@ -854,24 +1148,6 @@
       "touches_squad": false
     },
     {
-      "digest": "8228d6a76a6709d2",
-      "headline": "Burnham speaks to Man City chairman at G20 Summit",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
-      "claimed_at": "2026-12-16T18:03:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "f4bae7ca09cc80f0",
       "headline": "Arsenal agree deal to appoint Cushing as manager",
       "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
@@ -879,24 +1155,6 @@
       "tier": 3,
       "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
       "claimed_at": "2026-12-16T17:22:44Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "83a2fceeaddd55a9",
-      "headline": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
-      "summary": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders Arsenal at the Emirates on Sunday.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
-      "claimed_at": "2026-12-16T16:20:00Z",
       "players": [
         {
           "element_id": 0,
@@ -926,24 +1184,6 @@
       "touches_squad": false
     },
     {
-      "digest": "5245a358e6fa53b7",
-      "headline": "Hall and Robinson among Man Utd January targets but not Balogun",
-      "summary": "Manchester United are targeting either Lewis Hall or Antonee Robinson in January as they look to address their left-back problems, but face a battle to land either player, with Newcastle United and Fulham reluctant to sell, Sky Sports N",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
-      "claimed_at": "2026-12-16T14:45:00Z",
-      "players": [
-        {
-          "element_id": 254,
-          "name": "Robinson",
-          "club": "FUL",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "b889d6ec337c427f",
       "headline": "Sunderland cautious over Diarra despite welcome injury return with duo still out",
       "summary": "Sunderland head coach R\u00e9gis Le Bris has outlined his plans for Habib Diarra following the midfielder\u2019s return from injury. Le Bris says Sunderland will have to carefully manage Diarra\u2019s minutes after a lengthy spell on",
@@ -962,24 +1202,6 @@
       "touches_squad": false
     },
     {
-      "digest": "72a5a0562517ae87",
-      "headline": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
-      "summary": "Liverpool are interested in Monaco midfielder Lamine Camara and will consider making a move in January.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-      "claimed_at": "2026-12-16T14:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "805c7a5a2a0c903f",
       "headline": "Arsenal are set huge price for top January target \u2013 reports",
       "summary": "Arsenal may have to break their transfer record if they want to sign RB Leipzig winger Antonio Nusa in January. The Times report that Leipzig would want more than \u00a3108million to even consider selling the Norway international midway through",
@@ -987,24 +1209,6 @@
       "tier": 2,
       "url": "https://hayters.com/arsenal-are-set-huge-price-for-top-january-target-reports/",
       "claimed_at": "2026-12-16T13:59:10Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "13b2a277827ce810",
-      "headline": "Expect the unexpected: Why the Premier League has become so unpredictable",
-      "summary": "One of the lessons of this Premier League season is to expect the unexpected. The top two positions may be occupied by Arsenal and Manchester City. But that's where the predictability ends.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13624035/how-the-premier-league-became-more-competitive-and-less-predictable-as-upsets-reign-and-underdogs-flourish",
-      "claimed_at": "2026-12-16T13:30:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1059,24 +1263,6 @@
       "tier": 3,
       "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
       "claimed_at": "2026-12-16T13:03:29Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "6cb25f092e819e14",
-      "headline": "Man Utd latest: Rooney and O'Hara call for clear-out - who should go? Have your say!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-16T13:00:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1340,66 +1526,6 @@
       "touches_squad": false
     },
     {
-      "digest": "17e1dce36a0113fc",
-      "headline": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-15T14:48:37Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "933f317b191211cc",
-      "headline": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
-      "summary": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-15T12:08:58Z",
-      "players": [
-        {
-          "element_id": 289,
-          "name": "Crooks",
-          "club": "HUL",
-          "held": false
-        },
-        {
-          "element_id": 295,
-          "name": "McBurnie",
-          "club": "HUL",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "48440c1c6e2f9d8c",
-      "headline": "The Irishman thriving in Norway after leaving Liverpool",
-      "summary": "Trent Kone-Doherty speaks to BBC Sport about leaving Liverpool, his move to Norway and his ambitions to play for the Republic of Ireland.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l321z6lj7o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-15T07:51:12Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "5c78075499f06d82",
       "headline": "FPL notes: Why Ajer missed out, Thiago sitters + lucky Bees?",
       "summary": "Fantasy notes from Fulham 0-2 Brentford The post FPL notes: Why Ajer missed out, Thiago sitters + lucky Bees? appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1532,24 +1658,6 @@
       "touches_squad": false
     },
     {
-      "digest": "3f026e623b00d4a1",
-      "headline": "\u2018Finally!\u2019 \u2013 Hurzeler delighted to put Brighton\u2019s December troubles behind him",
-      "summary": "Fabian Hurzeler joked he was delighted to finally put questions about his December record behind him after their 2-1 win over Everton. Brighton secured their first Premier League victory in December under Hurzeler, with t",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/finally-hurzeler-delighted-to-put-brightons-december-troubles-behind-him/",
-      "claimed_at": "2026-12-13T18:46:30Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "86fd2b43731c4e4c",
       "headline": "Palace v Man Utd team news: Mbeumo starts, no Cunha, Rashford sub",
       "summary": "The match will kick off at 7pm GMT The post Palace v Man Utd team news: Mbeumo starts, no Cunha, Rashford sub appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1568,72 +1676,6 @@
           "element_id": 429,
           "name": "Rashford",
           "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "79234cfbfca10b76",
-      "headline": "Sunderland boss Le Bris on fresh injury blows, Sadiki\u2019s absence and draw with Nottingham Forest",
-      "summary": "Sunderland boss Regis Le Bris has confirmed that Wilson Isidor and Chemsdine Talbi were forced off in the draw with Nottingham Forest because of hamstring issues. The Black Cats also missed Noah Sadiki, w",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/sunderland-boss-le-bris-on-fresh-injury-blows-sadikis-absence-and-draw-with-nottingham-forest/",
-      "claimed_at": "2026-12-13T18:11:45Z",
-      "players": [
-        {
-          "element_id": 545,
-          "name": "Sadiki",
-          "club": "SUN",
-          "held": false
-        },
-        {
-          "element_id": 549,
-          "name": "Talbi",
-          "club": "SUN",
-          "held": false
-        },
-        {
-          "element_id": 553,
-          "name": "Isidor",
-          "club": "SUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f59dfc54f4af66b9",
-      "headline": "Arsenal players held clear-the-air talks before Bournemouth victory, Arteta reveals",
-      "summary": "Mikel Arteta has revealed Arsenal\u2019s players held their own team meeting following the defeat to Real Madrid, before responding with a 4-1 win over Bournemouth. The Gunners returned to winning ways in emphatic fashion",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/arsenal-players-held-clear-the-air-talks-before-bournemouth-victory-arteta-reveals/",
-      "claimed_at": "2026-12-13T17:15:30Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "90fde0a9a4278516",
-      "headline": "Crystal Palace vs Manchester United LIVE \u2013 team news, updates and reaction",
-      "summary": "{rsn-live-v2} The post Crystal Palace vs Manchester United LIVE - team news, updates and reaction appeared first on Hayters.",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/crystal-palace-vs-manchester-united-live-team-news-updates-and-reaction/",
-      "claimed_at": "2026-12-13T17:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
           "held": false
         }
       ],
@@ -1700,42 +1742,6 @@
           "element_id": 112,
           "name": "Van Hecke",
           "club": "TOT",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f44fd9671dee9641",
-      "headline": "Concussion - 75% chance of playing",
-      "summary": null,
-      "source": "fpl_news_parse",
-      "tier": 1,
-      "url": null,
-      "claimed_at": "2026-12-12T17:30:05.296008Z",
-      "players": [
-        {
-          "element_id": 102,
-          "name": "Yarmoliuk",
-          "club": "BRE",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "e0503f3110b56c49",
-      "headline": "Man City v Chelsea team news: Semenyo in for Ndiaye",
-      "summary": "Two changes for City, one for Chelsea The post Man City v Chelsea team news: Semenyo in for Ndiaye appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/12/man-city-v-chelsea-team-news-semenyo-in-for-ndiaye",
-      "claimed_at": "2026-12-12T17:05:00Z",
-      "players": [
-        {
-          "element_id": 397,
-          "name": "Semenyo",
-          "club": "MCI",
           "held": false
         }
       ],
