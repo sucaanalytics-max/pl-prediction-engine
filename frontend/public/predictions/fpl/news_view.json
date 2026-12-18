@@ -1,18 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T23:05:35.516799Z",
-  "n_dropped": 74,
+  "generated_at": "2026-12-18T02:19:29.949146Z",
+  "n_dropped": 75,
   "dropped_by_source": {
-    "bbc_football": 28,
-    "hayters": 6,
-    "sky_football": 40
+    "bbc_football": 23,
+    "hayters": 7,
+    "sky_football": 45
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 164,
+  "n_articles": 165,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
+    {
+      "digest": "4daa6b5853d2307a",
+      "headline": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
+      "summary": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
+      "claimed_at": "2026-12-17T21:55:00Z",
+      "players": [
+        {
+          "element_id": 249,
+          "name": "Barry",
+          "club": "EVE",
+          "held": true
+        }
+      ],
+      "touches_squad": true
+    },
     {
       "digest": "d2b59484280ce01f",
       "headline": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
@@ -182,6 +200,60 @@
       "touches_squad": true
     },
     {
+      "digest": "476216acf5e89ce7",
+      "headline": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+      "summary": "The top stories and transfer rumours from Friday's newspapers...",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+      "claimed_at": "2026-12-17T23:52:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "a2ade7f3f3cc6faf",
+      "headline": "Draw for Carabao Cup semi-finals made after Everton progress",
+      "summary": "Carabao Cup holders Manchester City will face Everton in the semi-finals, while Liverpool have been drawn against Crystal Palace. Enzo Maresca\u2019s City booked their place in the last four with a 5-0 win over League One Bradford. Everton, who",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/draw-for-carabao-cup-semi-finals-made-after-everton-progress/",
+      "claimed_at": "2026-12-17T23:16:09Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "ae03306e6f7b5b99",
+      "headline": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "claimed_at": "2026-12-17T22:58:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "b0d496abf2e14a34",
       "headline": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
       "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
@@ -189,6 +261,24 @@
       "tier": 3,
       "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
       "claimed_at": "2026-12-17T22:30:26Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "55406b65222b4df5",
+      "headline": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+      "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+      "claimed_at": "2026-12-17T22:21:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1070,96 +1160,18 @@
       "touches_squad": false
     },
     {
-      "digest": "97b0582820773f65",
-      "headline": "Sunderland latest: Talbi out for up to four weeks as Isidor faces assessment",
+      "digest": "90b44540a6f17493",
+      "headline": "Brighton latest: Hurzeler delighted as they \u2018finish the job\u2019 in Conference League",
       "summary": null,
       "source": "sky_football",
       "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-16T22:00:00Z",
-      "players": [
-        {
-          "element_id": 549,
-          "name": "Talbi",
-          "club": "SUN",
-          "held": false
-        },
-        {
-          "element_id": 553,
-          "name": "Isidor",
-          "club": "SUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "dfda7312be406308",
-      "headline": "Arsenal latest: Quinten Timber hails twin Jurrien as world's best right-back",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "url": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
       "claimed_at": "2026-12-16T22:00:00Z",
       "players": [
         {
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f06890a2feff4f85",
-      "headline": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
-      "summary": "Victor Munoz scored twice as Liverpool's young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
-      "claimed_at": "2026-12-16T21:57:00Z",
-      "players": [
-        {
-          "element_id": 377,
-          "name": "Munoz",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "61b4c4ed65b2dff5",
-      "headline": "Palace latest: Have Eagles gained edge over Sunderland in battle of strugglers?",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "claimed_at": "2026-12-16T21:40:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "6986a4c0a5cc8f07",
-      "headline": "Palace latest: Man Utd discuss Mateta move - but Eagles set to stand firm",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "claimed_at": "2026-12-16T21:40:00Z",
-      "players": [
-        {
-          "element_id": 223,
-          "name": "Mateta",
-          "club": "CRY",
           "held": false
         }
       ],
@@ -1652,24 +1664,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "fbe133bc320b602c",
-      "headline": "Emery on \u2018ruthless\u2019 Aston Villa win and triple injury worry",
-      "summary": "Aston Villa boss Unai Emery has confirmed Leon Goretzka suffered a hamstring injury during the 6-0 win over Coventry City. The midfielder was forced off after just seven minutes with Emery unsure of the severity of the injury as of yet. \u201cNo",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/emery-on-ruthless-aston-villa-win-and-triple-injury-worry/",
-      "claimed_at": "2026-12-13T19:59:42Z",
-      "players": [
-        {
-          "element_id": 618,
-          "name": "Goretzka",
-          "club": "AVL",
           "held": false
         }
       ],
