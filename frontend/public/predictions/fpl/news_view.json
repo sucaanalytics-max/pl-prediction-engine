@@ -1,36 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T15:21:11.919177Z",
-  "n_dropped": 96,
+  "generated_at": "2026-12-18T19:56:54.527941Z",
+  "n_dropped": 80,
   "dropped_by_source": {
-    "bbc_football": 27,
-    "hayters": 13,
-    "sky_football": 56
+    "bbc_football": 28,
+    "hayters": 7,
+    "sky_football": 45
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 186,
+  "n_articles": 170,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
-    {
-      "digest": "79e1fbd2f13cafcb",
-      "headline": "Man City latest: Haaland is tired, he deserved midweek rest - Maresca",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-18T10:10:00Z",
-      "players": [
-        {
-          "element_id": 411,
-          "name": "Haaland",
-          "club": "MCI",
-          "held": true
-        }
-      ],
-      "touches_squad": true
-    },
     {
       "digest": "4daa6b5853d2307a",
       "headline": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
@@ -128,94 +110,130 @@
       "touches_squad": true
     },
     {
-      "digest": "6ea7fb5ed7375d34",
-      "headline": "Hat-trick hero Jackson leads Villa to SIX goal victory at Coventry",
-      "summary": "Highlights from the Premier League match between Coventry and Aston Villa.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13623478/coventry-0-6-aston-villa-premier-league-highlights",
-      "claimed_at": "2026-12-13T18:48:00Z",
-      "players": [
-        {
-          "element_id": 166,
-          "name": "N.Jackson",
-          "club": "AVL",
-          "held": true
-        }
-      ],
-      "touches_squad": true
-    },
-    {
-      "digest": "80026df21809390b",
-      "headline": "\u2018We don\u2019t get many penalties\u2019 \u2013 Tarkowski says he was denied \u2018obvious\u2019 spot-kick in defeat to Brighton",
-      "summary": "James Tarkowski was left frustrated after Everton were denied a late penalty in their defeat to Brighton, insisting the challenge would have been given as a foul anywhere else on the pitch. The Eve",
+      "digest": "e66f0f73d1a9c8d1",
+      "headline": "Arsenal, United headline packed Premier League Boxing Day",
+      "summary": "The Premier League's festive stretch is almost here and the fixture list reads like a wish list. Arsenal host Manchester United on December 20. A day before that, Liverpool welcome Tottenham to Anfield. Then comes Boxing Day with its usual fu",
       "source": "hayters",
       "tier": 2,
-      "url": "https://hayters.com/we-dont-get-many-penalties-tarkowski-says-he-was-denied-obvious-spot-kick-in-defeat-to-brighton/",
-      "claimed_at": "2026-12-13T18:37:58Z",
+      "url": "https://hayters.com/arsenal-united-headline-packed-premier-league-boxing-day/",
+      "claimed_at": "2026-12-18T19:08:18Z",
       "players": [
         {
-          "element_id": 115,
-          "name": "De Cuyper",
-          "club": "BHA",
-          "held": true
-        },
-        {
-          "element_id": 229,
-          "name": "Tarkowski",
-          "club": "EVE",
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
     },
     {
-      "digest": "6b72adf0d83565d5",
-      "headline": "Jackson scores hat-trick as Villa hit Coventry for six",
-      "summary": "Hat-trick hero Nicolas Jackson guided Aston Villa to a dominant 6-0 win at Coventry City to extend their unbeaten run to 11 games in the Premier League.",
+      "digest": "aa7f5e5c935f30e9",
+      "headline": "Hull City under investigation by Independent Football Regulator",
+      "summary": "The&#160;Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
       "source": "sky_football",
       "tier": 3,
-      "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586",
-      "claimed_at": "2026-12-13T18:30:00Z",
+      "url": "https://www.skysports.com/football/news/11095/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
+      "claimed_at": "2026-12-18T17:27:00Z",
       "players": [
         {
-          "element_id": 166,
-          "name": "N.Jackson",
-          "club": "AVL",
-          "held": true
-        }
-      ],
-      "touches_squad": true
-    },
-    {
-      "digest": "902685bfda5f2442",
-      "headline": "Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start",
-      "summary": "Two changes for Coventry, one for Villa The post Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/13/coventry-v-aston-villa-team-news-jackson-manzambi-mbaye-start",
-      "claimed_at": "2026-12-13T16:15:00Z",
-      "players": [
-        {
-          "element_id": 53,
-          "name": "Manzambi",
-          "club": "AVL",
-          "held": true
-        },
-        {
-          "element_id": 166,
-          "name": "N.Jackson",
-          "club": "AVL",
-          "held": true
-        },
-        {
-          "element_id": 631,
-          "name": "Mbaye",
-          "club": "AVL",
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
+    },
+    {
+      "digest": "896c91633da49060",
+      "headline": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-18T17:19:03Z",
+      "players": [
+        {
+          "element_id": 375,
+          "name": "Nyoni",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "412139a13bd819cd",
+      "headline": "Ipswich boss O'Neil feels supported despite uncertainty over future",
+      "summary": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-18T17:02:26Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "6ca2621c1c867eb0",
+      "headline": "Football regulator opens investigation into Hull City",
+      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-18T16:40:25Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "63a8a09dbab98d9c",
+      "headline": "'Irritated and angry' - Frank's notes reveal player welfare worries",
+      "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-18T16:35:49Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f2fa4364d76173a4",
+      "headline": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-18T16:30:08Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "a0279641ce23bde3",
@@ -230,6 +248,24 @@
           "element_id": 0,
           "name": null,
           "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "4c20419f4e420270",
+      "headline": "Fatigue - Expected back 26 Dec",
+      "summary": null,
+      "source": "fpl_news_parse",
+      "tier": 1,
+      "url": null,
+      "claimed_at": "2026-12-18T15:00:06.952470Z",
+      "players": [
+        {
+          "element_id": 601,
+          "name": "Williams-Barnett",
+          "club": "TOT",
           "held": false
         }
       ],
@@ -512,6 +548,24 @@
           "element_id": 0,
           "name": null,
           "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "79e1fbd2f13cafcb",
+      "headline": "Man City latest: Haaland is tired, he deserved midweek rest - Maresca",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-18T10:10:00Z",
+      "players": [
+        {
+          "element_id": 411,
+          "name": "Haaland",
+          "club": "MCI",
           "held": false
         }
       ],
@@ -896,6 +950,24 @@
       "touches_squad": false
     },
     {
+      "digest": "c2f45592c8459e9b",
+      "headline": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
+      "claimed_at": "2026-12-17T17:25:00Z",
+      "players": [
+        {
+          "element_id": 10,
+          "name": "White",
+          "club": "ARS",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "97562294a1b2c8bc",
       "headline": "Ex-England star Ince charged with assaulting police officer",
       "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
@@ -938,6 +1010,12 @@
           "element_id": 346,
           "name": "Calvert-Lewin",
           "club": "LEE",
+          "held": false
+        },
+        {
+          "element_id": 247,
+          "name": "Hackney",
+          "club": "EVE",
           "held": false
         }
       ],
@@ -1052,6 +1130,24 @@
           "element_id": 346,
           "name": "Calvert-Lewin",
           "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f739c02510839e3d",
+      "headline": "Man Utd make contact with Al Nassr over defender Simakan",
+      "summary": "Manchester United have made initial contact with Saudi Arabian club Al Nassr regarding centre-back Mohamed Simakan.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
+      "claimed_at": "2026-12-17T13:42:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
@@ -1430,24 +1526,6 @@
       "touches_squad": false
     },
     {
-      "digest": "833f5cadbf339ceb",
-      "headline": "Arsenal won title despite most injuries in Europe",
-      "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-16T15:00:09Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "b889d6ec337c427f",
       "headline": "Sunderland cautious over Diarra despite welcome injury return with duo still out",
       "summary": "Sunderland head coach R\u00e9gis Le Bris has outlined his plans for Habib Diarra following the midfielder\u2019s return from injury. Le Bris says Sunderland will have to carefully manage Diarra\u2019s minutes after a lengthy spell on",
@@ -1491,60 +1569,6 @@
       "tier": 2,
       "url": "https://hayters.com/newcastle-united-set-out-ambitions-to-build-new-stadium/",
       "claimed_at": "2026-12-16T13:27:34Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "64c5001f94550970",
-      "headline": "Man City will still qualify for Europe if they win EFL Cup",
-      "summary": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-16T13:25:47Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "8fec9ffaa305e22f",
-      "headline": "Newcastle United announce plan to build new stadium",
-      "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-16T13:03:29Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f9565c3103f970cc",
-      "headline": "'It still feels like the beginning' - Timber extends Arsenal deal",
-      "summary": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-16T12:18:16Z",
       "players": [
         {
           "element_id": 0,
@@ -1676,48 +1700,6 @@
           "element_id": 6,
           "name": "Saliba",
           "club": "ARS",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "ffb9dbca6d87dcce",
-      "headline": "Ineligible to face parent club - Expected back 21 Dec",
-      "summary": null,
-      "source": "fpl_news_parse",
-      "tier": 1,
-      "url": null,
-      "claimed_at": "2026-12-13T19:00:06.022981Z",
-      "players": [
-        {
-          "element_id": 160,
-          "name": "Garnacho",
-          "club": "AVL",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "86fd2b43731c4e4c",
-      "headline": "Palace v Man Utd team news: Mbeumo starts, no Cunha, Rashford sub",
-      "summary": "The match will kick off at 7pm GMT The post Palace v Man Utd team news: Mbeumo starts, no Cunha, Rashford sub appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/13/palace-v-man-utd-team-news-mbeumo-starts-no-cunha-rashford-sub",
-      "claimed_at": "2026-12-13T18:45:00Z",
-      "players": [
-        {
-          "element_id": 427,
-          "name": "Mbeumo",
-          "club": "MUN",
-          "held": false
-        },
-        {
-          "element_id": 429,
-          "name": "Rashford",
-          "club": "MUN",
           "held": false
         }
       ],
