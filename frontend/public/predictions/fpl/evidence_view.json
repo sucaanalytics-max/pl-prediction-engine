@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T23:28:25.991198Z",
+  "generated_at": "2026-12-18T02:37:55.730998Z",
   "gameweek": 16,
   "players": [
     {
@@ -1444,6 +1444,87 @@
       "needs_attention": false
     },
     {
+      "element_id": 282,
+      "player_name": "Giles",
+      "club": "Hull City",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 0,
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "632f2838ec5247f0",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 0,
+              "claimed_at": "2026-12-17T22:00:06.258956Z",
+              "observed_at": "2026-12-17T23:28:55.768271Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "return_date",
+          "resolved_value": "2026-12-26",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "37fa200b456013ad",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "return_date",
+              "value": "2026-12-26",
+              "claimed_at": "2026-12-17T22:00:06.258956Z",
+              "observed_at": "2026-12-17T23:28:55.768271Z",
+              "quote": "Calf injury - Expected back 26 Dec",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "i",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "14e919fcb9e6a05a",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "i",
+              "claimed_at": "2026-12-17T22:00:06.258956Z",
+              "observed_at": "2026-12-17T23:28:55.768271Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
+    },
+    {
       "element_id": 331,
       "player_name": "Gudmundsson",
       "club": "Leeds",
@@ -2048,10 +2129,10 @@
     }
   ],
   "counts": {
-    "n_claims": 381,
-    "n_players_with_claims": 99,
-    "n_players_shown": 29,
+    "n_claims": 391,
+    "n_players_with_claims": 100,
+    "n_players_shown": 30,
     "n_escalations": 10,
-    "n_players_resolved": 51
+    "n_players_resolved": 52
   }
 }
