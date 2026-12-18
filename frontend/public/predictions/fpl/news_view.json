@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T19:56:54.527941Z",
-  "n_dropped": 80,
+  "generated_at": "2026-12-18T23:27:03.636260Z",
+  "n_dropped": 65,
   "dropped_by_source": {
-    "bbc_football": 28,
-    "hayters": 7,
-    "sky_football": 45
+    "bbc_football": 17,
+    "hayters": 4,
+    "sky_football": 44
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 170,
+  "n_articles": 155,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
@@ -92,22 +92,58 @@
       "touches_squad": true
     },
     {
-      "digest": "8ba057d7213b035e",
-      "headline": "Jackson hits hat-trick as Aston Villa demolish Coventry",
-      "summary": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
-      "source": "bbc_football",
+      "digest": "70e264b76105af25",
+      "headline": "Tottenham latest: De Zerbi says Richarlison 'decided everything'",
+      "summary": null,
+      "source": "sky_football",
       "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-13T21:28:12Z",
+      "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-18T22:30:00Z",
       "players": [
         {
-          "element_id": 166,
-          "name": "N.Jackson",
-          "club": "AVL",
-          "held": true
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
+    },
+    {
+      "digest": "cf1fc62f3f519dab",
+      "headline": "Spurs forward suffers fresh injury setback",
+      "summary": "Tottenham boss Roberto De Zerbi has revealed Mykhailo Mudryk has suffered a fresh calf injury, separate from the ankle problem that has kept him out so far this season. De Zerbi did not put a timeframe on the winger\u2019s return and says Spurs first need to est",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/spurs-forward-suffers-fresh-injury-setback/",
+      "claimed_at": "2026-12-18T22:30:00Z",
+      "players": [
+        {
+          "element_id": 578,
+          "name": "Mudryk",
+          "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "23488ecf4f5c1025",
+      "headline": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-18T20:53:24Z",
+      "players": [
+        {
+          "element_id": 370,
+          "name": "Chiesa",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "e66f0f73d1a9c8d1",
@@ -575,6 +611,24 @@
       "digest": "e9a92c5858081e0d",
       "headline": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
       "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-18T09:15:33Z",
+      "players": [
+        {
+          "element_id": 579,
+          "name": "Araujo",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f73a87b501c1492d",
+      "headline": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
       "source": "bbc_football",
       "tier": 3,
       "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
@@ -1136,24 +1190,6 @@
       "touches_squad": false
     },
     {
-      "digest": "f739c02510839e3d",
-      "headline": "Man Utd make contact with Al Nassr over defender Simakan",
-      "summary": "Manchester United have made initial contact with Saudi Arabian club Al Nassr regarding centre-back Mohamed Simakan.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
-      "claimed_at": "2026-12-17T13:42:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "0cc33210f23a42ca",
       "headline": "Xhaka setback but several close to returns: Le Bris provides updates on long Sunderland injury list",
       "summary": "Sunderland have suffered a blow with Granit Xhaka sustaining a setback in his recovery from injury. R\u00e9gis Le Bris revealed the midfielder will continue his rehabilitation in Germany for the next few w",
@@ -1508,24 +1544,6 @@
       "touches_squad": false
     },
     {
-      "digest": "f4bae7ca09cc80f0",
-      "headline": "Arsenal agree deal to appoint Cushing as manager",
-      "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-16T17:22:44Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "b889d6ec337c427f",
       "headline": "Sunderland cautious over Diarra despite welcome injury return with duo still out",
       "summary": "Sunderland head coach R\u00e9gis Le Bris has outlined his plans for Habib Diarra following the midfielder\u2019s return from injury. Le Bris says Sunderland will have to carefully manage Diarra\u2019s minutes after a lengthy spell on",
@@ -1627,24 +1645,6 @@
         {
           "element_id": 392,
           "name": "A\u00eft-Nouri",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "935ffd5001493c88",
-      "headline": "Man City 5-0 Bradford City LIVE \u2013 Hat-trick of assists and a goal for Cherki in Carabao Cup quarter-final",
-      "summary": "&#8220;{rsn-live-v2}&#8221; The post Man City 5-0 Bradford City LIVE - Hat-trick of assists and a goal for Cherki in Carabao Cup quarter-final appeared first on Hayters.",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/man-city-v-bradford-city-live-team-news-updates-and-reaction-from-carabao-cup-quarter-final-clash/",
-      "claimed_at": "2026-12-15T18:13:50Z",
-      "players": [
-        {
-          "element_id": 399,
-          "name": "Cherki",
           "club": "MCI",
           "held": false
         }
