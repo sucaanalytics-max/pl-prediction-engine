@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T20:05:21.772435Z",
+  "generated_at": "2026-12-18T23:42:34.155488Z",
   "gameweek": 16,
   "players": [
     {
@@ -1196,6 +1196,146 @@
               "url": null,
               "verdict": "lost",
               "beaten_by": "tier_precedence"
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 1,
+      "needs_attention": false
+    },
+    {
+      "element_id": 218,
+      "player_name": "Doucour\u00e9",
+      "club": "Crystal Palace",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "tier_precedence",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "dbbe99518525af56",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-18T16:00:07.962804Z",
+              "observed_at": "2026-12-18T20:06:03.460649Z",
+              "quote": "Unspecified injury - 75% chance of playing",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "3e68f2c132554fb2",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-18T16:00:07.962804Z",
+              "observed_at": "2026-12-18T20:06:03.460649Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "590404529130a103",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-18T16:00:07.962804Z",
+              "observed_at": "2026-12-18T20:06:03.460649Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 1,
+      "needs_attention": false
+    },
+    {
+      "element_id": 328,
+      "player_name": "Struijk",
+      "club": "Brighton",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "tier_precedence",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "eea039d4cbdb03d8",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-18T16:30:06.447312Z",
+              "observed_at": "2026-12-18T20:06:03.460649Z",
+              "quote": "Unspecified injury - 75% chance of playing",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "965f4fd6eeaeef3f",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-18T16:30:06.447312Z",
+              "observed_at": "2026-12-18T20:06:03.460649Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "2647ffd00def613d",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-18T16:30:06.447312Z",
+              "observed_at": "2026-12-18T20:06:03.460649Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
             }
           ]
         }
@@ -2774,10 +2914,10 @@
     }
   ],
   "counts": {
-    "n_claims": 471,
-    "n_players_with_claims": 113,
-    "n_players_shown": 39,
+    "n_claims": 485,
+    "n_players_with_claims": 117,
+    "n_players_shown": 41,
     "n_escalations": 14,
-    "n_players_resolved": 65
+    "n_players_resolved": 67
   }
 }
