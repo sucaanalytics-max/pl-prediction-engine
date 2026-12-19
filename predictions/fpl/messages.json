@@ -1,7 +1,709 @@
 {
-  "generated_at": "2026-12-16T03:46:24.229924Z",
-  "n_messages": 221,
+  "generated_at": "2026-12-19T07:32:02.930070Z",
+  "n_messages": 237,
   "messages": [
+    {
+      "id": "gw16-decision-owner",
+      "gameweek": 16,
+      "kind": "decision",
+      "severity": "info",
+      "title": "GW16 \u2014 owner team ready",
+      "body": "4 transfer(s), 0 hit(s) taken. Deadline in 3.5 hours. Nothing has been submitted for you \u2014 the agent has no write access to FPL by design.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "gameweek": 16,
+        "entry_label": "owner",
+        "objective": "season",
+        "generated_at": "2026-12-19T07:32:02.798629Z",
+        "deadline": "2026-12-19T11:00:00Z",
+        "xp_snapshot": {
+          "1": 3.9273,
+          "4": 5.346,
+          "40": 4.2041,
+          "53": 2.4908,
+          "68": 5.8167,
+          "106": 5.0426,
+          "112": 2.3024,
+          "115": 6.1325,
+          "124": 5.3396,
+          "154": 5.9417,
+          "166": 4.0402,
+          "173": 2.2192,
+          "249": 3.7311,
+          "366": 4.894,
+          "411": 6.0272,
+          "453": 3.8763,
+          "496": 2.317,
+          "504": 4.9597,
+          "566": 4.7894
+        },
+        "decision": {
+          "plan": {
+            "squad": [
+              1,
+              4,
+              40,
+              68,
+              106,
+              115,
+              124,
+              154,
+              166,
+              173,
+              249,
+              366,
+              496,
+              504,
+              566
+            ],
+            "xi": [
+              1,
+              4,
+              40,
+              68,
+              106,
+              115,
+              124,
+              154,
+              366,
+              504,
+              566
+            ],
+            "captain": 115,
+            "vice": 154,
+            "transfers_in": [
+              68,
+              106,
+              115,
+              154
+            ],
+            "transfers_out": [
+              53,
+              112,
+              411,
+              453
+            ],
+            "hits": 0,
+            "bank_after": 33,
+            "objective": 0.0,
+            "free_transfers_banked": 1,
+            "free_transfers_after": 2
+          },
+          "n_draws": 10000,
+          "mean_points": 63.4748,
+          "sd_points": 17.6925,
+          "objective": 65.2248,
+          "quantiles": {
+            "q10": 42.0,
+            "q25": 51.0,
+            "q50": 62.0,
+            "q75": 75.0,
+            "q90": 87.0,
+            "q99": 109.0
+          },
+          "tails": {
+            "p_ge_40": 0.9223,
+            "p_ge_50": 0.7757,
+            "p_ge_60": 0.5594,
+            "p_ge_70": 0.3451,
+            "p_ge_80": 0.1825,
+            "p_ge_90": 0.0817
+          },
+          "autosub_rate": 0.1635,
+          "vice_rate": 0.0353
+        },
+        "optimism_gap": -0.0221,
+        "credible_margin": true,
+        "pool": {
+          "n_candidates": 576,
+          "n_excluded": 107,
+          "excluded_by_reason": {
+            "status_u": 106,
+            "status_n": 1
+          },
+          "held_missing_purchase_price": [
+            1,
+            4,
+            40,
+            173,
+            249,
+            411,
+            566
+          ],
+          "price_uncertain": true,
+          "n_zero_xp": 76
+        },
+        "horizon": {
+          "eval_horizon": 8,
+          "transfer_horizon": 6,
+          "provisional": [
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                166,
+                173,
+                249,
+                366,
+                426,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                249,
+                366,
+                426
+              ],
+              "captain": 154,
+              "vice": 426,
+              "transfers_in": [
+                85,
+                426
+              ],
+              "transfers_out": [
+                40,
+                504
+              ],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 0,
+              "free_transfers_after": 1
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                166,
+                173,
+                249,
+                366,
+                426,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                166,
+                366,
+                426
+              ],
+              "captain": 154,
+              "vice": 426,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 1,
+              "free_transfers_after": 2
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                166,
+                173,
+                249,
+                366,
+                426,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                166,
+                366,
+                426
+              ],
+              "captain": 4,
+              "vice": 366,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 2,
+              "free_transfers_after": 3
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                166,
+                173,
+                249,
+                366,
+                426,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                68,
+                85,
+                115,
+                124,
+                154,
+                166,
+                249,
+                366,
+                426
+              ],
+              "captain": 154,
+              "vice": 426,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 3,
+              "free_transfers_after": 4
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                166,
+                173,
+                249,
+                366,
+                426,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                154,
+                166,
+                249,
+                366,
+                426,
+                566
+              ],
+              "captain": 68,
+              "vice": 154,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 4,
+              "free_transfers_after": 5
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                166,
+                173,
+                249,
+                366,
+                426,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                249,
+                366,
+                426
+              ],
+              "captain": 426,
+              "vice": 4,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 5,
+              "free_transfers_after": 5
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                124,
+                154,
+                166,
+                173,
+                249,
+                366,
+                426,
+                496,
+                566
+              ],
+              "xi": [
+                4,
+                68,
+                85,
+                106,
+                124,
+                154,
+                166,
+                366,
+                426,
+                496,
+                566
+              ],
+              "captain": 166,
+              "vice": 106,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 0,
+              "objective": 0.0,
+              "free_transfers_banked": 5,
+              "free_transfers_after": 5
+            }
+          ]
+        },
+        "field_model": "uncalibrated",
+        "warnings": [
+          "7 held players priced at now_cost with no purchase history; the bank may be overstated"
+        ],
+        "execution": "propose_only",
+        "evidence": {
+          "measured_on": {
+            "seasons": [
+              "2023-24",
+              "2024-25",
+              "2025-26"
+            ],
+            "gameweeks": "8-38 each, 93 paired observations",
+            "harness": "pipeline/learning/backtest_decisions.py",
+            "note": "transcribed by hand from a manual run; re-run the harness after any change to the projection or the optimiser, and update these figures with it. Seasons before 2022-23 are unusable: the archive has no `starts` column, and 2022-23 only populates it from GW16"
+          },
+          "beats_doing_nothing": {
+            "verdict": "established",
+            "margin_2023_24": 411,
+            "margin_2024_25": 560,
+            "margin_2025_26": 184,
+            "note": "positive in all three seasons; pooled +12.42/GW over 93 gameweeks, se 1.91, t=+6.49"
+          },
+          "beats_greedy_transfers": {
+            "verdict": "not established",
+            "margin_2023_24": 67,
+            "margin_2024_25": 60,
+            "margin_2025_26": -66,
+            "note": "pooled +0.66/GW over 93 gameweeks, se 1.20, t=+0.55 \u2014 positive in two seasons of three. At this effect size and variance, resolving it at t=2 would need roughly 1,200 gameweeks, about 30 seasons"
+          },
+          "projection_calibration": {
+            "verdict": "established",
+            "note": "31 gameweeks, 24,265 player-weeks, coverage 1.000: every published tail within 0.0024 of realised frequency"
+          }
+        },
+        "sealed": true
+      }
+    },
+    {
+      "id": "gw16-warning-owner-0",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 caveat on the owner team",
+      "body": "7 held players priced at now_cost with no purchase history; the bank may be overstated",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {}
+    },
+    {
+      "id": "gw16-warning-availability-conflict-170",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-12-12T18:00:05.679898Z) while fpl_news_parse says 50 (2026-12-12T18:00:05.679898Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 170,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-12-12T18:00:05.679898Z) while fpl_news_parse says 50 (2026-12-12T18:00:05.679898Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-86",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: bbc_football says \"Is Lewis-Potter forcing his way into England contention?\\nConor Coady looks at how impressive Keane Lewis-Potter was in Brentford's win at Fulham and asks if he is forcing his way in to the England set-up.\" (2026-12-12T23:41:18Z) while sky_football says 'Lewis-Potter shines as Brentford cruise to win at Fulham\\nKeane Lewis-Potter impressed in front of watching England boss Thomas Tuchel as Brentford secured a comfortable 2-0 victory over Fulham.' (2026-12-12T17:00:00Z). Used the more conservative \"Is Lewis-Potter forcing his way into England contention?\\nConor Coady looks at how impressive Keane Lewis-Potter was in Brentford's win at Fulham and asks if he is forcing his way in to the England set-up.\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 86,
+        "claim_type": "unparsed_news",
+        "value": "Is Lewis-Potter forcing his way into England contention?\nConor Coady looks at how impressive Keane Lewis-Potter was in Brentford's win at Fulham and asks if he is forcing his way in to the England set-up.",
+        "detail": "unparsed_news: bbc_football says \"Is Lewis-Potter forcing his way into England contention?\\nConor Coady looks at how impressive Keane Lewis-Potter was in Brentford's win at Fulham and asks if he is forcing his way in to the England set-up.\" (2026-12-12T23:41:18Z) while sky_football says 'Lewis-Potter shines as Brentford cruise to win at Fulham\\nKeane Lewis-Potter impressed in front of watching England boss Thomas Tuchel as Brentford secured a comfortable 2-0 victory over Fulham.' (2026-12-12T17:00:00Z). Used the more conservative \"Is Lewis-Potter forcing his way into England contention?\\nConor Coady looks at how impressive Keane Lewis-Potter was in Brentford's win at Fulham and asks if he is forcing his way in to the England set-up.\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-166",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: sky_football says \"Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson\\nChelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.\" (2026-12-17T14:14:00Z) while bbc_football says 'Jackson hits hat-trick as Aston Villa demolish Coventry\\nNicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.' (2026-12-13T21:28:12Z), fantasyfootballscout says 'Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start\\nTwo changes for Coventry, one for Villa The post Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.' (2026-12-13T16:15:00Z). Used the more conservative \"Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson\\nChelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 166,
+        "claim_type": "unparsed_news",
+        "value": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson\nChelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.",
+        "detail": "unparsed_news: sky_football says \"Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson\\nChelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.\" (2026-12-17T14:14:00Z) while bbc_football says 'Jackson hits hat-trick as Aston Villa demolish Coventry\\nNicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.' (2026-12-13T21:28:12Z), fantasyfootballscout says 'Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start\\nTwo changes for Coventry, one for Villa The post Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.' (2026-12-13T16:15:00Z). Used the more conservative \"Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson\\nChelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-539",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: bbc_football says \"O'Nien gets first Premier League goal as Sunderland draw with Forest\\nCentre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.\" (2026-12-13T21:27:54Z) while sky_football says \"Sunderland captain O'Nien scores first PL goal to salvage point against Forest\\nFREE TO WATCH: Highlights from the Premier League match between Sunderland and Nottingham Forest.\" (2026-12-13T16:06:00Z). Used the more conservative \"O'Nien gets first Premier League goal as Sunderland draw with Forest\\nCentre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 539,
+        "claim_type": "unparsed_news",
+        "value": "O'Nien gets first Premier League goal as Sunderland draw with Forest\nCentre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
+        "detail": "unparsed_news: bbc_football says \"O'Nien gets first Premier League goal as Sunderland draw with Forest\\nCentre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.\" (2026-12-13T21:27:54Z) while sky_football says \"Sunderland captain O'Nien scores first PL goal to salvage point against Forest\\nFREE TO WATCH: Highlights from the Premier League match between Sunderland and Nottingham Forest.\" (2026-12-13T16:06:00Z). Used the more conservative \"O'Nien gets first Premier League goal as Sunderland draw with Forest\\nCentre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-631",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: fantasyfootballscout says 'Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start\\nTwo changes for Coventry, one for Villa The post Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.' (2026-12-13T16:15:00Z) while sky_football says 'Mbaye strike ruled out by VAR as Villa chase third at Coventry LIVE!' (2026-12-13T15:00:00Z). Used the more conservative 'Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start\\nTwo changes for Coventry, one for Villa The post Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.'. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 631,
+        "claim_type": "unparsed_news",
+        "value": "Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start\nTwo changes for Coventry, one for Villa The post Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+        "detail": "unparsed_news: fantasyfootballscout says 'Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start\\nTwo changes for Coventry, one for Villa The post Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.' (2026-12-13T16:15:00Z) while sky_football says 'Mbaye strike ruled out by VAR as Villa chase third at Coventry LIVE!' (2026-12-13T15:00:00Z). Used the more conservative 'Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start\\nTwo changes for Coventry, one for Villa The post Coventry v Aston Villa team news: Jackson, Manzambi + Mbaye start appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.'.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-37",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-12-13T18:00:05.153898Z) while fpl_news_parse says 75 (2026-12-13T18:00:05.153898Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 37,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-12-13T18:00:05.153898Z) while fpl_news_parse says 75 (2026-12-13T18:00:05.153898Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-159",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 100 (2026-12-13T14:00:06.087368Z) while fpl_news_parse says 75 (2026-12-13T14:00:06.087368Z). Used the more conservative 75. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 159,
+        "claim_type": "chance_of_playing",
+        "value": 75,
+        "detail": "chance_of_playing: fpl_bootstrap says 100 (2026-12-13T14:00:06.087368Z) while fpl_news_parse says 75 (2026-12-13T14:00:06.087368Z). Used the more conservative 75.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-207",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 100 (2026-12-13T21:00:06.471328Z) while fpl_news_parse says 75 (2026-12-13T21:00:06.471328Z). Used the more conservative 75. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 207,
+        "claim_type": "chance_of_playing",
+        "value": 75,
+        "detail": "chance_of_playing: fpl_bootstrap says 100 (2026-12-13T21:00:06.471328Z) while fpl_news_parse says 75 (2026-12-13T21:00:06.471328Z). Used the more conservative 75.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-549",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-12-13T15:00:06.260755Z) while fpl_news_parse says 75 (2026-12-13T15:00:06.260755Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 549,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-12-13T15:00:06.260755Z) while fpl_news_parse says 75 (2026-12-13T15:00:06.260755Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-618",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-12-13T17:00:05.801147Z) while fpl_news_parse says 75 (2026-12-13T17:00:05.801147Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 618,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-12-13T17:00:05.801147Z) while fpl_news_parse says 75 (2026-12-13T17:00:05.801147Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-429",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: bbc_football says 'Man Utd boss Pochettino happy with Rashford talks\\nManchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.' (2026-12-18T11:52:33Z) while sky_football says 'Man Utd latest: Poch reveals Rashford talks after nightclub incident' (2026-12-18T08:00:00Z), fantasyfootballscout says 'Palace v Man Utd team news: Mbeumo starts, no Cunha, Rashford sub\\nThe match will kick off at 7pm GMT The post Palace v Man Utd team news: Mbeumo starts, no Cunha, Rashford sub appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.' (2026-12-13T18:45:00Z). Used the more conservative 'Man Utd boss Pochettino happy with Rashford talks\\nManchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.'. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 429,
+        "claim_type": "unparsed_news",
+        "value": "Man Utd boss Pochettino happy with Rashford talks\nManchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+        "detail": "unparsed_news: bbc_football says 'Man Utd boss Pochettino happy with Rashford talks\\nManchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.' (2026-12-18T11:52:33Z) while sky_football says 'Man Utd latest: Poch reveals Rashford talks after nightclub incident' (2026-12-18T08:00:00Z), fantasyfootballscout says 'Palace v Man Utd team news: Mbeumo starts, no Cunha, Rashford sub\\nThe match will kick off at 7pm GMT The post Palace v Man Utd team news: Mbeumo starts, no Cunha, Rashford sub appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.' (2026-12-13T18:45:00Z). Used the more conservative 'Man Utd boss Pochettino happy with Rashford talks\\nManchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.'.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-147",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-12-14T21:30:06.083509Z) while fpl_news_parse says 75 (2026-12-14T21:30:06.083509Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 147,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-12-14T21:30:06.083509Z) while fpl_news_parse says 75 (2026-12-14T21:30:06.083509Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-295",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-12-14T21:30:06.231567Z) while fpl_news_parse says 75 (2026-12-14T21:30:06.231567Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 295,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-12-14T21:30:06.231567Z) while fpl_news_parse says 75 (2026-12-14T21:30:06.231567Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw16-warning-availability-conflict-455",
+      "gameweek": 16,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW16 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 100 (2026-12-14T20:30:05.733564Z) while fpl_news_parse says 75 (2026-12-14T20:30:05.733564Z). Used the more conservative 75. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-19T07:32:02.930070Z",
+      "detail": {
+        "element_id": 455,
+        "claim_type": "chance_of_playing",
+        "value": 75,
+        "detail": "chance_of_playing: fpl_bootstrap says 100 (2026-12-14T20:30:05.733564Z) while fpl_news_parse says 75 (2026-12-14T20:30:05.733564Z). Used the more conservative 75.",
+        "applied": false
+      }
+    },
     {
       "id": "gw15-status-settled",
       "gameweek": 15,
