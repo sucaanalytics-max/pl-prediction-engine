@@ -1,18 +1,54 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T18:51:20.891541Z",
-  "n_dropped": 100,
+  "generated_at": "2026-12-19T21:53:55.726071Z",
+  "n_dropped": 123,
   "dropped_by_source": {
-    "bbc_football": 23,
-    "hayters": 12,
-    "sky_football": 65
+    "bbc_football": 33,
+    "hayters": 15,
+    "sky_football": 75
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 190,
+  "n_articles": 213,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
+    {
+      "digest": "bff458f4848ff0f8",
+      "headline": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T20:00:34Z",
+      "players": [
+        {
+          "element_id": 453,
+          "name": "Barnes",
+          "club": "NEW",
+          "held": true
+        }
+      ],
+      "touches_squad": true
+    },
+    {
+      "digest": "71e72d06fdcc9c2a",
+      "headline": "Barnes brace helps Newcastle demolish Brentford",
+      "summary": "Highlights from the Premier League match between Brentford and Newcastle United.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/watch/video/13625697/brentford-1-4-newcastle-united-premier-league-highlights",
+      "claimed_at": "2026-12-19T17:15:00Z",
+      "players": [
+        {
+          "element_id": 453,
+          "name": "Barnes",
+          "club": "NEW",
+          "held": true
+        }
+      ],
+      "touches_squad": true
+    },
     {
       "digest": "7b141fd40aef29af",
       "headline": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
@@ -116,6 +152,408 @@
       "touches_squad": true
     },
     {
+      "digest": "21f96c907b40521a",
+      "headline": "Iraola delighted with Gakpo impact after injury-disrupted spell",
+      "summary": "Andoni Iraola says he is delighted to see Cody Gakpo rediscover his early season form after the forward scored twice in Liverpool\u2019s 2-1 win over Tottenham. Gakpo struck in each half at Anfield to secure all three points for Liverpool, a",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/iraola-delighted-with-gakpo-impact-after-injury-disrupted-spell/",
+      "claimed_at": "2026-12-19T20:56:38Z",
+      "players": [
+        {
+          "element_id": 367,
+          "name": "Gakpo",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "450ac92d4240bf5e",
+      "headline": "Watkins attracting Premier League interest - Sunday's gossip",
+      "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T20:47:37Z",
+      "players": [
+        {
+          "element_id": 368,
+          "name": "Szoboszlai",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "5d092c9a61bf3d91",
+      "headline": "De Zerbi defends \u2018unlucky\u2019 Solanke and criticises decision not to award Spurs penalty in defeat to Liverpool",
+      "summary": "Roberto De Zerbi hit out at the decision not to award Tottenham a penalty in their 2-1 defeat to Liverpool and insisted his side deserved more from the game. Spurs went down narrowly at Anfie",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/de-zerbi-defends-unlucky-solanke-and-criticises-decision-not-to-award-spurs-penalty-in-defeat-to-liverpool/",
+      "claimed_at": "2026-12-19T20:44:38Z",
+      "players": [
+        {
+          "element_id": 367,
+          "name": "Gakpo",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 506,
+          "name": "Udogie",
+          "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "7d3c51f162241c78",
+      "headline": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T20:41:48Z",
+      "players": [
+        {
+          "element_id": 360,
+          "name": "Bradley",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 506,
+          "name": "Udogie",
+          "club": "TOT",
+          "held": false
+        },
+        {
+          "element_id": 627,
+          "name": "Barcola",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "9b54377ea6d41d57",
+      "headline": "Spurs latest: De Zerbi backs Solanke to rediscover form despite Liverpool misses",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-19T20:30:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f03376e1db383a85",
+      "headline": "Liverpool deserved win in 'high-level' game - Iraola",
+      "summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T20:29:47Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "43db8f6a6c816678",
+      "headline": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13625687/xxxx-premier-league-hits-and-misses",
+      "claimed_at": "2026-12-19T20:20:00Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f0802be6c81ba389",
+      "headline": "'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal",
+      "summary": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/watch/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
+      "claimed_at": "2026-12-19T20:20:00Z",
+      "players": [
+        {
+          "element_id": 360,
+          "name": "Bradley",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 506,
+          "name": "Udogie",
+          "club": "TOT",
+          "held": false
+        },
+        {
+          "element_id": 515,
+          "name": "Maddison",
+          "club": "TOT",
+          "held": false
+        },
+        {
+          "element_id": 627,
+          "name": "Barcola",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "fec81faaa375fcba",
+      "headline": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T20:17:15Z",
+      "players": [
+        {
+          "element_id": 367,
+          "name": "Gakpo",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "01fb492229e8c5c2",
+      "headline": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty",
+      "summary": "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at Anfield.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
+      "claimed_at": "2026-12-19T20:09:00Z",
+      "players": [
+        {
+          "element_id": 515,
+          "name": "Maddison",
+          "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "267ef717f3e97f6c",
+      "headline": "Coventry earn late point to extend Bournemouth's winless run",
+      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T20:00:40Z",
+      "players": [
+        {
+          "element_id": 185,
+          "name": "Sakamoto",
+          "club": "COV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "7d10c51e40ae1174",
+      "headline": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T20:00:31Z",
+      "players": [
+        {
+          "element_id": 346,
+          "name": "Calvert-Lewin",
+          "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "89ac76578d78841b",
+      "headline": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T20:00:18Z",
+      "players": [
+        {
+          "element_id": 411,
+          "name": "Haaland",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "db5f93a4732bc13a",
+      "headline": "Gakpo scores twice as Liverpool beat Spurs at Anfield",
+      "summary": "Cody Gakpo scored twice as Liverpool edged Tottenham 2-1 at Anfield to secure an important Premier League victory. The Dutchman opened the scoring in the first half before James Maddison levelled for Spurs after the break, only for Gakpo to strik",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/gakpo-scores-twice-as-liverpool-beat-spurs-at-anfield/",
+      "claimed_at": "2026-12-19T19:39:32Z",
+      "players": [
+        {
+          "element_id": 367,
+          "name": "Gakpo",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 515,
+          "name": "Maddison",
+          "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "95ee5fb43c257fd3",
+      "headline": "Gakpo double sees Liverpool jump to third in PL table",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+      "claimed_at": "2026-12-19T19:39:00Z",
+      "players": [
+        {
+          "element_id": 367,
+          "name": "Gakpo",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "c178692ba59c9a19",
+      "headline": "Man City latest: 'Donnarumma problem looms over Maresca'",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-19T19:30:00Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "e095ee7bdd0b62c4",
+      "headline": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+      "claimed_at": "2026-12-19T19:25:00Z",
+      "players": [
+        {
+          "element_id": 367,
+          "name": "Gakpo",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "b29f03ce5e665145",
+      "headline": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T19:24:58Z",
+      "players": [
+        {
+          "element_id": 367,
+          "name": "Gakpo",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "5154badf604aedfd",
+      "headline": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+      "summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T19:06:55Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "94ded9dd3fc8796a",
+      "headline": "Donnarumma slips up again to leave questions over Man City keeper",
+      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-19T18:46:10Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "a67a7b62ba6f6db4",
       "headline": "Farke praises \u2018stubborn\u2019 Leeds \u2013 and explains duo\u2019s substitutions in win over Fulham",
       "summary": "Daniel Farke praised Leeds United\u2019s persistence after his side beat Fulham 3-0, extending their winning run at home to four games. Leeds were without Noah Okafor and Brenden Aaronson, while Gabriel Gudmundsson and J",
@@ -146,6 +584,24 @@
           "element_id": 337,
           "name": "Aaronson",
           "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f401ff828835f2e2",
+      "headline": "Maresca admits he was 'shaking' after Donnarumma error",
+      "summary": "Enzo Maresca admits he was \"shaking\" after Gianluigi Donnarumma's late error gifted Hull City a goal to tee up a nervy finish in the narrow 2-1 win at the Etihad Stadium.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error",
+      "claimed_at": "2026-12-19T18:34:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
@@ -470,6 +926,24 @@
       "touches_squad": false
     },
     {
+      "digest": "b1f90c227ee7802c",
+      "headline": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
+      "summary": "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fifth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+      "claimed_at": "2026-12-19T17:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "dd89a3736c37e683",
       "headline": "Haaland sees off Hull despite scare after Donnarumma error",
       "summary": "Erling Haaland scored to help Manchester City beat Hull City 2-1 at the Etihad Stadium despite a nervy finale thanks to Gianluigi Donnarumma's awful error.",
@@ -494,24 +968,6 @@
       "touches_squad": false
     },
     {
-      "digest": "431d69b6f13d4cef",
-      "headline": "Maddison equalises for Spurs at Liverpool LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
-      "claimed_at": "2026-12-19T15:30:00Z",
-      "players": [
-        {
-          "element_id": 515,
-          "name": "Maddison",
-          "club": "TOT",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "aaa91345e56a0c67",
       "headline": "Second-half blitz sees Newcastle thrash ten-man Brentford",
       "summary": "Newcastle climbed into the Premier League top six, for the time being at least, as they came from behind to beat ten-man Brentford 4-1. The Magpies scored three times in the space of ten second-half minutes as Matthias Jaissle\u2019s side made the",
@@ -524,60 +980,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "7aee47c60ff763d0",
-      "headline": "Bournemouth bring in Adli for Rayan as Coventry change two LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
-      "claimed_at": "2026-12-19T13:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "a51609c2d851631e",
-      "headline": "Man City vs Hull City team news as Cherki starts LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
-      "claimed_at": "2026-12-19T13:00:00Z",
-      "players": [
-        {
-          "element_id": 399,
-          "name": "Cherki",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "cc3212d7ecb2d764",
-      "headline": "Bassey returns from suspension for Fulham at Leeds LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
-      "claimed_at": "2026-12-19T13:00:00Z",
-      "players": [
-        {
-          "element_id": 257,
-          "name": "Bassey",
-          "club": "FUL",
           "held": false
         }
       ],
@@ -602,48 +1004,6 @@
       "touches_squad": false
     },
     {
-      "digest": "e64aa9ea2061e31b",
-      "headline": "Newcastle run riot at 10-man Brentford LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596",
-      "claimed_at": "2026-12-19T11:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "3d63c63a2f344802",
-      "headline": "'Not many places better than Villa' - McGinn ahead of Rogers & Martinez reunion",
-      "summary": "John McGinn will face off against some familiar faces in Morgan Rogers and Emiliano Martinez versus Chelsea but rather than reminiscing on the past, the Aston Villa captain has full focus on taking the club to new height",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
-      "claimed_at": "2026-12-19T10:00:00Z",
-      "players": [
-        {
-          "element_id": 40,
-          "name": "Rogers",
-          "club": "CHE",
-          "held": false
-        },
-        {
-          "element_id": 45,
-          "name": "McGinn",
-          "club": "AVL",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "7562a02970fc5bf1",
       "headline": "Football Daily",
       "summary": "Does the Bournemouth squad believe that they can win the Europa League?",
@@ -656,24 +1016,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "7c0ba4e8d999cc91",
-      "headline": "Spurs latest: Williams-Barnett to miss Liverpool game with 'fatigue'",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-19T09:05:00Z",
-      "players": [
-        {
-          "element_id": 601,
-          "name": "Williams-Barnett",
-          "club": "TOT",
           "held": false
         }
       ],
@@ -884,42 +1226,6 @@
       "touches_squad": false
     },
     {
-      "digest": "aea4c676589e7150",
-      "headline": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
-      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
-      "claimed_at": "2026-12-18T23:18:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "70e264b76105af25",
-      "headline": "Tottenham latest: De Zerbi says Richarlison 'decided everything'",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-18T22:30:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "cf1fc62f3f519dab",
       "headline": "Spurs forward suffers fresh injury setback",
       "summary": "Tottenham boss Roberto De Zerbi has revealed Mykhailo Mudryk has suffered a fresh calf injury, separate from the ankle problem that has kept him out so far this season. De Zerbi did not put a timeframe on the winger\u2019s return and says Spurs first need to est",
@@ -963,24 +1269,6 @@
       "tier": 2,
       "url": "https://hayters.com/arsenal-united-headline-packed-premier-league-boxing-day/",
       "claimed_at": "2026-12-18T19:08:18Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "aa7f5e5c935f30e9",
-      "headline": "Hull City under investigation by Independent Football Regulator",
-      "summary": "The&#160;Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
-      "claimed_at": "2026-12-18T17:27:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1292,60 +1580,6 @@
       "touches_squad": false
     },
     {
-      "digest": "f73a87b501c1492d",
-      "headline": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked. Now he's becoming a favourite at Liverpool.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-18T09:15:33Z",
-      "players": [
-        {
-          "element_id": 579,
-          "name": "Araujo",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "8e5fe270858f3dae",
-      "headline": "'Bring on relegation' - why some Man Utd fans want the drop",
-      "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-18T08:13:49Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "73c118a632c894c3",
-      "headline": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
-      "summary": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-18T07:11:21Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "a2ade7f3f3cc6faf",
       "headline": "Draw for Carabao Cup semi-finals made after Everton progress",
       "summary": "Carabao Cup holders Manchester City will face Everton in the semi-finals, while Liverpool have been drawn against Crystal Palace. Enzo Maresca\u2019s City booked their place in the last four with a 5-0 win over League One Bradford. Everton, who",
@@ -1353,78 +1587,6 @@
       "tier": 2,
       "url": "https://hayters.com/draw-for-carabao-cup-semi-finals-made-after-everton-progress/",
       "claimed_at": "2026-12-17T23:16:09Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "b0d496abf2e14a34",
-      "headline": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-17T22:30:26Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "0df06d57ba2f74ae",
-      "headline": "Man Utd target defender Simakan - Friday's gossip",
-      "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-17T21:24:52Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "c049a6f714c7ee6c",
-      "headline": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-      "summary": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-17T19:24:16Z",
-      "players": [
-        {
-          "element_id": 506,
-          "name": "Udogie",
-          "club": "TOT",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "97562294a1b2c8bc",
-      "headline": "Ex-England star Ince charged with assaulting police officer",
-      "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-17T15:31:35Z",
       "players": [
         {
           "element_id": 0,
@@ -1604,114 +1766,6 @@
       "touches_squad": false
     },
     {
-      "digest": "1f5095a8754d1ff0",
-      "headline": "Fulham duo could return against Leeds",
-      "summary": "Fulham could welcome Emile Smith-Rowe and Hugo Larsson back from injury against Leeds. The pair have started training with the first team again and will be assessed ahead of Saturday's clash. \u201cSame situation more or less,\u201d Arbeloa said on his side's team news. \u201c",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/fulham-duo-could-return-against-leeds/",
-      "claimed_at": "2026-12-17T13:13:10Z",
-      "players": [
-        {
-          "element_id": 635,
-          "name": "Larsson",
-          "club": "FUL",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "7d99e30200fb81bc",
-      "headline": "Ipswich boss O'Neil's future uncertain before Brighton match",
-      "summary": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-17T12:50:33Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "cecea21597dec599",
-      "headline": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
-      "summary": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-17T12:50:33Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "51e3bf722cdf567c",
-      "headline": "Man City put three past Austria Vienna but miss out on top four",
-      "summary": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals automatically, instead now facing a two-legged play-off to reach the l",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-17T10:02:11Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "bc4f27caf24b94da",
-      "headline": "Jeglertz \u2018so happy\u2019 to have Greenwood back as Man City book UWCL play-off tie",
-      "summary": "Andr\u00e9e Jeglertz is confident Manchester City can go all the way in the Champions League despite narrowly missing out on automatic qualification for the quarter-finals. City beat Austria Wien 3-0 in their final league phase",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/jeglertz-so-happy-to-have-greenwood-back-as-man-city-book-uwcl-play-off-tie/",
-      "claimed_at": "2026-12-17T09:57:55Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "3cbf74a1c13ffd1c",
-      "headline": "Arsenal set for UWCL play-offs as magic Maanum celebrates 200th appearance in style",
-      "summary": "Melissa Clarke-Reed hailed Frida Maanum after the midfielder marked her 200th Arsenal appearance with a goal and two assists in a 6-1 Champions League win over Inter Milan. Maanum opened the scoring before setting up",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/arsenal-set-for-uwcl-play-offs-as-magic-maanum-celebrates-200th-appearance-in-style/",
-      "claimed_at": "2026-12-17T09:51:07Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "385c0f887910a92d",
       "headline": "Brighton + Everton: Latest FPL team news ahead of Thursday\u2019s ties",
       "summary": "Brighton's Fabian Hurzeler and Everton's Alan Irvine faced the media on Wednesday The post Brighton + Everton: Latest FPL team news ahead of Thursday's ties appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics fro",
@@ -1742,24 +1796,6 @@
           "element_id": 399,
           "name": "Cherki",
           "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "ff0956710b1e1ef7",
-      "headline": "Illness - 75% chance of playing",
-      "summary": null,
-      "source": "fpl_news_parse",
-      "tier": 1,
-      "url": null,
-      "claimed_at": "2026-12-14T20:30:05.420710Z",
-      "players": [
-        {
-          "element_id": 112,
-          "name": "Van Hecke",
-          "club": "TOT",
           "held": false
         }
       ],
