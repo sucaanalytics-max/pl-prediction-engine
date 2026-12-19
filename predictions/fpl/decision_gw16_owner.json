@@ -2,11 +2,12 @@
   "gameweek": 16,
   "entry_label": "owner",
   "objective": "season",
-  "generated_at": "2026-12-18T23:47:20.200281Z",
+  "generated_at": "2026-12-19T02:48:03.244768Z",
   "deadline": "2026-12-19T11:00:00Z",
   "xp_snapshot": {
     "1": 3.9357,
     "4": 5.3717,
+    "26": 5.3759,
     "40": 4.1715,
     "53": 2.3769,
     "68": 5.8314,
@@ -30,6 +31,7 @@
       "squad": [
         1,
         4,
+        26,
         40,
         68,
         106,
@@ -38,7 +40,6 @@
         154,
         166,
         173,
-        249,
         366,
         496,
         504,
@@ -47,7 +48,7 @@
       "xi": [
         1,
         4,
-        40,
+        26,
         68,
         106,
         115,
@@ -60,6 +61,7 @@
       "captain": 115,
       "vice": 154,
       "transfers_in": [
+        26,
         68,
         106,
         115,
@@ -68,36 +70,37 @@
       "transfers_out": [
         53,
         112,
+        249,
         411,
         453
       ],
       "hits": 0,
-      "bank_after": 35,
+      "bank_after": 16,
       "objective": 0.0,
-      "free_transfers_banked": 1,
-      "free_transfers_after": 2
+      "free_transfers_banked": 0,
+      "free_transfers_after": 1
     },
     "n_draws": 10000,
-    "mean_points": 63.1101,
-    "sd_points": 17.3973,
-    "objective": 64.8601,
+    "mean_points": 64.3442,
+    "sd_points": 17.5824,
+    "objective": 64.3442,
     "quantiles": {
       "q10": 42.0,
-      "q25": 51.0,
-      "q50": 62.0,
-      "q75": 75.0,
-      "q90": 86.0,
-      "q99": 107.0
+      "q25": 52.0,
+      "q50": 63.0,
+      "q75": 76.0,
+      "q90": 87.1,
+      "q99": 110.0
     },
     "tails": {
-      "p_ge_40": 0.9248,
-      "p_ge_50": 0.7739,
-      "p_ge_60": 0.5526,
-      "p_ge_70": 0.3396,
-      "p_ge_80": 0.1742,
-      "p_ge_90": 0.07
+      "p_ge_40": 0.9322,
+      "p_ge_50": 0.7943,
+      "p_ge_60": 0.5808,
+      "p_ge_70": 0.3643,
+      "p_ge_80": 0.1924,
+      "p_ge_90": 0.084
     },
-    "autosub_rate": 0.1635,
+    "autosub_rate": 0.1621,
     "vice_rate": 0.0353
   },
   "selection_stream": {
@@ -105,6 +108,7 @@
       "squad": [
         1,
         4,
+        26,
         40,
         68,
         106,
@@ -113,7 +117,6 @@
         154,
         166,
         173,
-        249,
         366,
         496,
         504,
@@ -122,7 +125,7 @@
       "xi": [
         1,
         4,
-        40,
+        26,
         68,
         106,
         115,
@@ -135,6 +138,7 @@
       "captain": 115,
       "vice": 154,
       "transfers_in": [
+        26,
         68,
         106,
         115,
@@ -143,39 +147,40 @@
       "transfers_out": [
         53,
         112,
+        249,
         411,
         453
       ],
       "hits": 0,
-      "bank_after": 35,
+      "bank_after": 16,
       "objective": 0.0,
-      "free_transfers_banked": 1,
-      "free_transfers_after": 2
+      "free_transfers_banked": 0,
+      "free_transfers_after": 1
     },
     "n_draws": 10000,
-    "mean_points": 62.9948,
-    "sd_points": 17.5406,
-    "objective": 64.7448,
+    "mean_points": 64.2452,
+    "sd_points": 17.5872,
+    "objective": 64.2452,
     "quantiles": {
-      "q10": 41.0,
-      "q25": 50.0,
-      "q50": 62.0,
-      "q75": 74.0,
-      "q90": 86.0,
-      "q99": 108.0
+      "q10": 42.0,
+      "q25": 52.0,
+      "q50": 63.0,
+      "q75": 76.0,
+      "q90": 88.0,
+      "q99": 109.0
     },
     "tails": {
-      "p_ge_40": 0.9195,
-      "p_ge_50": 0.7676,
-      "p_ge_60": 0.5497,
-      "p_ge_70": 0.3433,
-      "p_ge_80": 0.174,
-      "p_ge_90": 0.0766
+      "p_ge_40": 0.9305,
+      "p_ge_50": 0.791,
+      "p_ge_60": 0.5791,
+      "p_ge_70": 0.368,
+      "p_ge_80": 0.1922,
+      "p_ge_90": 0.0854
     },
-    "autosub_rate": 0.166,
+    "autosub_rate": 0.1645,
     "vice_rate": 0.032
   },
-  "optimism_gap": -0.1153,
+  "optimism_gap": -0.099,
   "credible_margin": true,
   "runners_up": [
     {
@@ -183,16 +188,16 @@
         "squad": [
           1,
           4,
+          26,
+          40,
           68,
           106,
+          112,
           115,
           124,
           154,
           166,
-          173,
-          249,
           366,
-          453,
           496,
           504,
           566
@@ -200,57 +205,59 @@
         "xi": [
           1,
           4,
+          26,
           68,
           106,
           115,
           124,
           154,
           366,
-          453,
           504,
           566
         ],
         "captain": 115,
         "vice": 154,
         "transfers_in": [
+          26,
           68,
           106,
           115,
           154
         ],
         "transfers_out": [
-          40,
           53,
-          112,
-          411
+          173,
+          249,
+          411,
+          453
         ],
         "hits": 0,
-        "bank_after": 53,
+        "bank_after": 5,
         "objective": 0.0,
-        "free_transfers_banked": 1,
-        "free_transfers_after": 2
+        "free_transfers_banked": 0,
+        "free_transfers_after": 1
       },
       "n_draws": 10000,
-      "mean_points": 62.8807,
-      "sd_points": 17.4123,
-      "objective": 64.6307,
+      "mean_points": 64.2441,
+      "sd_points": 17.589,
+      "objective": 64.2441,
       "quantiles": {
-        "q10": 41.0,
-        "q25": 50.0,
-        "q50": 61.0,
-        "q75": 74.0,
-        "q90": 86.0,
-        "q99": 108.0
+        "q10": 42.0,
+        "q25": 52.0,
+        "q50": 63.0,
+        "q75": 76.0,
+        "q90": 88.0,
+        "q99": 109.0
       },
       "tails": {
-        "p_ge_40": 0.9226,
-        "p_ge_50": 0.7683,
-        "p_ge_60": 0.5423,
-        "p_ge_70": 0.3352,
-        "p_ge_80": 0.1734,
-        "p_ge_90": 0.0755
+        "p_ge_40": 0.9303,
+        "p_ge_50": 0.7911,
+        "p_ge_60": 0.579,
+        "p_ge_70": 0.368,
+        "p_ge_80": 0.1922,
+        "p_ge_90": 0.0855
       },
-      "autosub_rate": 0.1918,
+      "autosub_rate": 0.1645,
       "vice_rate": 0.032
     },
     {
@@ -302,7 +309,7 @@
           453
         ],
         "hits": 0,
-        "bank_after": 15,
+        "bank_after": 13,
         "objective": 0.0,
         "free_transfers_banked": 0,
         "free_transfers_after": 1
@@ -335,16 +342,16 @@
         "squad": [
           1,
           4,
-          40,
+          60,
+          68,
           106,
           115,
           124,
           154,
           166,
-          173,
           249,
           366,
-          368,
+          453,
           496,
           504,
           566
@@ -352,57 +359,136 @@
         "xi": [
           1,
           4,
-          40,
+          60,
+          68,
           106,
           115,
           124,
           154,
           366,
-          368,
           504,
           566
         ],
         "captain": 115,
         "vice": 154,
         "transfers_in": [
+          60,
+          68,
           106,
           115,
+          154
+        ],
+        "transfers_out": [
+          40,
+          53,
+          112,
+          173,
+          411
+        ],
+        "hits": 0,
+        "bank_after": 31,
+        "objective": 0.0,
+        "free_transfers_banked": 0,
+        "free_transfers_after": 1
+      },
+      "n_draws": 10000,
+      "mean_points": 64.0936,
+      "sd_points": 17.8917,
+      "objective": 64.0936,
+      "quantiles": {
+        "q10": 42.0,
+        "q25": 51.0,
+        "q50": 63.0,
+        "q75": 76.0,
+        "q90": 88.0,
+        "q99": 109.0
+      },
+      "tails": {
+        "p_ge_40": 0.9237,
+        "p_ge_50": 0.7879,
+        "p_ge_60": 0.5706,
+        "p_ge_70": 0.3664,
+        "p_ge_80": 0.1893,
+        "p_ge_90": 0.089
+      },
+      "autosub_rate": 0.1643,
+      "vice_rate": 0.032
+    },
+    {
+      "plan": {
+        "squad": [
+          1,
+          4,
+          26,
+          40,
+          60,
+          106,
+          115,
+          124,
           154,
-          368
+          166,
+          366,
+          453,
+          496,
+          504,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          26,
+          60,
+          106,
+          115,
+          124,
+          154,
+          366,
+          504,
+          566
+        ],
+        "captain": 115,
+        "vice": 154,
+        "transfers_in": [
+          26,
+          60,
+          106,
+          115,
+          154
         ],
         "transfers_out": [
           53,
           112,
-          411,
-          453
+          173,
+          249,
+          411
         ],
         "hits": 0,
-        "bank_after": 35,
+        "bank_after": 3,
         "objective": 0.0,
-        "free_transfers_banked": 1,
-        "free_transfers_after": 2
+        "free_transfers_banked": 0,
+        "free_transfers_after": 1
       },
       "n_draws": 10000,
-      "mean_points": 61.8392,
-      "sd_points": 17.162,
-      "objective": 63.5892,
+      "mean_points": 63.5551,
+      "sd_points": 17.4648,
+      "objective": 63.5551,
       "quantiles": {
-        "q10": 40.0,
-        "q25": 49.0,
-        "q50": 61.0,
-        "q75": 73.0,
-        "q90": 85.0,
-        "q99": 106.0
+        "q10": 42.0,
+        "q25": 51.0,
+        "q50": 62.0,
+        "q75": 75.0,
+        "q90": 87.0,
+        "q99": 108.0
       },
       "tails": {
-        "p_ge_40": 0.911,
-        "p_ge_50": 0.7457,
-        "p_ge_60": 0.5289,
-        "p_ge_70": 0.3105,
-        "p_ge_80": 0.1586,
-        "p_ge_90": 0.0614
+        "p_ge_40": 0.9242,
+        "p_ge_50": 0.7785,
+        "p_ge_60": 0.5675,
+        "p_ge_70": 0.3522,
+        "p_ge_80": 0.1818,
+        "p_ge_90": 0.0787
       },
-      "autosub_rate": 0.1756,
+      "autosub_rate": 0.1444,
       "vice_rate": 0.032
     },
     {
@@ -454,7 +540,7 @@
           453
         ],
         "hits": 0,
-        "bank_after": 25,
+        "bank_after": 23,
         "objective": 0.0,
         "free_transfers_banked": 0,
         "free_transfers_after": 1
@@ -488,158 +574,8 @@
           1,
           4,
           40,
-          85,
-          106,
-          115,
-          124,
-          154,
-          166,
-          249,
-          366,
-          453,
-          496,
-          504,
-          566
-        ],
-        "xi": [
-          1,
-          4,
-          40,
-          85,
-          106,
-          115,
-          124,
-          154,
-          366,
-          504,
-          566
-        ],
-        "captain": 115,
-        "vice": 154,
-        "transfers_in": [
-          85,
-          106,
-          115,
-          154
-        ],
-        "transfers_out": [
-          53,
-          112,
-          173,
-          411
-        ],
-        "hits": 0,
-        "bank_after": 32,
-        "objective": 0.0,
-        "free_transfers_banked": 1,
-        "free_transfers_after": 2
-      },
-      "n_draws": 10000,
-      "mean_points": 61.7796,
-      "sd_points": 17.0561,
-      "objective": 63.5296,
-      "quantiles": {
-        "q10": 40.0,
-        "q25": 49.0,
-        "q50": 61.0,
-        "q75": 73.0,
-        "q90": 84.0,
-        "q99": 106.0
-      },
-      "tails": {
-        "p_ge_40": 0.9125,
-        "p_ge_50": 0.7486,
-        "p_ge_60": 0.5283,
-        "p_ge_70": 0.3086,
-        "p_ge_80": 0.1555,
-        "p_ge_90": 0.0629
-      },
-      "autosub_rate": 0.1459,
-      "vice_rate": 0.032
-    },
-    {
-      "plan": {
-        "squad": [
-          1,
-          4,
-          53,
-          85,
-          106,
-          115,
-          124,
-          154,
-          166,
-          249,
-          366,
-          453,
-          496,
-          504,
-          566
-        ],
-        "xi": [
-          1,
-          4,
-          85,
-          106,
-          115,
-          124,
-          154,
-          366,
-          453,
-          504,
-          566
-        ],
-        "captain": 115,
-        "vice": 154,
-        "transfers_in": [
-          85,
-          106,
-          115,
-          154
-        ],
-        "transfers_out": [
-          40,
-          112,
-          173,
-          411
-        ],
-        "hits": 0,
-        "bank_after": 51,
-        "objective": 0.0,
-        "free_transfers_banked": 1,
-        "free_transfers_after": 2
-      },
-      "n_draws": 10000,
-      "mean_points": 61.6197,
-      "sd_points": 16.7795,
-      "objective": 63.3697,
-      "quantiles": {
-        "q10": 41.0,
-        "q25": 49.0,
-        "q50": 60.0,
-        "q75": 72.0,
-        "q90": 84.0,
-        "q99": 105.0
-      },
-      "tails": {
-        "p_ge_40": 0.9167,
-        "p_ge_50": 0.749,
-        "p_ge_60": 0.5204,
-        "p_ge_70": 0.3027,
-        "p_ge_80": 0.1478,
-        "p_ge_90": 0.0608
-      },
-      "autosub_rate": 0.1724,
-      "vice_rate": 0.032
-    },
-    {
-      "plan": {
-        "squad": [
-          1,
-          4,
-          40,
+          60,
           68,
-          85,
           106,
           115,
           124,
@@ -655,8 +591,8 @@
           1,
           4,
           40,
+          60,
           68,
-          85,
           106,
           115,
           124,
@@ -667,8 +603,8 @@
         "captain": 115,
         "vice": 154,
         "transfers_in": [
+          60,
           68,
-          85,
           106,
           115,
           154
@@ -681,30 +617,107 @@
           504
         ],
         "hits": 0,
-        "bank_after": 39,
+        "bank_after": 27,
         "objective": 0.0,
         "free_transfers_banked": 0,
         "free_transfers_after": 1
       },
       "n_draws": 10000,
-      "mean_points": 62.535,
-      "sd_points": 16.7145,
-      "objective": 62.535,
+      "mean_points": 63.0895,
+      "sd_points": 17.1593,
+      "objective": 63.0895,
       "quantiles": {
         "q10": 42.0,
-        "q25": 50.0,
-        "q50": 61.0,
-        "q75": 73.0,
-        "q90": 85.0,
-        "q99": 106.0
+        "q25": 51.0,
+        "q50": 62.0,
+        "q75": 74.0,
+        "q90": 86.0,
+        "q99": 107.0
       },
       "tails": {
-        "p_ge_40": 0.9284,
-        "p_ge_50": 0.7711,
-        "p_ge_60": 0.5432,
-        "p_ge_70": 0.3222,
-        "p_ge_80": 0.1576,
-        "p_ge_90": 0.0628
+        "p_ge_40": 0.9256,
+        "p_ge_50": 0.7786,
+        "p_ge_60": 0.5523,
+        "p_ge_70": 0.3382,
+        "p_ge_80": 0.1673,
+        "p_ge_90": 0.0727
+      },
+      "autosub_rate": 0.1271,
+      "vice_rate": 0.032
+    },
+    {
+      "plan": {
+        "squad": [
+          1,
+          4,
+          40,
+          60,
+          68,
+          106,
+          112,
+          115,
+          124,
+          154,
+          166,
+          249,
+          366,
+          496,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          40,
+          60,
+          68,
+          106,
+          115,
+          124,
+          154,
+          366,
+          566
+        ],
+        "captain": 115,
+        "vice": 154,
+        "transfers_in": [
+          60,
+          68,
+          106,
+          115,
+          154
+        ],
+        "transfers_out": [
+          53,
+          173,
+          411,
+          453,
+          504
+        ],
+        "hits": 0,
+        "bank_after": 16,
+        "objective": 0.0,
+        "free_transfers_banked": 0,
+        "free_transfers_after": 1
+      },
+      "n_draws": 10000,
+      "mean_points": 63.0888,
+      "sd_points": 17.1601,
+      "objective": 63.0888,
+      "quantiles": {
+        "q10": 42.0,
+        "q25": 51.0,
+        "q50": 62.0,
+        "q75": 74.0,
+        "q90": 86.0,
+        "q99": 107.0
+      },
+      "tails": {
+        "p_ge_40": 0.9255,
+        "p_ge_50": 0.7786,
+        "p_ge_60": 0.5523,
+        "p_ge_70": 0.3382,
+        "p_ge_80": 0.1673,
+        "p_ge_90": 0.0727
       },
       "autosub_rate": 0.1271,
       "vice_rate": 0.032
@@ -737,6 +750,8 @@
         "squad": [
           1,
           4,
+          26,
+          40,
           68,
           85,
           106,
@@ -744,82 +759,78 @@
           124,
           154,
           166,
-          173,
-          249,
           366,
-          426,
+          496,
+          504,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          26,
+          40,
+          68,
+          85,
+          106,
+          115,
+          124,
+          154,
+          366
+        ],
+        "captain": 154,
+        "vice": 4,
+        "transfers_in": [
+          85
+        ],
+        "transfers_out": [
+          173
+        ],
+        "hits": 0,
+        "bank_after": 6,
+        "objective": 0.0,
+        "free_transfers_banked": 0,
+        "free_transfers_after": 1
+      },
+      {
+        "squad": [
+          1,
+          4,
+          26,
+          40,
+          60,
+          68,
+          85,
+          106,
+          115,
+          124,
+          154,
+          166,
+          366,
           496,
           566
         ],
         "xi": [
           1,
           4,
+          40,
+          60,
           68,
           85,
           106,
           115,
-          124,
           154,
-          249,
-          366,
-          426
+          166,
+          366
         ],
         "captain": 154,
-        "vice": 426,
+        "vice": 106,
         "transfers_in": [
-          85,
-          426
+          60
         ],
         "transfers_out": [
-          40,
           504
         ],
         "hits": 0,
-        "bank_after": 2,
-        "objective": 0.0,
-        "free_transfers_banked": 0,
-        "free_transfers_after": 1
-      },
-      {
-        "squad": [
-          1,
-          4,
-          68,
-          85,
-          106,
-          115,
-          124,
-          154,
-          166,
-          249,
-          366,
-          426,
-          496,
-          566,
-          586
-        ],
-        "xi": [
-          1,
-          4,
-          68,
-          85,
-          106,
-          115,
-          154,
-          166,
-          366,
-          426,
-          586
-        ],
-        "captain": 154,
-        "vice": 426,
-        "transfers_in": [
-          586
-        ],
-        "transfers_out": [
-          173
-        ],
-        "hits": 0,
         "bank_after": 0,
         "objective": 0.0,
         "free_transfers_banked": 0,
@@ -829,6 +840,8 @@
         "squad": [
           1,
           4,
+          26,
+          60,
           68,
           85,
           106,
@@ -836,16 +849,15 @@
           124,
           154,
           166,
-          249,
           366,
-          426,
+          368,
           496,
-          566,
-          586
+          566
         ],
         "xi": [
           1,
           4,
+          26,
           68,
           85,
           106,
@@ -853,15 +865,59 @@
           124,
           154,
           366,
-          426,
-          586
+          368
         ],
         "captain": 4,
         "vice": 366,
+        "transfers_in": [
+          368
+        ],
+        "transfers_out": [
+          40
+        ],
+        "hits": 0,
+        "bank_after": 11,
+        "objective": 0.0,
+        "free_transfers_banked": 0,
+        "free_transfers_after": 1
+      },
+      {
+        "squad": [
+          1,
+          4,
+          26,
+          60,
+          68,
+          85,
+          106,
+          115,
+          124,
+          154,
+          166,
+          366,
+          368,
+          496,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          26,
+          60,
+          68,
+          115,
+          124,
+          154,
+          166,
+          366,
+          368
+        ],
+        "captain": 154,
+        "vice": 4,
         "transfers_in": [],
         "transfers_out": [],
         "hits": 0,
-        "bank_after": 0,
+        "bank_after": 11,
         "objective": 0.0,
         "free_transfers_banked": 1,
         "free_transfers_after": 2
@@ -870,6 +926,8 @@
         "squad": [
           1,
           4,
+          26,
+          60,
           68,
           85,
           106,
@@ -877,32 +935,30 @@
           124,
           154,
           166,
-          249,
           366,
-          426,
+          368,
           496,
-          566,
-          586
+          566
         ],
         "xi": [
           1,
           4,
+          60,
           68,
-          115,
-          124,
+          85,
+          106,
           154,
           166,
-          249,
           366,
-          426,
-          586
+          368,
+          566
         ],
-        "captain": 154,
-        "vice": 426,
+        "captain": 68,
+        "vice": 154,
         "transfers_in": [],
         "transfers_out": [],
         "hits": 0,
-        "bank_after": 0,
+        "bank_after": 11,
         "objective": 0.0,
         "free_transfers_banked": 2,
         "free_transfers_after": 3
@@ -911,6 +967,8 @@
         "squad": [
           1,
           4,
+          26,
+          60,
           68,
           85,
           106,
@@ -918,32 +976,30 @@
           124,
           154,
           166,
-          249,
           366,
-          426,
+          368,
           496,
-          566,
-          586
+          566
         ],
         "xi": [
           1,
           4,
+          26,
+          60,
           68,
           85,
           106,
+          124,
           154,
-          166,
-          249,
           366,
-          426,
-          566
+          368
         ],
-        "captain": 68,
+        "captain": 4,
         "vice": 154,
         "transfers_in": [],
         "transfers_out": [],
         "hits": 0,
-        "bank_after": 0,
+        "bank_after": 11,
         "objective": 0.0,
         "free_transfers_banked": 3,
         "free_transfers_after": 4
@@ -952,6 +1008,8 @@
         "squad": [
           1,
           4,
+          26,
+          60,
           68,
           85,
           106,
@@ -959,55 +1017,13 @@
           124,
           154,
           166,
-          249,
           366,
-          426,
+          368,
           496,
-          566,
-          586
+          566
         ],
         "xi": [
-          1,
-          4,
-          68,
-          85,
-          106,
-          124,
-          154,
-          249,
-          366,
-          426,
-          586
-        ],
-        "captain": 426,
-        "vice": 4,
-        "transfers_in": [],
-        "transfers_out": [],
-        "hits": 0,
-        "bank_after": 0,
-        "objective": 0.0,
-        "free_transfers_banked": 4,
-        "free_transfers_after": 5
-      },
-      {
-        "squad": [
-          1,
-          4,
-          68,
-          85,
-          106,
-          115,
-          124,
-          154,
-          166,
-          249,
-          366,
-          426,
-          496,
-          566,
-          586
-        ],
-        "xi": [
+          60,
           68,
           85,
           106,
@@ -1015,19 +1031,18 @@
           154,
           166,
           366,
-          426,
+          368,
           496,
-          566,
-          586
+          566
         ],
         "captain": 166,
         "vice": 154,
         "transfers_in": [],
         "transfers_out": [],
         "hits": 0,
-        "bank_after": 0,
+        "bank_after": 11,
         "objective": 0.0,
-        "free_transfers_banked": 5,
+        "free_transfers_banked": 4,
         "free_transfers_after": 5
       }
     ]
