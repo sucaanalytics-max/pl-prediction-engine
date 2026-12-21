@@ -1,18 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T02:41:12.255074Z",
-  "n_dropped": 169,
+  "generated_at": "2026-12-21T09:43:07.412567Z",
+  "n_dropped": 170,
   "dropped_by_source": {
-    "bbc_football": 52,
-    "hayters": 22,
-    "sky_football": 95
+    "bbc_football": 50,
+    "hayters": 21,
+    "sky_football": 99
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 259,
+  "n_articles": 260,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
+    {
+      "digest": "59b167a8edcdc09f",
+      "headline": "Everton latest: Moyes tells Barry to 'stop falling down' and hints at striker signing",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "claimed_at": "2026-12-21T09:00:00Z",
+      "players": [
+        {
+          "element_id": 249,
+          "name": "Barry",
+          "club": "EVE",
+          "held": true
+        }
+      ],
+      "touches_squad": true
+    },
     {
       "digest": "33d78e44c5dbe208",
       "headline": "FPL notes: Kelleher ban, Thiago close + more Barnes joy",
@@ -180,6 +198,42 @@
         }
       ],
       "touches_squad": true
+    },
+    {
+      "digest": "cab37a8c54fa1214",
+      "headline": "Merson: The next six games will decide Chelsea's season",
+      "summary": "Paul Merson believes that Chelsea could put themselves in position to become Arsenal's nearest challengers with a good run over their next Premier League games, but could equally find themselves falling out of top-four contention.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
+      "claimed_at": "2026-12-21T08:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "6edfedf136815c37",
+      "headline": "Transfer Centre LIVE! Gary Neville on why Man Utd need 'three defenders'",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "claimed_at": "2026-12-21T06:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "6f6fe230fc86a275",
@@ -531,6 +585,24 @@
       "tier": 3,
       "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
       "claimed_at": "2026-12-20T19:55:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "86ae863b9e79ec0b",
+      "headline": "Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty",
+      "summary": "Mauricio Pochettino said it's a \"disaster\" that Manchester United are in the bottom three - let alone in 20th place - as his side faces the embarrassment of being at the foot of the Premier League table on Christmas Day.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13626285/arsenal-3-2-man-utd-mauricio-pochettino-says-being-in-bottom-three-at-christmas-a-disaster-as-mikel-arteta-fumes-at-penalty",
+      "claimed_at": "2026-12-20T19:49:00Z",
       "players": [
         {
           "element_id": 0,
@@ -974,24 +1046,6 @@
       "touches_squad": false
     },
     {
-      "digest": "20b7400b2f3664c3",
-      "headline": "Late SCENES! Last-gasp equaliser earns Sunderland point vs Palace",
-      "summary": "FREE TO WATCH: Highlights from Sunderland's match against Crystal Palace in the Premier League.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13626177/sunderland-2-2-crystal-palace-premier-league-highlights",
-      "claimed_at": "2026-12-20T16:16:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "d0251362f7b9e3c0",
       "headline": "Arsenal v Man Utd team news: Konsa starts, Saliba + Calafiori benched",
       "summary": "Two changes for Arsenal, three for United The post Arsenal v Man Utd team news: Konsa starts, Saliba + Calafiori benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1010,60 +1064,6 @@
           "element_id": 8,
           "name": "Calafiori",
           "club": "ARS",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "477f349e38d33993",
-      "headline": "Gomez double helps Brighton rout Ipswich to ramp up O'Neil pressure",
-      "summary": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Ipswich Town.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13626162/brighton-4-0-ipswich-town-premier-league-highlights",
-      "claimed_at": "2026-12-20T16:04:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "ad497adfc9c8ce9d",
-      "headline": "Sunderland snatch late point as Palace sacrifice another lead",
-      "summary": "Kevin Danso headed in a last-gasp equaliser for Sunderland as Crystal Palace failed to hold on to another 2-0 lead.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603",
-      "claimed_at": "2026-12-20T16:00:00Z",
-      "players": [
-        {
-          "element_id": 501,
-          "name": "Danso",
-          "club": "SUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "fe2d9dc708e89a6c",
-      "headline": "Forest win to leapfrog Everton despite late scares",
-      "summary": "Nottingham Forest moved above their opponents in the Premier League table with a 2-1 win over Everton at The City Ground.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/nottingham-forest-vs-everton/report/559602",
-      "claimed_at": "2026-12-20T16:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
           "held": false
         }
       ],
@@ -1682,6 +1682,24 @@
       "touches_squad": false
     },
     {
+      "digest": "1c578a7b6ec2bde6",
+      "headline": "Nottingham Forest forward set for spell out with hamstring injury",
+      "summary": "Nottingham Forest will be without Chris Wood for the next two to three weeks after the striker suffered a hamstring injury. Oliver Glasner confirmed the problem ahead of Sunday\u2019s game against Everton, although Igor Jesus is available",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/nottingham-forest-forward-set-for-spell-out-with-hamstring-injury/",
+      "claimed_at": "2026-12-18T14:36:33Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "5f81c45a42624edf",
       "headline": "Knock - 75% chance of playing",
       "summary": null,
@@ -1730,24 +1748,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d4b1b3eb91cf5689",
-      "headline": "FPL notes: Man City regulars rested + Maresca on Cherki",
-      "summary": "The Cityzens edge closer to a Blank Gameweek 30 with EFL Cup quarter-final victory The post FPL notes: Man City regulars rested + Maresca on Cherki appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/16/fpl-notes-man-city-regulars-rested-maresca-on-cherki",
-      "claimed_at": "2026-12-16T09:40:00Z",
-      "players": [
-        {
-          "element_id": 399,
-          "name": "Cherki",
-          "club": "MCI",
           "held": false
         }
       ],
