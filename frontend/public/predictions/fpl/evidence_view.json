@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T23:32:36.594613Z",
+  "generated_at": "2026-12-21T09:41:56.250016Z",
   "gameweek": 17,
   "players": [
     {
@@ -645,6 +645,63 @@
       "needs_attention": false
     },
     {
+      "element_id": 203,
+      "player_name": "Canvot",
+      "club": "Crystal Palace",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "bff431d855f32a8c",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-20T20:00:06.296055Z",
+              "observed_at": "2026-12-20T23:33:06.048402Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "aa327399631afcb5",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-20T20:00:06.296055Z",
+              "observed_at": "2026-12-20T23:33:06.048402Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
+    },
+    {
       "element_id": 239,
       "player_name": "Garner",
       "club": "Everton",
@@ -1132,10 +1189,10 @@
     }
   ],
   "counts": {
-    "n_claims": 206,
-    "n_players_with_claims": 59,
-    "n_players_shown": 15,
+    "n_claims": 229,
+    "n_players_with_claims": 65,
+    "n_players_shown": 16,
     "n_escalations": 7,
-    "n_players_resolved": 25
+    "n_players_resolved": 27
   }
 }
