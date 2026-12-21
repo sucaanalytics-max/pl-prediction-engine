@@ -65,9 +65,9 @@
     },
     "all_targets_met": false
   },
-  "last_updated": "2026-12-20T11:21:03.416227Z",
+  "last_updated": "2026-12-21T13:46:10.635888Z",
   "gameweek": 16,
-  "n_predictions": 5,
+  "n_predictions": 1,
   "status": "healthy",
   "sources": {
     "bootstrap": {
@@ -140,7 +140,7 @@
     },
     "goalscorer": {
       "status": "active",
-      "n_players": 303
+      "n_players": 307
     }
   },
   "ensemble_method": "weighted_average",
@@ -152,7 +152,7 @@
   "fpl": {
     "status": "ok",
     "gameweek": 16,
-    "n_players": 683,
+    "n_players": 686,
     "n_draws": 5000,
     "rules_source": "bootstrap+signed_yaml",
     "rules_degraded": false,
@@ -161,17 +161,17 @@
     "fixtures_missing": [],
     "diagnostics": {
       "n_clubs": 20,
-      "n_players": 683,
-      "n_without_history": 0,
+      "n_players": 686,
+      "n_without_history": 2,
       "n_availability_gated": 189,
       "n_with_prior_start_fallback": 365,
       "archive_rows_fitted": 29747,
       "availability_persistence": {
-        "none": 471,
+        "none": 473,
         "dated_fitness": 20,
         "permanent": 107,
-        "graded": 23,
         "open_ended": 55,
+        "graded": 24,
         "dated_eligibility": 7
       },
       "n_evidence_conflicts": 0,
@@ -215,7 +215,7 @@
       "n_fixtures": 10,
       "n_fixtures_skipped": 0,
       "skipped_fixtures": [],
-      "n_players": 683,
+      "n_players": 686,
       "n_double_gameweek_players": 0,
       "n_blank_gameweek_players": 0,
       "seed_entropy": 663500618,
