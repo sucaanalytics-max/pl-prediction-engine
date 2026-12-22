@@ -1,13 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T07:59:42.886780Z",
-  "phase": "refresh",
-  "gameweek": 17,
-  "deadline": "2026-12-26T11:00:00+00:00",
-  "seconds_to_deadline": 356417.330741,
-  "reason": "GW17 deadline in 99.0h; keeping the projection warm",
+  "generated_at": "2026-12-22T15:43:00.663472Z",
+  "phase": "settle_final",
+  "gameweek": 16,
+  "deadline": null,
+  "seconds_to_deadline": null,
+  "reason": "GW16 is confirmed by FPL and sealed but not settled",
   "needs_work": true,
-  "outstanding": [],
+  "outstanding": [
+    {
+      "gameweek": 16,
+      "action": "settle_final"
+    }
+  ],
   "agent_ran": true,
   "explains_absence": "The agent computes projections, the evidence view and the message feed. It self-gates on phase, so those artifacts are absent \u2014 not broken \u2014 whenever nothing is due."
 }
