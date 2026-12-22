@@ -65,9 +65,9 @@
     },
     "all_targets_met": false
   },
-  "last_updated": "2026-12-21T13:46:10.635888Z",
-  "gameweek": 16,
-  "n_predictions": 1,
+  "last_updated": "2026-12-22T13:08:47.913794Z",
+  "gameweek": 17,
+  "n_predictions": 10,
   "status": "healthy",
   "sources": {
     "bootstrap": {
@@ -82,15 +82,15 @@
   "degraded": [],
   "forecast_validation_status": "evaluated",
   "model_metrics": {
-    "n_evaluated_matches": 150,
-    "brier_1x2_home": 0.2226842382551495,
-    "brier_1x2_draw": 0.20924102149891963,
-    "brier_1x2_away": 0.189451021252226,
-    "log_loss_home": 0.6369227196352565,
-    "rps_mean": 0.20606762975368773,
-    "ece": 0.06947428564799935,
-    "brier_ou25": 0.24137541659106318,
-    "brier_btts": 0.2561557866024245
+    "n_evaluated_matches": 160,
+    "brier_1x2_home": 0.2234043771600239,
+    "brier_1x2_draw": 0.20663155812712683,
+    "brier_1x2_away": 0.1863191888835074,
+    "log_loss_home": 0.6383721771158312,
+    "rps_mean": 0.20486178302176566,
+    "ece": 0.06591164681927779,
+    "brier_ou25": 0.24421978090365615,
+    "brier_btts": 0.25568982104523086
   },
   "calibration": {
     "bins": [
@@ -108,24 +108,30 @@
       },
       {
         "bin_center": 0.45,
-        "predicted_mean": 0.4439464792314953,
-        "actual_mean": 0.421875,
-        "count": 64
+        "predicted_mean": 0.4439752828458894,
+        "actual_mean": 0.4264705882352941,
+        "count": 68
       },
       {
         "bin_center": 0.55,
-        "predicted_mean": 0.5499126615308209,
-        "actual_mean": 0.6785714285714286,
-        "count": 28
+        "predicted_mean": 0.5477379093910295,
+        "actual_mean": 0.6774193548387096,
+        "count": 31
       },
       {
         "bin_center": 0.6500000000000001,
-        "predicted_mean": 0.6366586061567182,
-        "actual_mean": 0.8,
-        "count": 5
+        "predicted_mean": 0.6462523452510008,
+        "actual_mean": 0.7142857142857143,
+        "count": 7
+      },
+      {
+        "bin_center": 0.75,
+        "predicted_mean": 0.7302298645878907,
+        "actual_mean": 1.0,
+        "count": 1
       }
     ],
-    "ece": 0.06947428564799935
+    "ece": 0.06591164681927779
   },
   "pipeline_version": "4.1.0",
   "models": {
@@ -140,7 +146,7 @@
     },
     "goalscorer": {
       "status": "active",
-      "n_players": 307
+      "n_players": 305
     }
   },
   "ensemble_method": "weighted_average",
@@ -151,7 +157,7 @@
   "referee_profiles_count": 29,
   "fpl": {
     "status": "ok",
-    "gameweek": 16,
+    "gameweek": 17,
     "n_players": 686,
     "n_draws": 5000,
     "rules_source": "bootstrap+signed_yaml",
@@ -162,17 +168,17 @@
     "diagnostics": {
       "n_clubs": 20,
       "n_players": 686,
-      "n_without_history": 2,
-      "n_availability_gated": 189,
+      "n_without_history": 0,
+      "n_availability_gated": 190,
       "n_with_prior_start_fallback": 365,
       "archive_rows_fitted": 29747,
       "availability_persistence": {
-        "none": 473,
+        "none": 472,
         "dated_fitness": 20,
-        "permanent": 107,
+        "permanent": 106,
         "open_ended": 55,
-        "graded": 24,
-        "dated_eligibility": 7
+        "dated_eligibility": 9,
+        "graded": 24
       },
       "n_evidence_conflicts": 0,
       "current_season": {
@@ -192,19 +198,20 @@
           12,
           13,
           14,
-          15
+          15,
+          16
         ],
-        "n_rows": 9950
+        "n_rows": 10636
       },
       "deadline_availability": {
-        "rows_with_deadline_availability": 9285,
+        "rows_with_deadline_availability": 9968,
         "rows_discounted": 0,
         "fixtures_removed": 0.0,
-        "injury_exit_starts": 123,
-        "players_with_fit_now_fit": 344
+        "injury_exit_starts": 130,
+        "players_with_fit_now_fit": 356
       },
       "h0_start_gate": {
-        "settled_gameweeks": 15,
+        "settled_gameweeks": 16,
         "min_settled": 10,
         "active": true,
         "kappa_effective": 1.0
@@ -218,7 +225,7 @@
       "n_players": 686,
       "n_double_gameweek_players": 0,
       "n_blank_gameweek_players": 0,
-      "seed_entropy": 663500618,
+      "seed_entropy": 810958840,
       "dgw_rotation_correlation_modelled": false
     }
   }
