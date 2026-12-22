@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "producer_version": 1,
-  "generated_at": "2026-12-16T03:46:28.552294+00:00",
+  "generated_at": "2026-12-22T15:44:37.174664+00:00",
   "season": "2627",
-  "observations": 14,
+  "observations": 15,
   "minimum_observations": 6,
   "aggregate": {
-    "gameweeks": 14,
-    "points_forgone_on_bench": 106,
+    "gameweeks": 15,
+    "points_forgone_on_bench": 109,
     "foreseeable_bench_errors": 9,
-    "captain_agreement_rate": 0.5714,
+    "captain_agreement_rate": 0.6,
     "captain_points_vs_engine": -12
   },
   "aggregate_reason": null,
@@ -1085,6 +1085,84 @@
         "agreed": false,
         "points_delta": 6
       }
+    },
+    {
+      "gameweek": 16,
+      "sealed_at": "2026-12-19T07:28:16.054521+00:00",
+      "seconds_before_deadline": 12703.945479,
+      "sealed_universe": 515,
+      "points": 98,
+      "fpl_points_on_bench": 11,
+      "transfers": 2,
+      "hit_cost": 0,
+      "submitted_eleven": [
+        1,
+        4,
+        105,
+        124,
+        249,
+        366,
+        411,
+        453,
+        480,
+        504,
+        566
+      ],
+      "submitted_bench": [
+        496,
+        166,
+        173,
+        112
+      ],
+      "selection": {
+        "worst_starter": 105,
+        "best_bench": 166,
+        "bench_rated_higher": [
+          166
+        ],
+        "gap": 0.8246,
+        "misordered": true
+      },
+      "bench": [
+        {
+          "bench_element": 496,
+          "starter_element": null,
+          "kind": "correct",
+          "points_forgone": 0,
+          "verdict": null,
+          "is_lesson": false
+        },
+        {
+          "bench_element": 166,
+          "starter_element": null,
+          "kind": "correct",
+          "points_forgone": 0,
+          "verdict": null,
+          "is_lesson": false
+        },
+        {
+          "bench_element": 173,
+          "starter_element": 105,
+          "kind": "cost",
+          "points_forgone": 2,
+          "verdict": "defensible",
+          "is_lesson": false
+        },
+        {
+          "bench_element": 112,
+          "starter_element": 105,
+          "kind": "cost",
+          "points_forgone": 1,
+          "verdict": "defensible",
+          "is_lesson": false
+        }
+      ],
+      "captain": {
+        "chosen": 411,
+        "sealed_best": 411,
+        "agreed": true,
+        "points_delta": 0
+      }
     }
   ],
   "entry_id": 20945,
@@ -1097,6 +1175,7 @@
     "53": "Manzambi",
     "166": "N.Jackson",
     "566": "Silva",
+    "105": "Anthony",
     "106": "Thiago",
     "113": "F.Kad\u0131o\u011flu",
     "115": "De Cuyper",
