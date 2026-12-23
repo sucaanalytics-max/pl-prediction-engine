@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:01:44.437932Z",
+  "generated_at": "2026-12-23T01:24:15.775665Z",
   "season": "2627",
-  "gameweeks_sealed": 14,
-  "observations": 7106,
-  "perfect_model_rmse": 1.976,
+  "gameweeks_sealed": 15,
+  "observations": 7621,
+  "perfect_model_rmse": 1.9749,
   "perfect_model_basis": "Root-mean-square of the simulated per-player standard deviations. A forecaster that knew each player's true distribution would still incur this, because the outcome is random.",
   "measured": {
     "overall": {
-      "n": 7106,
-      "rmse": 2.4263,
-      "bias": 0.0257,
-      "bias_radius": 0.1224
+      "n": 7621,
+      "rmse": 2.422,
+      "bias": 0.0244,
+      "bias_radius": 0.1182
     },
     "by_position": {},
     "by_band": {
       "blank": {
-        "n": 4631,
-        "rmse": 1.4432,
-        "bias": -0.8583,
-        "bias_radius": 0.0716
+        "n": 4968,
+        "rmse": 1.4359,
+        "bias": -0.8473,
+        "bias_radius": 0.0693
       },
       "return": {
-        "n": 2281,
-        "rmse": 2.6672,
-        "bias": 1.0799,
-        "bias_radius": 0.2103
+        "n": 2447,
+        "rmse": 2.6591,
+        "bias": 1.0563,
+        "bias_radius": 0.2036
       },
       "haul": {
-        "n": 194,
-        "rmse": 9.0698,
-        "bias": 8.7314,
-        "bias_radius": 0.6741
+        "n": 206,
+        "rmse": 9.1269,
+        "bias": 8.7878,
+        "bias_radius": 0.6581
       }
     },
     "by_horizon": {}
   },
-  "excess_over_ceiling": 0.4503,
+  "excess_over_ceiling": 0.4471,
   "predicted_xi": {
     "ours": null,
     "benchmark": 0.84,
