@@ -1,18 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T15:32:20.523095Z",
-  "n_dropped": 100,
+  "generated_at": "2026-12-23T20:54:08.929909Z",
+  "n_dropped": 105,
   "dropped_by_source": {
-    "bbc_football": 41,
-    "hayters": 4,
-    "sky_football": 55
+    "bbc_football": 39,
+    "hayters": 6,
+    "sky_football": 60
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 190,
+  "n_articles": 195,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
+    {
+      "digest": "87c11c43059f3629",
+      "headline": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
+      "summary": "Mikel Arteta has given a transfer update about his Arsenal squad, hinting he wants Kai Havertz to sign a new deal - and talked up a potential return for Ethan Nwaneri in January.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
+      "claimed_at": "2026-12-23T14:55:00Z",
+      "players": [
+        {
+          "element_id": 22,
+          "name": "Nwaneri",
+          "club": "ARS",
+          "held": false
+        },
+        {
+          "element_id": 26,
+          "name": "Havertz",
+          "club": "ARS",
+          "held": true
+        }
+      ],
+      "touches_squad": true
+    },
     {
       "digest": "33d78e44c5dbe208",
       "headline": "FPL notes: Kelleher ban, Thiago close + more Barnes joy",
@@ -126,6 +150,114 @@
         }
       ],
       "touches_squad": true
+    },
+    {
+      "digest": "b36ab602d17c19bf",
+      "headline": "Crystal Palace dealt major injury blow ahead of Arsenal clash",
+      "summary": "Crystal Palace will be without Jean-Philippe Mateta for Sunday\u2019s game against Arsenal after the striker suffered a hamstring injury. Mateta picked up the problem late in Palace\u2019s draw with Sunderland and Thomas Frank expects him to be sid",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/crystal-palace-dealt-major-injury-blow-ahead-of-arsenal-clash/",
+      "claimed_at": "2026-12-23T16:34:45Z",
+      "players": [
+        {
+          "element_id": 223,
+          "name": "Mateta",
+          "club": "CRY",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "cce5379c616cc293",
+      "headline": "Glasner reveals double Nottingham Forest injury boost ahead of Man Utd match",
+      "summary": "Nottingham Forest have been handed a double injury boost ahead of their trip to Manchester United, with James McAtee and Nicolas Dominguez both returning to training. McAtee has been out since the start of December, while D",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/glasner-reveals-double-nottingham-forest-injury-boost-ahead-of-man-utd-match/",
+      "claimed_at": "2026-12-23T16:05:53Z",
+      "players": [
+        {
+          "element_id": 486,
+          "name": "McAtee",
+          "club": "NFO",
+          "held": false
+        },
+        {
+          "element_id": 487,
+          "name": "Dominguez",
+          "club": "NFO",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "d33820dc0ad9ee32",
+      "headline": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-23T15:59:43Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "a5d97bbd381c6db2",
+      "headline": "Sunderland's Brobbey suffers 'significant' injury setback",
+      "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-23T15:53:52Z",
+      "players": [
+        {
+          "element_id": 552,
+          "name": "Brobbey",
+          "club": "SUN",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "9d05d42787c93aef",
+      "headline": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+      "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-23T15:34:40Z",
+      "players": [
+        {
+          "element_id": 360,
+          "name": "Bradley",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 363,
+          "name": "Leoni",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 380,
+          "name": "Ekitik\u00e9",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "fa9ae0501dfed976",
@@ -284,6 +416,24 @@
       "touches_squad": false
     },
     {
+      "digest": "c26d5b7b47bf9d57",
+      "headline": "Knock - 50% chance of playing",
+      "summary": null,
+      "source": "fpl_news_parse",
+      "tier": 1,
+      "url": null,
+      "claimed_at": "2026-12-23T14:30:06.433985Z",
+      "players": [
+        {
+          "element_id": 335,
+          "name": "Stach",
+          "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "7f6ab105bad1037c",
       "headline": "Alonso gives update on Chelsea pair\u2019s returns",
       "summary": "Chelsea boss Xabi Alonso has confirmed Reece James and Jorrel Hato are not expected to return until after the festive period. James has been sidelined since September and underwent knee surgery in October, while Hato has missed Chelsea\u2019s last nine matche",
@@ -410,6 +560,24 @@
           "element_id": 587,
           "name": "Rulli",
           "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "4d0c8b9b75546e17",
+      "headline": "Concussion - Expected back 29 Dec",
+      "summary": null,
+      "source": "fpl_news_parse",
+      "tier": 1,
+      "url": null,
+      "claimed_at": "2026-12-23T12:00:06.636171Z",
+      "players": [
+        {
+          "element_id": 280,
+          "name": "Coyle",
+          "club": "HUL",
           "held": false
         }
       ],
@@ -632,6 +800,24 @@
       "touches_squad": false
     },
     {
+      "digest": "65e1658496a2cabc",
+      "headline": "Spurs latest: 'We have been unlucky with penalties' - De Zerbi",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-22T17:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "df82aafdd0265a53",
       "headline": "Spurs latest: De Zerbi - We have been unlucky with penalties",
       "summary": null,
@@ -704,6 +890,24 @@
       "touches_squad": false
     },
     {
+      "digest": "663f722c9fafc1db",
+      "headline": "Why Manzambi is such a fun addition to the Premier League",
+      "summary": "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double Aston Villa's lead at Che",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
+      "claimed_at": "2026-12-22T14:00:00Z",
+      "players": [
+        {
+          "element_id": 53,
+          "name": "Manzambi",
+          "club": "AVL",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "f95c82304c1fd141",
       "headline": "Richarlison agrees to join Trabzonspor from Tottenham",
       "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
@@ -729,6 +933,24 @@
       "tier": 3,
       "url": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o?at_medium=RSS&at_campaign=rss",
       "claimed_at": "2026-12-22T12:59:55Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "390dc86beb8f8915",
+      "headline": "The tactical tweak that could save Man Utd from relegation",
+      "summary": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a way out of this mess.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+      "claimed_at": "2026-12-22T11:34:00Z",
       "players": [
         {
           "element_id": 0,
@@ -884,24 +1106,6 @@
       "touches_squad": false
     },
     {
-      "digest": "cbd0433b5b35f4d8",
-      "headline": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-      "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-21T22:52:40Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "862623587ad5eabe",
       "headline": "FPL notes: Haaland Triple Captain joy, Doku bonus + Gvardiol threat",
       "summary": "Fantasy takeaways from Man City 2-1 Hull The post FPL notes: Haaland Triple Captain joy, Doku bonus + Gvardiol threat appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -944,49 +1148,13 @@
       "touches_squad": false
     },
     {
-      "digest": "1357904ca8eb9f3c",
-      "headline": "Everton latest: Keane unlikely to leave amid Palace interest",
-      "summary": null,
+      "digest": "ccd18ac9b674b709",
+      "headline": "Man Utd's most significant transfer window ever - but can they spend?",
+      "summary": "Man Utd have their most significant transfer window ever ahead in January - and they need to make the very best of the market to help avoid relegation.",
       "source": "sky_football",
       "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "claimed_at": "2026-12-21T09:00:00Z",
-      "players": [
-        {
-          "element_id": 231,
-          "name": "Keane",
-          "club": "EVE",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "59b167a8edcdc09f",
-      "headline": "Everton latest: Moyes tells Barry to 'stop falling down' and hints at striker signing",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "claimed_at": "2026-12-21T09:00:00Z",
-      "players": [
-        {
-          "element_id": 249,
-          "name": "Barry",
-          "club": "EVE",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "cab37a8c54fa1214",
-      "headline": "Merson: The next six games will decide Chelsea's season",
-      "summary": "Paul Merson believes that Chelsea could put themselves in position to become Arsenal's nearest challengers with a good run over their next Premier League games, but could equally find themselves falling out of top-four contention.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
-      "claimed_at": "2026-12-21T08:00:00Z",
+      "url": "https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
+      "claimed_at": "2026-12-21T14:00:00Z",
       "players": [
         {
           "element_id": 0,
@@ -998,13 +1166,13 @@
       "touches_squad": false
     },
     {
-      "digest": "6edfedf136815c37",
-      "headline": "Transfer Centre LIVE! Gary Neville on why Man Utd need 'three defenders'",
-      "summary": null,
+      "digest": "4b264d338b876edc",
+      "headline": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "summary": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
       "source": "sky_football",
       "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "claimed_at": "2026-12-21T06:00:00Z",
+      "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "claimed_at": "2026-12-21T12:00:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1028,96 +1196,6 @@
           "element_id": 10,
           "name": "White",
           "club": "ARS",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "b420cc56475f1845",
-      "headline": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was loo",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-21T00:00:44Z",
-      "players": [
-        {
-          "element_id": 418,
-          "name": "Maguire",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "4e5af197772166df",
-      "headline": "Man Utd players need to acknowledge relegation battle - Rooney",
-      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino a",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-20T23:17:20Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "1a79ccc62a9faa4e",
-      "headline": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-20T22:48:41Z",
-      "players": [
-        {
-          "element_id": 369,
-          "name": "Ngumoha",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "79176ffe6fbb11c6",
-      "headline": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
-      "summary": "The top stories and transfer rumours from Monday's newspapers...",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
-      "claimed_at": "2026-12-20T22:45:00Z",
-      "players": [
-        {
-          "element_id": 370,
-          "name": "Chiesa",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "40e2b6abdd4fee43",
-      "headline": "Rashford debate: EVERY word of Keane and Richards' heated exchange",
-      "summary": "Roy Keane and Micah Richards had a heated debate about Marcus Rashford following the Manchester United player's performance in their 3-2 defeat to Arsenal on Sunday.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13626292/marcus-rashford-debate-every-word-of-roy-keane-and-micah-richards-heated-exchange-about-the-man-utd-player",
-      "claimed_at": "2026-12-20T20:10:00Z",
-      "players": [
-        {
-          "element_id": 429,
-          "name": "Rashford",
-          "club": "MUN",
           "held": false
         }
       ],
@@ -1460,66 +1538,6 @@
       "touches_squad": false
     },
     {
-      "digest": "a67a7b62ba6f6db4",
-      "headline": "Farke praises \u2018stubborn\u2019 Leeds \u2013 and explains duo\u2019s substitutions in win over Fulham",
-      "summary": "Daniel Farke praised Leeds United\u2019s persistence after his side beat Fulham 3-0, extending their winning run at home to four games. Leeds were without Noah Okafor and Brenden Aaronson, while Gabriel Gudmundsson and J",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/farke-praises-stubborn-leeds-and-explains-duos-substitutions-in-win-over-fulham/",
-      "claimed_at": "2026-12-19T18:42:39Z",
-      "players": [
-        {
-          "element_id": 331,
-          "name": "Gudmundsson",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 332,
-          "name": "Justin",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 336,
-          "name": "Okafor",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 337,
-          "name": "Aaronson",
-          "club": "LEE",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "b3713f53788aad0b",
-      "headline": "\u2018He\u2019s one of the best in the world\u2019 \u2013 Maresca defends Donnarumma and hails Haaland after win over Hull",
-      "summary": "Enzo Maresca has backed Gianluigi Donnarumma after the Manchester City goalkeeper made another error, despite his side winning 2-1 against Hull City. City were in complete control after Erling Haal",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/hes-one-of-the-best-in-the-world-maresca-defends-donnarumma-and-hails-haaland-after-win-over-hull/",
-      "claimed_at": "2026-12-19T18:32:05Z",
-      "players": [
-        {
-          "element_id": 384,
-          "name": "Donnarumma",
-          "club": "MCI",
-          "held": false
-        },
-        {
-          "element_id": 411,
-          "name": "Haaland",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "bbd11c9a7b2374d6",
       "headline": "Liverpool v Spurs team news: No van Dijk again",
       "summary": "Liverpool v Tottenham Hotspur rounds off the day's Premier League action. Kick-off at Anfield is at 5.30pm GMT. ... The post Liverpool v Spurs team news: No van Dijk again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fa",
@@ -1550,24 +1568,6 @@
           "element_id": 356,
           "name": "Virgil",
           "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "dcc46e22716d2eb2",
-      "headline": "Jaissle excited to \u2018look forward\u2019 after big win over Brentford \u2013 and gives update on Newcastle duo",
-      "summary": "Matthias Jaissle is hopeful Dan Burn and Sven Botman will both be available for Newcastle\u2019s Boxing Day clash with Manchester City despite picking up injuries in the 4-1 win over Brentford. Burn was for",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/jaissle-excited-to-look-forward-after-big-win-over-brentford-and-gives-update-on-newcastle-duo/",
-      "claimed_at": "2026-12-19T17:09:25Z",
-      "players": [
-        {
-          "element_id": 447,
-          "name": "Botman",
-          "club": "NEW",
           "held": false
         }
       ],
