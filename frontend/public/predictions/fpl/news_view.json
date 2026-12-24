@@ -1,15 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:01:00.177260Z",
-  "n_dropped": 95,
+  "generated_at": "2026-12-24T20:38:56.340703Z",
+  "n_dropped": 63,
   "dropped_by_source": {
-    "bbc_football": 37,
-    "hayters": 1,
-    "sky_football": 57
+    "bbc_football": 28,
+    "sky_football": 35
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 185,
+  "n_articles": 153,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
@@ -92,40 +91,112 @@
       "touches_squad": true
     },
     {
-      "digest": "bff458f4848ff0f8",
-      "headline": "Barnes scores twice as Newcastle come back to thrash Brentford",
-      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+      "digest": "f4019ddfb07742c6",
+      "headline": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
       "source": "bbc_football",
       "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-19T20:00:34Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-24T18:59:18Z",
       "players": [
         {
-          "element_id": 453,
-          "name": "Barnes",
-          "club": "NEW",
-          "held": true
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
     },
     {
-      "digest": "71e72d06fdcc9c2a",
-      "headline": "Barnes brace helps Newcastle demolish Brentford",
-      "summary": "Highlights from the Premier League match between Brentford and Newcastle United.",
-      "source": "sky_football",
+      "digest": "644d399ffad8ba5f",
+      "headline": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal",
+      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to \u00a310m on 1 January.",
+      "source": "bbc_football",
       "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13625697/brentford-1-4-newcastle-united-premier-league-highlights",
-      "claimed_at": "2026-12-19T17:15:00Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-24T16:25:39Z",
       "players": [
         {
-          "element_id": 453,
-          "name": "Barnes",
-          "club": "NEW",
-          "held": true
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
+    },
+    {
+      "digest": "4274d541388615da",
+      "headline": "Arsenal could revive interest in top summer target \u2013 reports",
+      "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in the January transfer window, according to Sky Sports. RB Leipzig winger Antonio Nusa remains the Gunners\u2019 priority target and the club are hopeful of reaching an agr",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/arsenal-could-revive-interest-in-top-summer-target-reports/",
+      "claimed_at": "2026-12-24T15:42:51Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "3cd33d31e135c76f",
+      "headline": "Man Utd latest: Pochettino outlines need for 'warriors' in January",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-24T15:30:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "b48894ae1d4810b4",
+      "headline": "Arbeloa backs Fulham duo amid uncertainty over their futures",
+      "summary": "Fulham boss Alvaro Arbeloa insists everyone in his squad will get their chance over the coming weeks amid questions over the futures of Emile Smith-Rowe and Kevin. Smith-Rowe has found opportunities limited in recent weeks but Arbeloa says",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/arbeloa-backs-fulham-duo-amid-uncertainty-over-their-futures/",
+      "claimed_at": "2026-12-24T15:27:49Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "ef42e83c475593af",
+      "headline": "Moyes on Everton defender\u2019s future and the January transfer window",
+      "summary": "Everton boss David Moyes insists he is unaware of any interest in Michael Keane ahead of the January transfer window and says he would ideally like to keep his squad together. The defender has been linked with a move away from Everto",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/moyes-on-everton-defenders-future-and-the-january-transfer-window/",
+      "claimed_at": "2026-12-24T15:22:16Z",
+      "players": [
+        {
+          "element_id": 231,
+          "name": "Keane",
+          "club": "EVE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "884ac1071c489ca8",
@@ -266,6 +337,24 @@
           "element_id": 0,
           "name": null,
           "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "9a867ad84553e02f",
+      "headline": "Chelsea latest: Penders signs contract extension",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-24T11:38:00Z",
+      "players": [
+        {
+          "element_id": 560,
+          "name": "Penders",
+          "club": "CHE",
           "held": false
         }
       ],
@@ -554,6 +643,24 @@
           "element_id": 183,
           "name": "Rudoni",
           "club": "COV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "0a020c386372ae66",
+      "headline": "Liverpool latest: Reds identify new technical director target",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-23T14:55:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
@@ -1646,144 +1753,6 @@
           "element_id": 506,
           "name": "Udogie",
           "club": "TOT",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "db5f93a4732bc13a",
-      "headline": "Gakpo scores twice as Liverpool beat Spurs at Anfield",
-      "summary": "Cody Gakpo scored twice as Liverpool edged Tottenham 2-1 at Anfield to secure an important Premier League victory. The Dutchman opened the scoring in the first half before James Maddison levelled for Spurs after the break, only for Gakpo to strik",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/gakpo-scores-twice-as-liverpool-beat-spurs-at-anfield/",
-      "claimed_at": "2026-12-19T19:39:32Z",
-      "players": [
-        {
-          "element_id": 367,
-          "name": "Gakpo",
-          "club": "LIV",
-          "held": false
-        },
-        {
-          "element_id": 515,
-          "name": "Maddison",
-          "club": "TOT",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "a67a7b62ba6f6db4",
-      "headline": "Farke praises \u2018stubborn\u2019 Leeds \u2013 and explains duo\u2019s substitutions in win over Fulham",
-      "summary": "Daniel Farke praised Leeds United\u2019s persistence after his side beat Fulham 3-0, extending their winning run at home to four games. Leeds were without Noah Okafor and Brenden Aaronson, while Gabriel Gudmundsson and J",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/farke-praises-stubborn-leeds-and-explains-duos-substitutions-in-win-over-fulham/",
-      "claimed_at": "2026-12-19T18:42:39Z",
-      "players": [
-        {
-          "element_id": 331,
-          "name": "Gudmundsson",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 332,
-          "name": "Justin",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 336,
-          "name": "Okafor",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 337,
-          "name": "Aaronson",
-          "club": "LEE",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "b3713f53788aad0b",
-      "headline": "\u2018He\u2019s one of the best in the world\u2019 \u2013 Maresca defends Donnarumma and hails Haaland after win over Hull",
-      "summary": "Enzo Maresca has backed Gianluigi Donnarumma after the Manchester City goalkeeper made another error, despite his side winning 2-1 against Hull City. City were in complete control after Erling Haal",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/hes-one-of-the-best-in-the-world-maresca-defends-donnarumma-and-hails-haaland-after-win-over-hull/",
-      "claimed_at": "2026-12-19T18:32:05Z",
-      "players": [
-        {
-          "element_id": 384,
-          "name": "Donnarumma",
-          "club": "MCI",
-          "held": false
-        },
-        {
-          "element_id": 411,
-          "name": "Haaland",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "bbd11c9a7b2374d6",
-      "headline": "Liverpool v Spurs team news: No van Dijk again",
-      "summary": "Liverpool v Tottenham Hotspur rounds off the day's Premier League action. Kick-off at Anfield is at 5.30pm GMT. ... The post Liverpool v Spurs team news: No van Dijk again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fa",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/19/liverpool-v-spurs-team-news-no-van-dijk-again",
-      "claimed_at": "2026-12-19T17:15:00Z",
-      "players": [
-        {
-          "element_id": 356,
-          "name": "Virgil",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f3049549bf83585e",
-      "headline": "Liverpool v Spurs team news: No van Dijk again",
-      "summary": "Four changes for the Lilywhites, and two for the Reds from Gameweek 15 The post Liverpool v Spurs team news: No van Dijk again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/19/liverpool-v-spurs-team-news-no-van-dijk-again",
-      "claimed_at": "2026-12-19T17:15:00Z",
-      "players": [
-        {
-          "element_id": 356,
-          "name": "Virgil",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "dcc46e22716d2eb2",
-      "headline": "Jaissle excited to \u2018look forward\u2019 after big win over Brentford \u2013 and gives update on Newcastle duo",
-      "summary": "Matthias Jaissle is hopeful Dan Burn and Sven Botman will both be available for Newcastle\u2019s Boxing Day clash with Manchester City despite picking up injuries in the 4-1 win over Brentford. Burn was for",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/jaissle-excited-to-look-forward-after-big-win-over-brentford-and-gives-update-on-newcastle-duo/",
-      "claimed_at": "2026-12-19T17:09:25Z",
-      "players": [
-        {
-          "element_id": 447,
-          "name": "Botman",
-          "club": "NEW",
           "held": false
         }
       ],
