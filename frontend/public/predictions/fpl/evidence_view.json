@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:00:03.039718Z",
+  "generated_at": "2026-12-24T14:44:58.660569Z",
   "gameweek": 17,
   "players": [
     {
@@ -1170,76 +1170,6 @@
       "needs_attention": false
     },
     {
-      "element_id": 305,
-      "player_name": "Davis",
-      "club": "Ipswich Town",
-      "entries": [
-        {
-          "claim_type": "chance_of_playing",
-          "resolved_value": 75,
-          "rule": "tier_precedence",
-          "n_conflicts": 1,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "79c616c35109bcb3",
-              "source": "fpl_news_parse",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-20T15:00:06.505920Z",
-              "observed_at": "2026-12-20T16:09:26.204515Z",
-              "quote": "Unspecified injury - 75% chance of playing",
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            },
-            {
-              "claim_id": "62a1059cd5f79fd5",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-20T15:00:06.505920Z",
-              "observed_at": "2026-12-20T16:09:26.204515Z",
-              "quote": null,
-              "url": null,
-              "verdict": "lost",
-              "beaten_by": "tier_precedence"
-            }
-          ]
-        },
-        {
-          "claim_type": "status",
-          "resolved_value": "d",
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "57f3d15eac67dcf6",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "status",
-              "value": "d",
-              "claimed_at": "2026-12-20T15:00:06.505920Z",
-              "observed_at": "2026-12-20T16:09:26.204515Z",
-              "quote": null,
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        }
-      ],
-      "total_conflicts": 1,
-      "needs_attention": false
-    },
-    {
       "element_id": 336,
       "player_name": "Okafor",
       "club": "Leeds",
@@ -1954,63 +1884,6 @@
       "needs_attention": false
     },
     {
-      "element_id": 318,
-      "player_name": "Philogene",
-      "club": "Ipswich Town",
-      "entries": [
-        {
-          "claim_type": "chance_of_playing",
-          "resolved_value": 75,
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "03923c1fe0682d88",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-21T10:30:07.302825Z",
-              "observed_at": "2026-12-21T19:29:45.156957Z",
-              "quote": null,
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        },
-        {
-          "claim_type": "status",
-          "resolved_value": "d",
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "09222292a1383c8e",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "status",
-              "value": "d",
-              "claimed_at": "2026-12-21T10:30:07.302825Z",
-              "observed_at": "2026-12-21T19:29:45.156957Z",
-              "quote": null,
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        }
-      ],
-      "total_conflicts": 0,
-      "needs_attention": false
-    },
-    {
       "element_id": 335,
       "player_name": "Stach",
       "club": "Leeds",
@@ -2395,7 +2268,7 @@
   "counts": {
     "n_claims": 380,
     "n_players_with_claims": 99,
-    "n_players_shown": 32,
+    "n_players_shown": 30,
     "n_escalations": 13,
     "n_players_resolved": 47
   }
