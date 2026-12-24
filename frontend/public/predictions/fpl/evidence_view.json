@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:44:58.660569Z",
+  "generated_at": "2026-12-24T20:18:34.822134Z",
   "gameweek": 17,
   "players": [
     {
@@ -88,6 +88,102 @@
               "value": "d",
               "claimed_at": "2026-12-19T17:00:06.677630Z",
               "observed_at": "2026-12-19T21:52:18.227467Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "recency_within_source"
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 4,
+      "needs_attention": true
+    },
+    {
+      "element_id": 305,
+      "player_name": "Davis",
+      "club": "Ipswich Town",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 100,
+          "rule": "live_bootstrap_authority",
+          "n_conflicts": 3,
+          "n_dropped": 0,
+          "unresolved": true,
+          "escalation": "chance_of_playing: fpl_bootstrap says 100 (2026-12-20T15:00:06.505920Z) while fpl_news_parse says 75 (2026-12-20T15:00:06.505920Z). Used the more conservative 75. Not applied: the projection used FPL's live chance_of_playing (100).",
+          "claims": [
+            {
+              "claim_id": "79c616c35109bcb3",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-20T15:00:06.505920Z",
+              "observed_at": "2026-12-20T16:09:26.204515Z",
+              "quote": "Unspecified injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            },
+            {
+              "claim_id": "3afc74ef44a6505e",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 100,
+              "claimed_at": "2026-12-20T15:00:06.505920Z",
+              "observed_at": "2026-12-24T14:45:41.930559Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            },
+            {
+              "claim_id": "62a1059cd5f79fd5",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-20T15:00:06.505920Z",
+              "observed_at": "2026-12-20T16:09:26.204515Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "a",
+          "rule": "recency_within_source",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "947573a29f215bfa",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "a",
+              "claimed_at": "2026-12-20T15:00:06.505920Z",
+              "observed_at": "2026-12-24T14:45:41.930559Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "57f3d15eac67dcf6",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-20T15:00:06.505920Z",
+              "observed_at": "2026-12-20T16:09:26.204515Z",
               "quote": null,
               "url": null,
               "verdict": "lost",
@@ -2266,10 +2362,10 @@
     }
   ],
   "counts": {
-    "n_claims": 380,
-    "n_players_with_claims": 99,
-    "n_players_shown": 30,
-    "n_escalations": 13,
-    "n_players_resolved": 47
+    "n_claims": 400,
+    "n_players_with_claims": 101,
+    "n_players_shown": 31,
+    "n_escalations": 14,
+    "n_players_resolved": 49
   }
 }
