@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:38:56.340703Z",
-  "n_dropped": 63,
+  "generated_at": "2026-12-25T00:47:56.198613Z",
+  "n_dropped": 51,
   "dropped_by_source": {
-    "bbc_football": 28,
-    "sky_football": 35
+    "bbc_football": 18,
+    "sky_football": 33
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 153,
+  "n_articles": 141,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
@@ -48,36 +48,6 @@
         {
           "element_id": 82,
           "name": "Kelleher",
-          "club": "BRE",
-          "held": false
-        },
-        {
-          "element_id": 453,
-          "name": "Barnes",
-          "club": "NEW",
-          "held": true
-        }
-      ],
-      "touches_squad": true
-    },
-    {
-      "digest": "8689472aec3a87b9",
-      "headline": "Could Valdimarsson have saved Barnes' free-kick?",
-      "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-20T00:01:33Z",
-      "players": [
-        {
-          "element_id": 82,
-          "name": "Kelleher",
-          "club": "BRE",
-          "held": false
-        },
-        {
-          "element_id": 83,
-          "name": "Valdimarsson",
           "club": "BRE",
           "held": false
         },
@@ -1225,6 +1195,24 @@
       "touches_squad": false
     },
     {
+      "digest": "663f722c9fafc1db",
+      "headline": "Why Manzambi is such a fun addition to the Premier League",
+      "summary": "If the opening assist was merely a case of lofting the ball into a dangerous area, the second was already trademark Johan Manzambi. He swatted Estevao away and skipped into the box before setting up Alysson to double Aston Villa's lead at Che",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
+      "claimed_at": "2026-12-22T14:00:00Z",
+      "players": [
+        {
+          "element_id": 53,
+          "name": "Manzambi",
+          "club": "AVL",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "f95c82304c1fd141",
       "headline": "Richarlison agrees to join Trabzonspor from Tottenham",
       "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
@@ -1387,6 +1375,24 @@
       "touches_squad": false
     },
     {
+      "digest": "cbd0433b5b35f4d8",
+      "headline": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-21T22:52:40Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "862623587ad5eabe",
       "headline": "FPL notes: Haaland Triple Captain joy, Doku bonus + Gvardiol threat",
       "summary": "Fantasy takeaways from Man City 2-1 Hull The post FPL notes: Haaland Triple Captain joy, Doku bonus + Gvardiol threat appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1441,6 +1447,24 @@
           "element_id": 10,
           "name": "White",
           "club": "ARS",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "b420cc56475f1845",
+      "headline": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was loo",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-21T00:00:44Z",
+      "players": [
+        {
+          "element_id": 418,
+          "name": "Maguire",
+          "club": "MUN",
           "held": false
         }
       ],
@@ -1711,48 +1735,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "21f96c907b40521a",
-      "headline": "Iraola delighted with Gakpo impact after injury-disrupted spell",
-      "summary": "Andoni Iraola says he is delighted to see Cody Gakpo rediscover his early season form after the forward scored twice in Liverpool\u2019s 2-1 win over Tottenham. Gakpo struck in each half at Anfield to secure all three points for Liverpool, a",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/iraola-delighted-with-gakpo-impact-after-injury-disrupted-spell/",
-      "claimed_at": "2026-12-19T20:56:38Z",
-      "players": [
-        {
-          "element_id": 367,
-          "name": "Gakpo",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "5d092c9a61bf3d91",
-      "headline": "De Zerbi defends \u2018unlucky\u2019 Solanke and criticises decision not to award Spurs penalty in defeat to Liverpool",
-      "summary": "Roberto De Zerbi hit out at the decision not to award Tottenham a penalty in their 2-1 defeat to Liverpool and insisted his side deserved more from the game. Spurs went down narrowly at Anfie",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/de-zerbi-defends-unlucky-solanke-and-criticises-decision-not-to-award-spurs-penalty-in-defeat-to-liverpool/",
-      "claimed_at": "2026-12-19T20:44:38Z",
-      "players": [
-        {
-          "element_id": 367,
-          "name": "Gakpo",
-          "club": "LIV",
-          "held": false
-        },
-        {
-          "element_id": 506,
-          "name": "Udogie",
-          "club": "TOT",
           "held": false
         }
       ],
