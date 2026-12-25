@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T14:37:41.975118Z",
+  "generated_at": "2026-12-25T20:10:00.367938Z",
   "gameweek": 17,
   "players": [
     {
@@ -353,6 +353,78 @@
               "claimed_at": "2026-09-14T14:00:09.985723Z",
               "observed_at": "2026-12-23T20:44:32.825969Z",
               "quote": "Foot injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 3,
+      "needs_attention": false
+    },
+    {
+      "element_id": 204,
+      "player_name": "Mitchell",
+      "club": "Crystal Palace",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 50,
+          "rule": "tier_precedence",
+          "n_conflicts": 3,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "58aa1e78aee964fd",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-12-03T17:00:06.221627Z",
+              "observed_at": "2026-12-23T20:44:32.825969Z",
+              "quote": "Knee injury - 50% chance of playing",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "47839d67a4bdc03c",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-12-03T17:00:06.221627Z",
+              "observed_at": "2026-12-23T20:44:32.825969Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            },
+            {
+              "claim_id": "58aa1e78aee964fd",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-12-03T17:00:06.221627Z",
+              "observed_at": "2026-12-23T20:44:32.825969Z",
+              "quote": "Knee injury - 50% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            },
+            {
+              "claim_id": "47839d67a4bdc03c",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-12-03T17:00:06.221627Z",
+              "observed_at": "2026-12-23T20:44:32.825969Z",
+              "quote": null,
               "url": null,
               "verdict": "lost",
               "beaten_by": "tier_precedence"
@@ -1072,52 +1144,6 @@
               "url": null,
               "verdict": "won",
               "beaten_by": null
-            }
-          ]
-        }
-      ],
-      "total_conflicts": 1,
-      "needs_attention": false
-    },
-    {
-      "element_id": 204,
-      "player_name": "Mitchell",
-      "club": "Crystal Palace",
-      "entries": [
-        {
-          "claim_type": "chance_of_playing",
-          "resolved_value": 50,
-          "rule": "tier_precedence",
-          "n_conflicts": 1,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "58aa1e78aee964fd",
-              "source": "fpl_news_parse",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 50,
-              "claimed_at": "2026-12-03T17:00:06.221627Z",
-              "observed_at": "2026-12-23T20:44:32.825969Z",
-              "quote": "Knee injury - 50% chance of playing",
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            },
-            {
-              "claim_id": "47839d67a4bdc03c",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 50,
-              "claimed_at": "2026-12-03T17:00:06.221627Z",
-              "observed_at": "2026-12-23T20:44:32.825969Z",
-              "quote": null,
-              "url": null,
-              "verdict": "lost",
-              "beaten_by": "tier_precedence"
             }
           ]
         }
@@ -2362,7 +2388,7 @@
     }
   ],
   "counts": {
-    "n_claims": 408,
+    "n_claims": 410,
     "n_players_with_claims": 102,
     "n_players_shown": 31,
     "n_escalations": 13,
