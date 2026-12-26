@@ -1,0 +1,461 @@
+{
+  "gameweek": 18,
+  "entry_label": "owner",
+  "objective": "season",
+  "generated_at": "2026-12-26T11:42:34.772816Z",
+  "deadline": "2026-12-29T18:00:00Z",
+  "xp_snapshot": {
+    "1": 3.9504,
+    "4": 5.0438,
+    "26": 4.5235,
+    "85": 4.7692,
+    "105": 3.0541,
+    "112": 3.2538,
+    "124": 3.989,
+    "166": 4.2823,
+    "173": 2.5952,
+    "249": 3.9593,
+    "366": 4.1793,
+    "388": 4.2691,
+    "411": 5.5809,
+    "426": 6.0257,
+    "453": 4.4367,
+    "480": 4.3898,
+    "496": 2.8813,
+    "504": 3.7674,
+    "566": 3.5997
+  },
+  "decision": {
+    "plan": {
+      "squad": [
+        1,
+        4,
+        26,
+        85,
+        124,
+        166,
+        249,
+        366,
+        388,
+        426,
+        453,
+        480,
+        496,
+        504,
+        566
+      ],
+      "xi": [
+        1,
+        4,
+        26,
+        85,
+        124,
+        166,
+        366,
+        388,
+        426,
+        453,
+        480
+      ],
+      "captain": 426,
+      "vice": 4,
+      "transfers_in": [
+        26,
+        85,
+        388,
+        426
+      ],
+      "transfers_out": [
+        105,
+        112,
+        173,
+        411
+      ],
+      "hits": 0,
+      "bank_after": 11,
+      "objective": 0.0,
+      "free_transfers_banked": 1,
+      "free_transfers_after": 2
+    },
+    "n_draws": 10000,
+    "mean_points": 56.5158,
+    "sd_points": 15.0246,
+    "objective": 58.2658,
+    "quantiles": {
+      "q10": 38.0,
+      "q25": 45.0,
+      "q50": 55.0,
+      "q75": 66.0,
+      "q90": 76.0,
+      "q99": 95.0
+    },
+    "tails": {
+      "p_ge_40": 0.8731,
+      "p_ge_50": 0.655,
+      "p_ge_60": 0.3958,
+      "p_ge_70": 0.1913,
+      "p_ge_80": 0.0714,
+      "p_ge_90": 0.0234
+    },
+    "autosub_rate": 0.1341,
+    "vice_rate": 0.0195
+  },
+  "optimism_gap": 0.0338,
+  "credible_margin": true,
+  "pool": {
+    "n_candidates": 580,
+    "n_excluded": 106,
+    "excluded_by_reason": {
+      "status_u": 106
+    },
+    "held_missing_purchase_price": [
+      1,
+      4,
+      173,
+      249,
+      411,
+      566
+    ],
+    "price_uncertain": true,
+    "n_zero_xp": 80
+  },
+  "horizon": {
+    "eval_horizon": 8,
+    "transfer_horizon": 6,
+    "provisional": [
+      {
+        "squad": [
+          1,
+          4,
+          26,
+          85,
+          115,
+          124,
+          166,
+          249,
+          366,
+          388,
+          426,
+          453,
+          480,
+          496,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          26,
+          85,
+          115,
+          124,
+          366,
+          388,
+          426,
+          453,
+          480
+        ],
+        "captain": 26,
+        "vice": 4,
+        "transfers_in": [
+          115
+        ],
+        "transfers_out": [
+          504
+        ],
+        "hits": 0,
+        "bank_after": 6,
+        "objective": 0.0,
+        "free_transfers_banked": 1,
+        "free_transfers_after": 2
+      },
+      {
+        "squad": [
+          1,
+          4,
+          26,
+          85,
+          115,
+          124,
+          166,
+          249,
+          366,
+          388,
+          426,
+          453,
+          480,
+          496,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          26,
+          115,
+          124,
+          249,
+          366,
+          388,
+          426,
+          453,
+          480
+        ],
+        "captain": 426,
+        "vice": 4,
+        "transfers_in": [],
+        "transfers_out": [],
+        "hits": 0,
+        "bank_after": 6,
+        "objective": 0.0,
+        "free_transfers_banked": 2,
+        "free_transfers_after": 3
+      },
+      {
+        "squad": [
+          1,
+          4,
+          68,
+          85,
+          115,
+          166,
+          249,
+          346,
+          366,
+          388,
+          426,
+          453,
+          480,
+          496,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          68,
+          166,
+          249,
+          346,
+          366,
+          388,
+          426,
+          453,
+          566
+        ],
+        "captain": 68,
+        "vice": 366,
+        "transfers_in": [
+          68,
+          346
+        ],
+        "transfers_out": [
+          26,
+          124
+        ],
+        "hits": 0,
+        "bank_after": 7,
+        "objective": 0.0,
+        "free_transfers_banked": 1,
+        "free_transfers_after": 2
+      },
+      {
+        "squad": [
+          1,
+          4,
+          68,
+          85,
+          115,
+          166,
+          249,
+          346,
+          366,
+          388,
+          426,
+          453,
+          480,
+          496,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          68,
+          85,
+          115,
+          166,
+          249,
+          346,
+          366,
+          426,
+          480
+        ],
+        "captain": 426,
+        "vice": 346,
+        "transfers_in": [],
+        "transfers_out": [],
+        "hits": 0,
+        "bank_after": 7,
+        "objective": 0.0,
+        "free_transfers_banked": 2,
+        "free_transfers_after": 3
+      },
+      {
+        "squad": [
+          1,
+          4,
+          68,
+          85,
+          115,
+          166,
+          249,
+          346,
+          366,
+          388,
+          426,
+          453,
+          480,
+          496,
+          566
+        ],
+        "xi": [
+          68,
+          85,
+          115,
+          166,
+          346,
+          366,
+          426,
+          453,
+          480,
+          496,
+          566
+        ],
+        "captain": 166,
+        "vice": 346,
+        "transfers_in": [],
+        "transfers_out": [],
+        "hits": 0,
+        "bank_after": 7,
+        "objective": 0.0,
+        "free_transfers_banked": 3,
+        "free_transfers_after": 4
+      },
+      {
+        "squad": [
+          1,
+          4,
+          68,
+          85,
+          115,
+          166,
+          249,
+          346,
+          366,
+          388,
+          426,
+          453,
+          480,
+          496,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          85,
+          115,
+          166,
+          249,
+          346,
+          388,
+          426,
+          453,
+          480
+        ],
+        "captain": 426,
+        "vice": 346,
+        "transfers_in": [],
+        "transfers_out": [],
+        "hits": 0,
+        "bank_after": 7,
+        "objective": 0.0,
+        "free_transfers_banked": 4,
+        "free_transfers_after": 5
+      },
+      {
+        "squad": [
+          1,
+          4,
+          68,
+          85,
+          115,
+          166,
+          249,
+          346,
+          366,
+          388,
+          426,
+          453,
+          480,
+          496,
+          566
+        ],
+        "xi": [
+          1,
+          4,
+          68,
+          85,
+          166,
+          249,
+          346,
+          388,
+          426,
+          453,
+          480
+        ],
+        "captain": 426,
+        "vice": 4,
+        "transfers_in": [],
+        "transfers_out": [],
+        "hits": 0,
+        "bank_after": 7,
+        "objective": 0.0,
+        "free_transfers_banked": 5,
+        "free_transfers_after": 5
+      }
+    ]
+  },
+  "field_model": "uncalibrated",
+  "warnings": [
+    "6 held players priced at now_cost with no purchase history; the bank may be overstated"
+  ],
+  "execution": "propose_only",
+  "evidence": {
+    "measured_on": {
+      "seasons": [
+        "2023-24",
+        "2024-25",
+        "2025-26"
+      ],
+      "gameweeks": "8-38 each, 93 paired observations",
+      "harness": "pipeline/learning/backtest_decisions.py",
+      "note": "transcribed by hand from a manual run; re-run the harness after any change to the projection or the optimiser, and update these figures with it. Seasons before 2022-23 are unusable: the archive has no `starts` column, and 2022-23 only populates it from GW16"
+    },
+    "beats_doing_nothing": {
+      "verdict": "established",
+      "margin_2023_24": 411,
+      "margin_2024_25": 560,
+      "margin_2025_26": 184,
+      "note": "positive in all three seasons; pooled +12.42/GW over 93 gameweeks, se 1.91, t=+6.49"
+    },
+    "beats_greedy_transfers": {
+      "verdict": "not established",
+      "margin_2023_24": 67,
+      "margin_2024_25": 60,
+      "margin_2025_26": -66,
+      "note": "pooled +0.66/GW over 93 gameweeks, se 1.20, t=+0.55 \u2014 positive in two seasons of three. At this effect size and variance, resolving it at t=2 would need roughly 1,200 gameweeks, about 30 seasons"
+    },
+    "projection_calibration": {
+      "verdict": "established",
+      "note": "31 gameweeks, 24,265 player-weeks, coverage 1.000: every published tail within 0.0024 of realised frequency"
+    }
+  },
+  "sealed": false
+}
