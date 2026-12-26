@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T18:38:44.749953Z",
-  "n_dropped": 32,
+  "generated_at": "2026-12-26T22:26:46.702668Z",
+  "n_dropped": 55,
   "dropped_by_source": {
-    "bbc_football": 8,
-    "sky_football": 24
+    "bbc_football": 19,
+    "sky_football": 36
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 122,
+  "n_articles": 145,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
@@ -97,6 +97,354 @@
       "touches_squad": true
     },
     {
+      "digest": "1c218ba4955a2569",
+      "headline": "Doku stunner earns Manchester City win over Newcastle",
+      "summary": "Manchester City secured a hard-fought 2-1 victory over Newcastle United at St James\u2019 Park. Newcastle battled hard throughout but ultimately came away with nothing, with goals from Erling Haaland and J\u00e9r\u00e9my Doku sealing the win for the visitors. N",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/doku-stunner-earns-manchester-city-win-over-newcastle/",
+      "claimed_at": "2026-12-26T22:07:25Z",
+      "players": [
+        {
+          "element_id": 411,
+          "name": "Haaland",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "ac146d550787b124",
+      "headline": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "summary": "How Newcastle and Man City players rated following their Premier League match.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T22:00:02Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        },
+        {
+          "element_id": 411,
+          "name": "Haaland",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "4e1feece56fd0f47",
+      "headline": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T21:16:32Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "0607f405a4e3c8bf",
+      "headline": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-26T21:04:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "3b73cb24149246e7",
+      "headline": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal",
+      "summary": "Gianluigi Donnarumma throws straight to Jacob Murphy for Newcastle goal.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/watch/video/13627732/gianluigi-donnarumma-throws-straight-to-jacob-murphy-for-newcastle-goal",
+      "claimed_at": "2026-12-26T20:48:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "c6d1949df2f0b202",
+      "headline": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
+      "summary": "Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the referee's decision to force Joe Gomez off the pitch for a minute after being fouled, which led to Hull scoring their equa",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T20:47:53Z",
+      "players": [
+        {
+          "element_id": 359,
+          "name": "Gomez",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "55265c70e7bd282c",
+      "headline": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+      "summary": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.&#160;",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "claimed_at": "2026-12-26T20:35:00Z",
+      "players": [
+        {
+          "element_id": 359,
+          "name": "Gomez",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "935292be770d1da5",
+      "headline": "Iraola unhappy with referee after Liverpool draw with Hull",
+      "summary": "Liverpool boss Andoni Iraola says referee Darren England made a series of mistakes in the build-up to Hull City\u2019s equaliser in their 1-1 draw. Liverpool were temporarily reduced to ten men when Joe Gomez was instructed to leave the pitch aft",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/iraola-unhappy-with-referee-after-liverpool-draw-with-hull/",
+      "claimed_at": "2026-12-26T20:27:31Z",
+      "players": [
+        {
+          "element_id": 359,
+          "name": "Gomez",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "5d9d1252ee37cf05",
+      "headline": "The referee 'panicked' - Iraola critical over Hull equaliser",
+      "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T20:22:07Z",
+      "players": [
+        {
+          "element_id": 359,
+          "name": "Gomez",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "e596ea69a2d55ee5",
+      "headline": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+      "summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T20:21:21Z",
+      "players": [
+        {
+          "element_id": 223,
+          "name": "Mateta",
+          "club": "CRY",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "82f0fd02d2df5212",
+      "headline": "Gomez unsure why he was asked to leave pitch",
+      "summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T20:19:36Z",
+      "players": [
+        {
+          "element_id": 359,
+          "name": "Gomez",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "678fa8d9b55eebe6",
+      "headline": "Redknapp analyses Hull's controversial equaliser after Gomez told to leave pitch",
+      "summary": "Jamie Redknapp analyses Hull's controversial equaliser after Liverpool's Joe Gomez told to leave pitch.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/watch/video/13627720/jamie-redknapp-analyses-hulls-controversial-equaliser-after-joe-gomez-told-to-leave-pitch",
+      "claimed_at": "2026-12-26T19:49:00Z",
+      "players": [
+        {
+          "element_id": 359,
+          "name": "Gomez",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "471386bee6600c2a",
+      "headline": "Contentious Hull equaliser sees Liverpool draw",
+      "summary": "Highlights of the Premier League match between Hull and Liverpool.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/watch/video/13627714/hull-1-1-liverpool-premier-league-highlights",
+      "claimed_at": "2026-12-26T19:36:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "60fa3f6586d2e225",
+      "headline": "Newcastle v Man City team news: Cherki benched, Burn fit",
+      "summary": "Newcastle are unchanged, while Man City make two alterations The post Newcastle v Man City team news: Cherki benched, Burn fit appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/26/newcastle-v-man-city-team-news-cherki-benched-burn-fit",
+      "claimed_at": "2026-12-26T19:35:00Z",
+      "players": [
+        {
+          "element_id": 399,
+          "name": "Cherki",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "fb4c5523bf71e875",
+      "headline": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T19:34:43Z",
+      "players": [
+        {
+          "element_id": 369,
+          "name": "Ngumoha",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f87486c2393139c8",
+      "headline": "Liverpool held as Hull City maintain impressive unbeaten home record",
+      "summary": "Liverpool were held to a 1-1 draw by Hull City at the MKM Stadium on as John Egan cancelled out Alexis Mac Allister\u2019s opener. Andoni Iraola\u2019s side were unable to build on their 2-1 victory over Tottenham last weekend, while Hull ma",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/liverpool-held-as-hull-city-maintain-impressive-unbeaten-home-record/",
+      "claimed_at": "2026-12-26T19:32:44Z",
+      "players": [
+        {
+          "element_id": 372,
+          "name": "Mac Allister",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "6dd63eef7bb9bccc",
+      "headline": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T19:22:15Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "df3aa01433d0e4e6",
+      "headline": "Defeat to Brighton \u2018hard to accept\u2019 says Arbeloa as pressure mounts on Fulham boss",
+      "summary": "Fulham boss \u00c1lvaro Arbeloa described his side\u2019s 4-0 defeat to Brighton as their worst performance of the season and says supporters deserve better. The Cottagers suffered a heavy defeat at Craven Cottage on Boxing Day",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/defeat-to-brighton-hard-to-accept-says-arbeloa-as-pressure-mounts-on-fulham-boss/",
+      "claimed_at": "2026-12-26T18:59:15Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "29e550fff167c798",
+      "headline": "Hurzeler hails \u2018special\u2019 Brighton star after thrashing Fulham",
+      "summary": "Brighton boss Fabian Hurzeler says Jack Hinshelwood has &#8220;something special&#8221; about him after the midfielder scored twice in his side\u2019s 4-0 win over Fulham. Hurzeler praised Hinshelwood\u2019s desire to get into goalscoring positions",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/hurzeler-hails-special-brighton-star-after-thrashing-fulham/",
+      "claimed_at": "2026-12-26T18:50:27Z",
+      "players": [
+        {
+          "element_id": 123,
+          "name": "Hinshelwood",
+          "club": "BHA",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "f4eb6bede0e3d34b",
       "headline": "Le Bris praises resolute Sunderland \u2013 but confirms another injury blow after beating Everton",
       "summary": "Sunderland boss R\u00e9gis Le Bris has confirmed Thomas Meunier is facing a spell on the sidelines after suffering a muscle injury. The experienced defender has added to Sunderland\u2019s lengthy injury list, though D",
@@ -181,6 +529,42 @@
       "touches_squad": false
     },
     {
+      "digest": "be7d925ae62e7c6e",
+      "headline": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+      "summary": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+      "claimed_at": "2026-12-26T18:07:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "2c3f4f47ee6d38a6",
+      "headline": "Man City beat Newcastle despite Donnarumma error LIVE on Sky!",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+      "claimed_at": "2026-12-26T18:05:00Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "9a0f994c474228ea",
       "headline": "Newcastle vs Man City team news LIVE!",
       "summary": null,
@@ -188,6 +572,24 @@
       "tier": 3,
       "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
       "claimed_at": "2026-12-26T18:05:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "b0f43c46c3035228",
+      "headline": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "claimed_at": "2026-12-26T18:00:00Z",
       "players": [
         {
           "element_id": 0,
@@ -625,24 +1027,6 @@
       "touches_squad": false
     },
     {
-      "digest": "d4260cdb5c4b3445",
-      "headline": "Howler! Comical Leeds own goal puts Villa two up LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
-      "claimed_at": "2026-12-26T11:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "7a974de25df37659",
       "headline": "Crystal Palace v Arsenal predicted line-ups + FPL team news",
       "summary": "Team form, absentees and our predicted XIs The post Crystal Palace v Arsenal predicted line-ups + FPL team news appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -823,24 +1207,6 @@
       "touches_squad": false
     },
     {
-      "digest": "f7b4fbec90f10542",
-      "headline": "Spurs latest: 'Forwards need Maddison levels of confidence,' says De Zerbi",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-26T08:28:00Z",
-      "players": [
-        {
-          "element_id": 515,
-          "name": "Maddison",
-          "club": "TOT",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "4bb8b54124035b1e",
       "headline": "The reasons behind Liverpool's curious running stats",
       "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
@@ -884,60 +1250,6 @@
       "tier": 3,
       "url": "https://www.fantasyfootballscout.co.uk/2026/12/25/fpl-gameweek-17-scout-picks-brentford-triple-up",
       "claimed_at": "2026-12-25T19:55:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "02dfb4130ab7d97c",
-      "headline": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-      "claimed_at": "2026-12-25T16:35:00Z",
-      "players": [
-        {
-          "element_id": 223,
-          "name": "Mateta",
-          "club": "CRY",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "4428c6c1143ed231",
-      "headline": "Aston Villa latest: Buendia pens new Villa deal",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-25T10:03:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "e23d29c33322ef11",
-      "headline": "Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-25T09:45:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1003,24 +1315,6 @@
       "touches_squad": false
     },
     {
-      "digest": "3cd33d31e135c76f",
-      "headline": "Man Utd latest: Pochettino outlines need for 'warriors' in January",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-24T15:30:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "b48894ae1d4810b4",
       "headline": "Arbeloa backs Fulham duo amid uncertainty over their futures",
       "summary": "Fulham boss Alvaro Arbeloa insists everyone in his squad will get their chance over the coming weeks amid questions over the futures of Emile Smith-Rowe and Kevin. Smith-Rowe has found opportunities limited in recent weeks but Arbeloa says",
@@ -1057,24 +1351,6 @@
       "touches_squad": false
     },
     {
-      "digest": "884ac1071c489ca8",
-      "headline": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
-      "summary": "Rock bottom. It has been said so often. New low. Old clich&#233;. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team?",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
-      "claimed_at": "2026-12-24T13:30:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "6f50cea2f4fd81e2",
       "headline": "Richarlison departs Spurs to join Trabzonspor in \u00a310m deal",
       "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to \u00a310m on 1 January.",
@@ -1093,24 +1369,6 @@
       "touches_squad": false
     },
     {
-      "digest": "cc8474b655ce0d4a",
-      "headline": "Spurs latest: Richarlison exit makes it four years in a row top scorer leaves",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-24T13:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "0cc3dac366d64b57",
       "headline": "Barry to remain with England as Ipswich move off",
       "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
@@ -1118,24 +1376,6 @@
       "tier": 3,
       "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
       "claimed_at": "2026-12-24T12:59:24Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "fca30e0763340707",
-      "headline": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-24T12:20:00Z",
       "players": [
         {
           "element_id": 0,
@@ -1177,42 +1417,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "b0b786a770b5fa76",
-      "headline": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "claimed_at": "2026-12-24T12:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "9a867ad84553e02f",
-      "headline": "Chelsea latest: Penders signs contract extension",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-24T11:38:00Z",
-      "players": [
-        {
-          "element_id": 560,
-          "name": "Penders",
-          "club": "CHE",
           "held": false
         }
       ],
@@ -1315,36 +1519,6 @@
       "touches_squad": false
     },
     {
-      "digest": "9d05d42787c93aef",
-      "headline": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
-      "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-23T15:34:40Z",
-      "players": [
-        {
-          "element_id": 360,
-          "name": "Bradley",
-          "club": "LIV",
-          "held": false
-        },
-        {
-          "element_id": 363,
-          "name": "Leoni",
-          "club": "LIV",
-          "held": false
-        },
-        {
-          "element_id": 380,
-          "name": "Ekitik\u00e9",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "fa9ae0501dfed976",
       "headline": "Newcastle defender a \u2018big question mark\u2019 for Man City match",
       "summary": "Newcastle United defender Dan Burn is a doubt for the Boxing Day clash with Manchester City because of the ankle injury he suffered in the win at Brentford. Magpies boss Matthias Jaissle says there is still a \u201cbig question mark\u201d over whethe",
@@ -1352,24 +1526,6 @@
       "tier": 2,
       "url": "https://hayters.com/newcastle-defender-a-big-question-mark-for-man-city-match/",
       "claimed_at": "2026-12-23T15:13:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "03050b8900a7e19f",
-      "headline": "Northampton sign son of former Arsenal midfielder Edu",
-      "summary": "Northampton Town sign midfielder Luigi Gaspar, the son of former Arsenal player and technical director Edu, on a contract until the end of the season.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-23T15:02:17Z",
       "players": [
         {
           "element_id": 0,
@@ -1531,30 +1687,6 @@
       "touches_squad": false
     },
     {
-      "digest": "213b07885d6b191e",
-      "headline": "Maresca happy with Donnarumma despite mistakes",
-      "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-23T13:06:21Z",
-      "players": [
-        {
-          "element_id": 384,
-          "name": "Donnarumma",
-          "club": "MCI",
-          "held": false
-        },
-        {
-          "element_id": 587,
-          "name": "Rulli",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "4d0c8b9b75546e17",
       "headline": "Concussion - Expected back 29 Dec",
       "summary": null,
@@ -1567,150 +1699,6 @@
           "element_id": 280,
           "name": "Coyle",
           "club": "HUL",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "38b75ce7af3c497c",
-      "headline": "Palmer's mansion burgled as Chelsea played Villa",
-      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-23T10:14:32Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "c56ff6aec26f527a",
-      "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
-      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-23T06:57:24Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d4918f7837a5ac37",
-      "headline": "Sunderland want Amad return - Wednesday's gossip",
-      "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-22T21:18:22Z",
-      "players": [
-        {
-          "element_id": 431,
-          "name": "Amad",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "9530b1ce337ace71",
-      "headline": "Ipswich close to appointing England assistant Barry",
-      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-22T20:19:51Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "8fd4384c6180ab4e",
-      "headline": "Man Utd consider move for England striker Toney",
-      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-22T19:46:42Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "e96276c39c1a7489",
-      "headline": "Kerr to rejoin Chelsea - just six months after leaving",
-      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-22T19:28:20Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "41a8f303213df8e7",
-      "headline": "Scotland forward Davidson to join Tottenham",
-      "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-22T14:43:21Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f95c82304c1fd141",
-      "headline": "Richarlison agrees to join Trabzonspor from Tottenham",
-      "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-22T13:27:14Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
           "held": false
         }
       ],
