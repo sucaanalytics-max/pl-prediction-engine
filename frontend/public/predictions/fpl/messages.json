@@ -1,7 +1,695 @@
 {
-  "generated_at": "2026-12-22T15:44:32.679860Z",
-  "n_messages": 238,
+  "generated_at": "2026-12-26T09:36:54.530703Z",
+  "n_messages": 253,
   "messages": [
+    {
+      "id": "gw17-decision-owner",
+      "gameweek": 17,
+      "kind": "decision",
+      "severity": "info",
+      "title": "GW17 \u2014 owner team ready",
+      "body": "4 transfer(s), 0 hit(s) taken. Deadline in 1.4 hours. Nothing has been submitted for you \u2014 the agent has no write access to FPL by design.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "gameweek": 17,
+        "entry_label": "owner",
+        "objective": "season",
+        "generated_at": "2026-12-26T09:36:54.440013Z",
+        "deadline": "2026-12-26T11:00:00Z",
+        "xp_snapshot": {
+          "1": 3.7769,
+          "4": 5.1149,
+          "26": 5.1967,
+          "85": 5.0424,
+          "105": 3.181,
+          "106": 5.503,
+          "112": 3.5083,
+          "124": 4.1237,
+          "166": 4.1019,
+          "173": 2.5731,
+          "249": 4.3419,
+          "366": 4.0459,
+          "411": 5.5647,
+          "426": 5.8843,
+          "453": 4.085,
+          "480": 4.7575,
+          "496": 3.0643,
+          "504": 3.9912,
+          "566": 3.5036
+        },
+        "decision": {
+          "plan": {
+            "squad": [
+              1,
+              4,
+              26,
+              85,
+              106,
+              124,
+              166,
+              173,
+              366,
+              426,
+              453,
+              480,
+              496,
+              504,
+              566
+            ],
+            "xi": [
+              1,
+              4,
+              26,
+              85,
+              106,
+              124,
+              366,
+              426,
+              453,
+              480,
+              504
+            ],
+            "captain": 426,
+            "vice": 106,
+            "transfers_in": [
+              26,
+              85,
+              106,
+              426
+            ],
+            "transfers_out": [
+              105,
+              112,
+              249,
+              411
+            ],
+            "hits": 0,
+            "bank_after": 8,
+            "objective": 0.0,
+            "free_transfers_banked": 0,
+            "free_transfers_after": 1
+          },
+          "n_draws": 10000,
+          "mean_points": 58.1916,
+          "sd_points": 15.3701,
+          "objective": 58.1916,
+          "quantiles": {
+            "q10": 39.0,
+            "q25": 47.0,
+            "q50": 57.0,
+            "q75": 68.0,
+            "q90": 79.0,
+            "q99": 98.0
+          },
+          "tails": {
+            "p_ge_40": 0.8929,
+            "p_ge_50": 0.6961,
+            "p_ge_60": 0.4361,
+            "p_ge_70": 0.2221,
+            "p_ge_80": 0.0945,
+            "p_ge_90": 0.0304
+          },
+          "autosub_rate": 0.1562,
+          "vice_rate": 0.0196
+        },
+        "optimism_gap": 0.0163,
+        "credible_margin": true,
+        "pool": {
+          "n_candidates": 580,
+          "n_excluded": 106,
+          "excluded_by_reason": {
+            "status_u": 106
+          },
+          "held_missing_purchase_price": [
+            1,
+            4,
+            173,
+            249,
+            411,
+            566
+          ],
+          "price_uncertain": true,
+          "n_zero_xp": 80
+        },
+        "horizon": {
+          "eval_horizon": 8,
+          "transfer_horizon": 6,
+          "provisional": [
+            {
+              "squad": [
+                1,
+                4,
+                26,
+                85,
+                106,
+                115,
+                124,
+                166,
+                173,
+                366,
+                426,
+                453,
+                480,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                26,
+                85,
+                106,
+                115,
+                166,
+                366,
+                426,
+                453,
+                480
+              ],
+              "captain": 426,
+              "vice": 106,
+              "transfers_in": [
+                115
+              ],
+              "transfers_out": [
+                504
+              ],
+              "hits": 0,
+              "bank_after": 3,
+              "objective": 0.0,
+              "free_transfers_banked": 0,
+              "free_transfers_after": 1
+            },
+            {
+              "squad": [
+                1,
+                4,
+                26,
+                85,
+                106,
+                115,
+                124,
+                166,
+                173,
+                366,
+                426,
+                453,
+                480,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                26,
+                85,
+                106,
+                115,
+                124,
+                366,
+                426,
+                453,
+                480
+              ],
+              "captain": 26,
+              "vice": 4,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 3,
+              "objective": 0.0,
+              "free_transfers_banked": 1,
+              "free_transfers_after": 2
+            },
+            {
+              "squad": [
+                1,
+                4,
+                26,
+                85,
+                106,
+                115,
+                124,
+                166,
+                173,
+                366,
+                426,
+                453,
+                480,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                26,
+                115,
+                124,
+                166,
+                173,
+                366,
+                426,
+                453,
+                480
+              ],
+              "captain": 426,
+              "vice": 4,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 3,
+              "objective": 0.0,
+              "free_transfers_banked": 2,
+              "free_transfers_after": 3
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                166,
+                173,
+                346,
+                366,
+                426,
+                453,
+                480,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                166,
+                346,
+                366,
+                426,
+                453,
+                566
+              ],
+              "captain": 68,
+              "vice": 366,
+              "transfers_in": [
+                68,
+                346
+              ],
+              "transfers_out": [
+                26,
+                124
+              ],
+              "hits": 0,
+              "bank_after": 4,
+              "objective": 0.0,
+              "free_transfers_banked": 1,
+              "free_transfers_after": 2
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                166,
+                173,
+                346,
+                366,
+                426,
+                453,
+                480,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                166,
+                346,
+                366,
+                426,
+                480
+              ],
+              "captain": 426,
+              "vice": 346,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 4,
+              "objective": 0.0,
+              "free_transfers_banked": 2,
+              "free_transfers_after": 3
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                166,
+                173,
+                346,
+                366,
+                426,
+                453,
+                480,
+                496,
+                566
+              ],
+              "xi": [
+                4,
+                68,
+                85,
+                106,
+                166,
+                346,
+                366,
+                426,
+                480,
+                496,
+                566
+              ],
+              "captain": 166,
+              "vice": 106,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 4,
+              "objective": 0.0,
+              "free_transfers_banked": 3,
+              "free_transfers_after": 4
+            },
+            {
+              "squad": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                166,
+                173,
+                346,
+                366,
+                426,
+                453,
+                480,
+                496,
+                566
+              ],
+              "xi": [
+                1,
+                4,
+                68,
+                85,
+                106,
+                115,
+                166,
+                346,
+                426,
+                453,
+                480
+              ],
+              "captain": 426,
+              "vice": 346,
+              "transfers_in": [],
+              "transfers_out": [],
+              "hits": 0,
+              "bank_after": 4,
+              "objective": 0.0,
+              "free_transfers_banked": 4,
+              "free_transfers_after": 5
+            }
+          ]
+        },
+        "field_model": "uncalibrated",
+        "warnings": [
+          "6 held players priced at now_cost with no purchase history; the bank may be overstated"
+        ],
+        "execution": "propose_only",
+        "evidence": {
+          "measured_on": {
+            "seasons": [
+              "2023-24",
+              "2024-25",
+              "2025-26"
+            ],
+            "gameweeks": "8-38 each, 93 paired observations",
+            "harness": "pipeline/learning/backtest_decisions.py",
+            "note": "transcribed by hand from a manual run; re-run the harness after any change to the projection or the optimiser, and update these figures with it. Seasons before 2022-23 are unusable: the archive has no `starts` column, and 2022-23 only populates it from GW16"
+          },
+          "beats_doing_nothing": {
+            "verdict": "established",
+            "margin_2023_24": 411,
+            "margin_2024_25": 560,
+            "margin_2025_26": 184,
+            "note": "positive in all three seasons; pooled +12.42/GW over 93 gameweeks, se 1.91, t=+6.49"
+          },
+          "beats_greedy_transfers": {
+            "verdict": "not established",
+            "margin_2023_24": 67,
+            "margin_2024_25": 60,
+            "margin_2025_26": -66,
+            "note": "pooled +0.66/GW over 93 gameweeks, se 1.20, t=+0.55 \u2014 positive in two seasons of three. At this effect size and variance, resolving it at t=2 would need roughly 1,200 gameweeks, about 30 seasons"
+          },
+          "projection_calibration": {
+            "verdict": "established",
+            "note": "31 gameweeks, 24,265 player-weeks, coverage 1.000: every published tail within 0.0024 of realised frequency"
+          }
+        },
+        "sealed": true
+      }
+    },
+    {
+      "id": "gw17-warning-owner-0",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 caveat on the owner team",
+      "body": "6 held players priced at now_cost with no purchase history; the bank may be overstated",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {}
+    },
+    {
+      "id": "gw17-warning-availability-conflict-82",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: fantasyfootballscout says \"FPL notes: Kelleher ban, Thiago close + more Barnes joy\\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,\" (2026-12-20T10:30:00Z) while bbc_football says \"Could Valdimarsson have saved Barnes' free-kick?\\nMatch of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.\" (2026-12-20T00:01:33Z), sky_football says \"Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red\\nHarvey Barnes' double helped Newcastle to a 4-1 turnaround win at 10-man Brentford, who had led 1-0 before Caoimhin Kelleher's red card.\" (2026-12-19T14:20:00Z). Used the more conservative \"FPL notes: Kelleher ban, Thiago close + more Barnes joy\\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 82,
+        "claim_type": "unparsed_news",
+        "value": "FPL notes: Kelleher ban, Thiago close + more Barnes joy\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,",
+        "detail": "unparsed_news: fantasyfootballscout says \"FPL notes: Kelleher ban, Thiago close + more Barnes joy\\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,\" (2026-12-20T10:30:00Z) while bbc_football says \"Could Valdimarsson have saved Barnes' free-kick?\\nMatch of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.\" (2026-12-20T00:01:33Z), sky_football says \"Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red\\nHarvey Barnes' double helped Newcastle to a 4-1 turnaround win at 10-man Brentford, who had led 1-0 before Caoimhin Kelleher's red card.\" (2026-12-19T14:20:00Z). Used the more conservative \"FPL notes: Kelleher ban, Thiago close + more Barnes joy\\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-185",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: bbc_football says \"Coventry earn late point to extend Bournemouth's winless run\\nSubstitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.\" (2026-12-19T20:00:40Z) while sky_football says \"Sakamoto's late header earns Coventry crucial point at Bournemouth\\nTatsuhiro Sakamoto's late header earned Coventry City a hard-fought 1-1 draw at Bournemouth as Marco Rose's side's winless run stretched to six matches in all competitions.\" (2026-12-19T17:00:00Z). Used the more conservative \"Coventry earn late point to extend Bournemouth's winless run\\nSubstitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 185,
+        "claim_type": "unparsed_news",
+        "value": "Coventry earn late point to extend Bournemouth's winless run\nSubstitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+        "detail": "unparsed_news: bbc_football says \"Coventry earn late point to extend Bournemouth's winless run\\nSubstitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.\" (2026-12-19T20:00:40Z) while sky_football says \"Sakamoto's late header earns Coventry crucial point at Bournemouth\\nTatsuhiro Sakamoto's late header earned Coventry City a hard-fought 1-1 draw at Bournemouth as Marco Rose's side's winless run stretched to six matches in all competitions.\" (2026-12-19T17:00:00Z). Used the more conservative \"Coventry earn late point to extend Bournemouth's winless run\\nSubstitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-346",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: fantasyfootballscout says 'FPL notes: Calvert-Lewin in form + another Leeds clean sheet\\nNotes from Leeds 3-0 Fulham The post FPL notes: Calvert-Lewin in form + another Leeds clean sheet appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.' (2026-12-21T15:30:00Z) while bbc_football says 'Calvert-Lewin at the double as Leeds see off 10-man Fulham\\nDominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.' (2026-12-19T20:00:31Z), sky_football says \"Calvert-Lewin scores twice to help Leeds beat 10-man Fulham\\nFREE TO WATCH: Highlights from Leeds United's match against Fulham in the Premier League.\" (2026-12-19T17:24:00Z). Used the more conservative 'FPL notes: Calvert-Lewin in form + another Leeds clean sheet\\nNotes from Leeds 3-0 Fulham The post FPL notes: Calvert-Lewin in form + another Leeds clean sheet appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.'. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 346,
+        "claim_type": "unparsed_news",
+        "value": "FPL notes: Calvert-Lewin in form + another Leeds clean sheet\nNotes from Leeds 3-0 Fulham The post FPL notes: Calvert-Lewin in form + another Leeds clean sheet appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+        "detail": "unparsed_news: fantasyfootballscout says 'FPL notes: Calvert-Lewin in form + another Leeds clean sheet\\nNotes from Leeds 3-0 Fulham The post FPL notes: Calvert-Lewin in form + another Leeds clean sheet appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.' (2026-12-21T15:30:00Z) while bbc_football says 'Calvert-Lewin at the double as Leeds see off 10-man Fulham\\nDominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.' (2026-12-19T20:00:31Z), sky_football says \"Calvert-Lewin scores twice to help Leeds beat 10-man Fulham\\nFREE TO WATCH: Highlights from Leeds United's match against Fulham in the Premier League.\" (2026-12-19T17:24:00Z). Used the more conservative 'FPL notes: Calvert-Lewin in form + another Leeds clean sheet\\nNotes from Leeds 3-0 Fulham The post FPL notes: Calvert-Lewin in form + another Leeds clean sheet appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.'.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-453",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: fantasyfootballscout says \"FPL notes: Kelleher ban, Thiago close + more Barnes joy\\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,\" (2026-12-20T10:30:00Z) while bbc_football says \"Could Valdimarsson have saved Barnes' free-kick?\\nMatch of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.\" (2026-12-20T00:01:33Z), sky_football says 'Barnes brace helps Newcastle demolish Brentford\\nHighlights from the Premier League match between Brentford and Newcastle United.' (2026-12-19T17:15:00Z). Used the more conservative \"FPL notes: Kelleher ban, Thiago close + more Barnes joy\\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 453,
+        "claim_type": "unparsed_news",
+        "value": "FPL notes: Kelleher ban, Thiago close + more Barnes joy\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,",
+        "detail": "unparsed_news: fantasyfootballscout says \"FPL notes: Kelleher ban, Thiago close + more Barnes joy\\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,\" (2026-12-20T10:30:00Z) while bbc_football says \"Could Valdimarsson have saved Barnes' free-kick?\\nMatch of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.\" (2026-12-20T00:01:33Z), sky_football says 'Barnes brace helps Newcastle demolish Brentford\\nHighlights from the Premier League match between Brentford and Newcastle United.' (2026-12-19T17:15:00Z). Used the more conservative \"FPL notes: Kelleher ban, Thiago close + more Barnes joy\\nNewcastle United's resurgence continued with a fourth win in five Gameweeks on Saturday. In beating Brentford 4-1 in ... The post FPL notes: Kelleher ban, Thiago close + more Barnes joy appeared first on Best FPL Tips, Advice, Team News, Picks,\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-69",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 100 (2026-12-19T17:00:06.677630Z) while fpl_news_parse says 75 (2026-12-19T17:00:06.677630Z). Used the more conservative 75. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 69,
+        "claim_type": "chance_of_playing",
+        "value": 75,
+        "detail": "chance_of_playing: fpl_bootstrap says 100 (2026-12-19T17:00:06.677630Z) while fpl_news_parse says 75 (2026-12-19T17:00:06.677630Z). Used the more conservative 75.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-447",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 100 (2026-12-19T15:00:06.672160Z) while fpl_news_parse says 75 (2026-12-19T15:00:06.672160Z). Used the more conservative 75. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 447,
+        "claim_type": "chance_of_playing",
+        "value": 75,
+        "detail": "chance_of_playing: fpl_bootstrap says 100 (2026-12-19T15:00:06.672160Z) while fpl_news_parse says 75 (2026-12-19T15:00:06.672160Z). Used the more conservative 75.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-360",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: bbc_football says \"Ekitike, Bradley recovery 'slower than expected' - Iraola\\nAndoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.\" (2026-12-23T15:34:40Z) while sky_football says \"'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal\\nJames Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.\" (2026-12-19T20:20:00Z). Used the more conservative \"Ekitike, Bradley recovery 'slower than expected' - Iraola\\nAndoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 360,
+        "claim_type": "unparsed_news",
+        "value": "Ekitike, Bradley recovery 'slower than expected' - Iraola\nAndoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
+        "detail": "unparsed_news: bbc_football says \"Ekitike, Bradley recovery 'slower than expected' - Iraola\\nAndoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.\" (2026-12-23T15:34:40Z) while sky_football says \"'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal\\nJames Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.\" (2026-12-19T20:20:00Z). Used the more conservative \"Ekitike, Bradley recovery 'slower than expected' - Iraola\\nAndoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-627",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: bbc_football says \"Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi\\nTottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.\" (2026-12-19T20:41:48Z) while sky_football says \"'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal\\nJames Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.\" (2026-12-19T20:20:00Z). Used the more conservative \"Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi\\nTottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.\". Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 627,
+        "claim_type": "unparsed_news",
+        "value": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi\nTottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+        "detail": "unparsed_news: bbc_football says \"Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi\\nTottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.\" (2026-12-19T20:41:48Z) while sky_football says \"'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal\\nJames Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.\" (2026-12-19T20:20:00Z). Used the more conservative \"Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi\\nTottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.\".",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-223",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-12-20T16:00:07.049290Z) while fpl_news_parse says 75 (2026-12-20T16:00:07.049290Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 223,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-12-20T16:00:07.049290Z) while fpl_news_parse says 75 (2026-12-20T16:00:07.049290Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-305",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 100 (2026-12-20T15:00:06.505920Z) while fpl_news_parse says 75 (2026-12-20T15:00:06.505920Z). Used the more conservative 75. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 305,
+        "claim_type": "chance_of_playing",
+        "value": 75,
+        "detail": "chance_of_playing: fpl_bootstrap says 100 (2026-12-20T15:00:06.505920Z) while fpl_news_parse says 75 (2026-12-20T15:00:06.505920Z). Used the more conservative 75.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-552",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-12-20T13:30:07.153216Z) while fpl_news_parse says 75 (2026-12-20T13:30:07.153216Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 552,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-12-20T13:30:07.153216Z) while fpl_news_parse says 75 (2026-12-20T13:30:07.153216Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-643",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "chance_of_playing: fpl_bootstrap says 0 (2026-12-20T16:00:07.509779Z) while fpl_news_parse says 75 (2026-12-20T16:00:07.509779Z). Used the more conservative 0. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 643,
+        "claim_type": "chance_of_playing",
+        "value": 0,
+        "detail": "chance_of_playing: fpl_bootstrap says 0 (2026-12-20T16:00:07.509779Z) while fpl_news_parse says 75 (2026-12-20T16:00:07.509779Z). Used the more conservative 0.",
+        "applied": false
+      }
+    },
+    {
+      "id": "gw17-warning-availability-conflict-369",
+      "gameweek": 17,
+      "kind": "warning",
+      "severity": "warning",
+      "title": "GW17 \u2014 sources disagree on a player's availability",
+      "body": "unparsed_news: sky_football says 'Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest' (2026-12-23T14:55:00Z) while bbc_football says \"Bayern confident of Ngumoha deal - Monday's gossip\\nBayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.\" (2026-12-20T22:48:41Z). Used the more conservative 'Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest'. Neither stored reading was used: the projection took FPL's live fields, which outrank stored claims.",
+      "created_at": "2026-12-26T09:36:54.530703Z",
+      "detail": {
+        "element_id": 369,
+        "claim_type": "unparsed_news",
+        "value": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
+        "detail": "unparsed_news: sky_football says 'Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest' (2026-12-23T14:55:00Z) while bbc_football says \"Bayern confident of Ngumoha deal - Monday's gossip\\nBayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.\" (2026-12-20T22:48:41Z). Used the more conservative 'Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest'.",
+        "applied": false
+      }
+    },
     {
       "id": "gw16-status-settled",
       "gameweek": 16,
