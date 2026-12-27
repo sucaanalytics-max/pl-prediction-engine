@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T01:47:44.184875Z",
-  "n_dropped": 69,
+  "generated_at": "2026-12-27T08:16:49.053941Z",
+  "n_dropped": 73,
   "dropped_by_source": {
     "bbc_football": 26,
     "hayters": 4,
-    "sky_football": 39
+    "sky_football": 43
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 159,
+  "n_articles": 163,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
@@ -144,6 +144,78 @@
         }
       ],
       "touches_squad": true
+    },
+    {
+      "digest": "4b264d338b876edc",
+      "headline": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "summary": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "claimed_at": "2026-12-27T07:10:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "72431638e0b10877",
+      "headline": "Lampard offers Alonso backing ahead of Chelsea reunion",
+      "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+      "claimed_at": "2026-12-27T07:06:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "6a72faa5c18c9031",
+      "headline": "Magical Manzambi produces again as Fulham push self-destruct button",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "claimed_at": "2026-12-27T07:03:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "1b70cf803c2fd401",
+      "headline": "FPL notes: Rose on benching Evanilson + if he\u2019ll start in Gameweek 18",
+      "summary": "Plus, Rayan 'OOP' again, a Bournemouth defender ban and DefCons for Jan Paul van Hecke The post FPL notes: Rose on benching Evanilson + if he'll start in Gameweek 18 appeared first on Best FPL Tips, Advice, Team News, Picks, and S",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-rose-on-benching-evanilson-if-hell-start-in-gameweek-18",
+      "claimed_at": "2026-12-27T06:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "eef477e48e4cb67d",
@@ -374,6 +446,24 @@
           "element_id": 344,
           "name": "Gruev",
           "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "144e83b78e689054",
+      "headline": "Ineligible to face parent club - Expected back 1 Jan",
+      "summary": null,
+      "source": "fpl_news_parse",
+      "tier": 1,
+      "url": null,
+      "claimed_at": "2026-12-26T22:30:05.992933Z",
+      "players": [
+        {
+          "element_id": 238,
+          "name": "Grealish",
+          "club": "EVE",
           "held": false
         }
       ],
@@ -1064,24 +1154,6 @@
       "touches_squad": false
     },
     {
-      "digest": "d6eba5adb81bd80d",
-      "headline": "Maddison lifts Spurs above Bournemouth",
-      "summary": "James Maddison struck the only goal of the match as Spurs ended their four-game winless run with a 1-0 victory over Bournemouth to leapfrog the Cherries in the Premier League.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/report/559613",
-      "claimed_at": "2026-12-26T16:55:00Z",
-      "players": [
-        {
-          "element_id": 515,
-          "name": "Maddison",
-          "club": "TOT",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "75404b19f1d66d1e",
       "headline": "Spurs earn first win in five by beating Bournemouth as Maddison scores again",
       "summary": "Tottenham ended their run of four matches without a win in the Premier League with an impressive performance at home against Bournemouth. James Maddison's effort after just 14 minutes was the difference, but it could have b",
@@ -1160,60 +1232,6 @@
       "touches_squad": false
     },
     {
-      "digest": "e3e48bea36f71c75",
-      "headline": "Pochettino wants Man Utd players to ignore transfer rumours",
-      "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-26T15:56:53Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "a7dd00688a81ad9e",
-      "headline": "Mac Allister heads Liverpool into deserved lead at Hull LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/hull-city-vs-liverpool/live/559609",
-      "claimed_at": "2026-12-26T15:55:00Z",
-      "players": [
-        {
-          "element_id": 372,
-          "name": "Mac Allister",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "464d82ca28a38c7e",
-      "headline": "Man Utd latest: Martinez could be back to face Sunderland, says Pochettino",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-26T14:55:00Z",
-      "players": [
-        {
-          "element_id": 419,
-          "name": "Martinez",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "f18a07c7dc12debe",
       "headline": "3pm team news: Evanilson benched, Brighton unchanged",
       "summary": "The Boxing Day football continues with four more Premier League matches The post 3pm team news: Evanilson benched, Brighton unchanged appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1250,24 +1268,6 @@
           "element_id": 419,
           "name": "Martinez",
           "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "10c109755bc11463",
-      "headline": "Everton vs Sunderland team news LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
-      "claimed_at": "2026-12-26T13:29:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
           "held": false
         }
       ],
