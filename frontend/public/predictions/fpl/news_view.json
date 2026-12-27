@@ -1,17 +1,66 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T22:26:46.702668Z",
-  "n_dropped": 55,
+  "generated_at": "2026-12-27T01:47:44.184875Z",
+  "n_dropped": 69,
   "dropped_by_source": {
-    "bbc_football": 19,
-    "sky_football": 36
+    "bbc_football": 26,
+    "hayters": 4,
+    "sky_football": 39
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 145,
+  "n_articles": 159,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
+    {
+      "digest": "0e02f868f6be209d",
+      "headline": "FPL notes: Wirtz, Gakpo + Barcola updates, more Isak woe",
+      "summary": "Plus, an update on Nobel Mendy as Hull deny Liverpool The post FPL notes: Wirtz, Gakpo + Barcola updates, more Isak woe appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-wirtz-gakpo-barcola-updates-more-isak-woe",
+      "claimed_at": "2026-12-27T00:40:00Z",
+      "players": [
+        {
+          "element_id": 366,
+          "name": "Wirtz",
+          "club": "LIV",
+          "held": true
+        },
+        {
+          "element_id": 367,
+          "name": "Gakpo",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 627,
+          "name": "Barcola",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": true
+    },
+    {
+      "digest": "61994468f6f00d9f",
+      "headline": "Jaissle gives update on Thiaw\u2019s injury \u2013 and insists Newcastle are on the right track despite Man City defeat",
+      "summary": "Newcastle United boss Matthias Jaissle is hopeful Malick Thiaw will be available to face Nottingham Forest after suffering a head cut during his side\u2019s 2-1 defeat to Manchester City. The def",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/jaissle-gives-update-on-thiaws-injury-and-insists-newcastle-are-on-the-right-track-despite-man-city-defeat/",
+      "claimed_at": "2026-12-26T23:09:46Z",
+      "players": [
+        {
+          "element_id": 445,
+          "name": "Thiaw",
+          "club": "NEW",
+          "held": true
+        }
+      ],
+      "touches_squad": true
+    },
     {
       "digest": "c6171443884f0a28",
       "headline": "Hull v Liverpool team news: Wirtz a sub, no van Dijk, Gakpo or Barcola",
@@ -95,6 +144,294 @@
         }
       ],
       "touches_squad": true
+    },
+    {
+      "digest": "eef477e48e4cb67d",
+      "headline": "Is the injury time out law flawed?",
+      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull Ci",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-27T00:10:58Z",
+      "players": [
+        {
+          "element_id": 359,
+          "name": "Gomez",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "81879c0bfde332fc",
+      "headline": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "summary": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-27T00:10:52Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "eca8fe8e0e57b7c7",
+      "headline": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T23:41:23Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "1b6979ec935fdceb",
+      "headline": "'You have to think to change something' - Maresca on Donnarumma error",
+      "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premie",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T23:02:03Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "3d06613d1e1d04a3",
+      "headline": "Maresca hails Man City display at Newcastle \u2013 but admits he is considering taking Donnarumma out of starting line-up after another error",
+      "summary": "Manchester City boss Enzo Maresca admits he is considering taking Gianluigi Donnarumma out of the team following another mistake from the goalkeeper in his side\u2019s",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/maresca-hails-man-city-display-at-newcastle-but-admits-he-is-considering-taking-donnarumma-out-of-starting-line-up-after-another-error/",
+      "claimed_at": "2026-12-26T22:52:03Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "597af7270350146a",
+      "headline": "Man City latest: Donnarumma deserves more respect, says Redknapp",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-26T22:42:00Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "e82587aa83f57b5c",
+      "headline": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T22:37:47Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "4fde975ea4c4c3df",
+      "headline": "Contentious Hull equaliser earns draw with Liverpool",
+      "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T22:37:30Z",
+      "players": [
+        {
+          "element_id": 359,
+          "name": "Gomez",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f9bcd1d3ff2399f2",
+      "headline": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T22:37:25Z",
+      "players": [
+        {
+          "element_id": 515,
+          "name": "Maddison",
+          "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "87e8479d80647d38",
+      "headline": "Ipswich end four-match losing streak with goalless draw against Brentford",
+      "summary": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T22:37:20Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f6393cf696ffed61",
+      "headline": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T22:37:14Z",
+      "players": [
+        {
+          "element_id": 123,
+          "name": "Hinshelwood",
+          "club": "BHA",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "b31a0fbf4d73985c",
+      "headline": "Sunderland win at Everton as pressure mounts on Moyes",
+      "summary": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T22:37:09Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "a85ff7a2cba7f027",
+      "headline": "Gruev howler condemns Leeds to defeat at Villa",
+      "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-26T22:37:06Z",
+      "players": [
+        {
+          "element_id": 344,
+          "name": "Gruev",
+          "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "cb53b69d5058b545",
+      "headline": "Arteta urges Arsenal to keep spending ambition alive despite title race lead",
+      "summary": "Mikel Arteta insists Arsenal must not allow their commanding position at the top of the Premier League to dampen their ambition in the January transfer market, believing the club should always be looking for ways to improve",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/arteta-urges-arsenal-to-keep-spending-ambition-alive-despite-title-race-lead/",
+      "claimed_at": "2026-12-26T22:30:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "5e4d2f7f57763b41",
+      "headline": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+      "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+      "claimed_at": "2026-12-26T22:24:00Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "43f6c9ac99eac9b4",
+      "headline": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+      "summary": "Highlights from the Premier League match between Newcastle and Manchester City.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+      "claimed_at": "2026-12-26T22:15:00Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "1c218ba4955a2569",
@@ -937,78 +1274,6 @@
       "touches_squad": false
     },
     {
-      "digest": "6cf9268e0e78d8a1",
-      "headline": "Spurs vs Bournemouth team news LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
-      "claimed_at": "2026-12-26T13:28:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "8bdafe00ff37e18d",
-      "headline": "Fulham vs Brighton team news LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
-      "claimed_at": "2026-12-26T12:51:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "733e543c84ff8686",
-      "headline": "Ipswich vs Brentford team news LIVE!",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
-      "claimed_at": "2026-12-26T12:50:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "6a88fc382feb708b",
-      "headline": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-      "summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-26T12:17:02Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "de9ee4a33cd5888b",
       "headline": "Aston Villa v Leeds team news: No Alysson or Gudmundsson",
       "summary": "Three changes for Villa, two for Leeds The post Aston Villa v Leeds team news: No Alysson or Gudmundsson appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1189,42 +1454,6 @@
       "touches_squad": false
     },
     {
-      "digest": "999e8ebcd42c3ef1",
-      "headline": "Why Donnarumma is struggling - and what Man City should do",
-      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-26T08:28:00Z",
-      "players": [
-        {
-          "element_id": 384,
-          "name": "Donnarumma",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "4bb8b54124035b1e",
-      "headline": "The reasons behind Liverpool's curious running stats",
-      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-26T06:25:23Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "283a8ea041feb3ee",
       "headline": "De Zerbi insists Spurs must spend in January",
       "summary": "Roberto De Zerbi says Spurs must spend money this January to compete, but remains wary that there are not many &#8220;big strikers&#8221; available. Tottenham spent over \u00a3300 million in the summer transfer window, but are yet to solve their biggest proble",
@@ -1250,42 +1479,6 @@
       "tier": 3,
       "url": "https://www.fantasyfootballscout.co.uk/2026/12/25/fpl-gameweek-17-scout-picks-brentford-triple-up",
       "claimed_at": "2026-12-25T19:55:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f4019ddfb07742c6",
-      "headline": "Arsenal back in for Vinicius Jr - Friday's gossip",
-      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-24T18:59:18Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "644d399ffad8ba5f",
-      "headline": "'Four years of highs and lows' - Richarlison leaves Spurs in \u00a310m deal",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to \u00a310m on 1 January.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-24T16:25:39Z",
       "players": [
         {
           "element_id": 0,
@@ -1351,60 +1544,6 @@
       "touches_squad": false
     },
     {
-      "digest": "6f50cea2f4fd81e2",
-      "headline": "Richarlison departs Spurs to join Trabzonspor in \u00a310m deal",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to \u00a310m on 1 January.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-24T13:10:57Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "0cc3dac366d64b57",
-      "headline": "Barry to remain with England as Ipswich move off",
-      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-24T12:59:24Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "1f4ffe1df13ee98e",
-      "headline": "Liverpool favour Fajardo as new technical director",
-      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-24T12:01:03Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "744a0a4b713ae064",
       "headline": "Spurs confirm Richarlison departure to Trabzonspor",
       "summary": "Tottenham have confirmed that Richarlison will leave the club to join Turkish side Trabzonspor on the 1st January 2027. The Brazilian cost the club \u00a360 million when he joined from Everton in 2022, but will leave for a \u20ac10 million fee with a further",
@@ -1417,24 +1556,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "a6311470f15d8e2f",
-      "headline": "Man Utd push for January Nunez deal - Thursday's gossip",
-      "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-23T21:39:20Z",
-      "players": [
-        {
-          "element_id": 231,
-          "name": "Keane",
-          "club": "EVE",
           "held": false
         }
       ],
@@ -1477,42 +1598,6 @@
           "element_id": 487,
           "name": "Dominguez",
           "club": "NFO",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d33820dc0ad9ee32",
-      "headline": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-23T15:59:43Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "a5d97bbd381c6db2",
-      "headline": "Sunderland's Brobbey suffers 'significant' injury setback",
-      "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-23T15:53:52Z",
-      "players": [
-        {
-          "element_id": 552,
-          "name": "Brobbey",
-          "club": "SUN",
           "held": false
         }
       ],
@@ -1579,24 +1664,6 @@
       "touches_squad": false
     },
     {
-      "digest": "47b42b4a2d63695e",
-      "headline": "Iraola on whether van Dijk could return for Liverpool against Hull",
-      "summary": "Liverpool boss Andoni Iraola has confirmed Virgil van Dijk remains a doubt for the game against Hull after missing training this week. The defender has yet to return to team training because of a knee problem, although Iraola says th",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/iraola-on-whether-van-dijk-could-return-for-liverpool-against-hull/",
-      "claimed_at": "2026-12-23T14:38:03Z",
-      "players": [
-        {
-          "element_id": 356,
-          "name": "Virgil",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "c26d5b7b47bf9d57",
       "headline": "Knock - 50% chance of playing",
       "summary": null,
@@ -1608,78 +1675,6 @@
         {
           "element_id": 335,
           "name": "Stach",
-          "club": "LEE",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "7f6ab105bad1037c",
-      "headline": "Alonso gives update on Chelsea pair\u2019s returns",
-      "summary": "Chelsea boss Xabi Alonso has confirmed Reece James and Jorrel Hato are not expected to return until after the festive period. James has been sidelined since September and underwent knee surgery in October, while Hato has missed Chelsea\u2019s last nine matche",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/alonso-gives-update-on-chelsea-pairs-returns/",
-      "claimed_at": "2026-12-23T14:25:08Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "28803e4789a2c145",
-      "headline": "Le Bris reveals \u2018significant\u2019 injury for Sunderland star \u2013 and provides latest updates on others",
-      "summary": "Sunderland boss Regis Le Bris has confirmed Brian Brobbey's injury is a &#8220;significant&#8221; one, with the club still waiting to discover how long the striker will be sidelined. Brobbey had recently",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/le-bris-reveals-significant-injury-for-sunderland-star-and-provides-latest-updates-on-others/",
-      "claimed_at": "2026-12-23T14:18:28Z",
-      "players": [
-        {
-          "element_id": 552,
-          "name": "Brobbey",
-          "club": "SUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "2e7e0a46e22b30f0",
-      "headline": "Leeds duo \u2018very doubtful\u2019 to feature against Aston Villa \u2013 but good news on Okafor",
-      "summary": "Leeds boss Daniel Farke says Gabriel Gudmundsson and Anton Stach are both major doubts for the game against Aston Villa. Gudmundsson is still struggling with an adductor problem, while Stach picked up a rib injury in",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/leeds-duo-very-doubtful-to-feature-against-aston-villa-but-good-news-on-okafor/",
-      "claimed_at": "2026-12-23T14:08:45Z",
-      "players": [
-        {
-          "element_id": 331,
-          "name": "Gudmundsson",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 335,
-          "name": "Stach",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 336,
-          "name": "Okafor",
-          "club": "LEE",
-          "held": false
-        },
-        {
-          "element_id": 337,
-          "name": "Aaronson",
           "club": "LEE",
           "held": false
         }
