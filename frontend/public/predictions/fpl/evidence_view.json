@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T12:08:27.917303Z",
+  "generated_at": "2026-12-27T18:04:04.115231Z",
   "gameweek": 18,
   "players": [
     {
@@ -202,6 +202,122 @@
               "value": "d",
               "claimed_at": "2026-12-26T17:30:06.817852Z",
               "observed_at": "2026-12-26T20:44:13.522675Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 1,
+      "needs_attention": false
+    },
+    {
+      "element_id": 416,
+      "player_name": "De Ligt",
+      "club": "Man Utd",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 25,
+          "rule": "tier_precedence",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "b4c7d5415ed00705",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 25,
+              "claimed_at": "2026-12-13T19:00:06.276940Z",
+              "observed_at": "2026-12-27T12:08:49.590092Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "75e0031cddd8267b",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 25,
+              "claimed_at": "2026-12-13T19:00:06.276940Z",
+              "observed_at": "2026-12-27T12:08:49.590092Z",
+              "quote": "Unspecified injury - 25% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 1,
+      "needs_attention": false
+    },
+    {
+      "element_id": 445,
+      "player_name": "Thiaw",
+      "club": "Newcastle",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "tier_precedence",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "ea530347658db8dc",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-27T08:30:06.152378Z",
+              "observed_at": "2026-12-27T12:08:49.590092Z",
+              "quote": "Head injury - 75% chance of playing",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "5c54abce8e26e7bf",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-27T08:30:06.152378Z",
+              "observed_at": "2026-12-27T12:08:49.590092Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "9d199f2a5964763f",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-27T08:30:06.152378Z",
+              "observed_at": "2026-12-27T12:08:49.590092Z",
               "quote": null,
               "url": null,
               "verdict": "won",
@@ -887,10 +1003,10 @@
     }
   ],
   "counts": {
-    "n_claims": 175,
-    "n_players_with_claims": 47,
-    "n_players_shown": 12,
+    "n_claims": 190,
+    "n_players_with_claims": 49,
+    "n_players_shown": 14,
     "n_escalations": 0,
-    "n_players_resolved": 26
+    "n_players_resolved": 28
   }
 }
