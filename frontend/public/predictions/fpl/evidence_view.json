@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T05:41:33.126684Z",
+  "generated_at": "2026-12-27T12:08:27.917303Z",
   "gameweek": 18,
   "players": [
     {
@@ -505,6 +505,63 @@
       "needs_attention": false
     },
     {
+      "element_id": 238,
+      "player_name": "Grealish",
+      "club": "Everton",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 0,
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "8f773d10d1fbacdd",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 0,
+              "claimed_at": "2026-12-26T22:30:05.992933Z",
+              "observed_at": "2026-12-27T05:42:15.498212Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "n",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "55e48448d77c7404",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "n",
+              "claimed_at": "2026-12-26T22:30:05.992933Z",
+              "observed_at": "2026-12-27T05:42:15.498212Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
+    },
+    {
       "element_id": 358,
       "player_name": "Kerkez",
       "club": "Liverpool",
@@ -830,10 +887,10 @@
     }
   ],
   "counts": {
-    "n_claims": 160,
-    "n_players_with_claims": 45,
-    "n_players_shown": 11,
+    "n_claims": 175,
+    "n_players_with_claims": 47,
+    "n_players_shown": 12,
     "n_escalations": 0,
-    "n_players_resolved": 24
+    "n_players_resolved": 26
   }
 }
