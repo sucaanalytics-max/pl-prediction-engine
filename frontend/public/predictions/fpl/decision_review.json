@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "producer_version": 1,
-  "generated_at": "2026-12-22T15:44:37.174664+00:00",
+  "generated_at": "2026-12-28T20:36:09.039042+00:00",
   "season": "2627",
-  "observations": 15,
+  "observations": 16,
   "minimum_observations": 6,
   "aggregate": {
-    "gameweeks": 15,
-    "points_forgone_on_bench": 109,
-    "foreseeable_bench_errors": 9,
-    "captain_agreement_rate": 0.6,
+    "gameweeks": 16,
+    "points_forgone_on_bench": 127,
+    "foreseeable_bench_errors": 10,
+    "captain_agreement_rate": 0.625,
     "captain_points_vs_engine": -12
   },
   "aggregate_reason": null,
@@ -1154,6 +1154,85 @@
           "kind": "cost",
           "points_forgone": 1,
           "verdict": "defensible",
+          "is_lesson": false
+        }
+      ],
+      "captain": {
+        "chosen": 411,
+        "sealed_best": 411,
+        "agreed": true,
+        "points_delta": 0
+      }
+    },
+    {
+      "gameweek": 17,
+      "sealed_at": "2026-12-26T09:35:33.266398+00:00",
+      "seconds_before_deadline": 5066.733602,
+      "sealed_universe": 519,
+      "points": 58,
+      "fpl_points_on_bench": 22,
+      "transfers": 0,
+      "hit_cost": 0,
+      "submitted_eleven": [
+        1,
+        4,
+        105,
+        124,
+        166,
+        249,
+        366,
+        411,
+        453,
+        504,
+        566
+      ],
+      "submitted_bench": [
+        496,
+        480,
+        112,
+        173
+      ],
+      "selection": {
+        "worst_starter": 105,
+        "best_bench": 480,
+        "bench_rated_higher": [
+          480,
+          112
+        ],
+        "gap": 1.5765,
+        "misordered": true
+      },
+      "bench": [
+        {
+          "bench_element": 496,
+          "starter_element": 366,
+          "kind": "cost",
+          "points_forgone": 9,
+          "verdict": "defensible",
+          "is_lesson": false
+        },
+        {
+          "bench_element": 480,
+          "starter_element": 366,
+          "kind": "cost",
+          "points_forgone": 1,
+          "verdict": "foreseeable",
+          "is_lesson": true
+        },
+        {
+          "bench_element": 112,
+          "starter_element": 366,
+          "kind": "cost",
+          "points_forgone": 8,
+          "verdict": "defensible",
+          "is_lesson": false
+        },
+        {
+          "bench_element": 173,
+          "starter_element": null,
+          "kind": "correct",
+          "points_forgone": 0,
+          "verdict": null,
           "is_lesson": false
         }
       ],
