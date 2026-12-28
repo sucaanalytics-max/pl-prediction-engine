@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T14:02:39.446309Z",
-  "n_dropped": 120,
+  "generated_at": "2026-12-28T23:48:50.430299Z",
+  "n_dropped": 117,
   "dropped_by_source": {
-    "bbc_football": 35,
+    "bbc_football": 34,
     "fantasyfootballscout": 4,
-    "hayters": 20,
-    "sky_football": 61
+    "hayters": 16,
+    "sky_football": 63
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 210,
+  "n_articles": 207,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
@@ -243,28 +243,280 @@
       "touches_squad": true
     },
     {
-      "digest": "87c11c43059f3629",
-      "headline": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
-      "summary": "Mikel Arteta has given a transfer update about his Arsenal squad, hinting he wants Kai Havertz to sign a new deal - and talked up a potential return for Ethan Nwaneri in January.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
-      "claimed_at": "2026-12-23T14:55:00Z",
+      "digest": "864c7369b935d490",
+      "headline": "De Zerbi issues update on Spurs star\u2019s fitness ahead of Brighton",
+      "summary": "Roberto De Zerbi insists that Dejan Kulusevski is still not ready to start matches for Tottenham. The Swede has not started for the club since May 2025 against Crystal Palace, the day he picked up the knee injury that kept him out for",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/de-zerbi-says-kulusevski-is-still-not-ready-to-start-matches-for-spurs/",
+      "claimed_at": "2026-12-28T22:30:00Z",
       "players": [
         {
-          "element_id": 22,
-          "name": "Nwaneri",
-          "club": "ARS",
+          "element_id": 521,
+          "name": "Kulusevski",
+          "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "96c8c5ba1905c156",
+      "headline": "Papers: Cherki considering his Man City future",
+      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+      "claimed_at": "2026-12-28T22:15:00Z",
+      "players": [
+        {
+          "element_id": 399,
+          "name": "Cherki",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f7c3013a89b5cb41",
+      "headline": "Football Daily",
+      "summary": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-28T21:55:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "749110818c25e536",
+      "headline": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-28T20:08:37Z",
+      "players": [
+        {
+          "element_id": 431,
+          "name": "Amad",
+          "club": "MUN",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "2bba38c803d922b8",
+      "headline": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-28T19:25:37Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "69bb46405a26835f",
+      "headline": "Should players be sent off for feigning injury?",
+      "summary": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+      "claimed_at": "2026-12-28T17:48:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "5a40ab17aaead81f",
+      "headline": "Forest latest: Atalanta's Ederson targeted",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "claimed_at": "2026-12-28T17:45:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "6abebc9b1f6814d4",
+      "headline": "Man Utd transfer stance could open door to Amad exit",
+      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-28T17:25:57Z",
+      "players": [
+        {
+          "element_id": 431,
+          "name": "Amad",
+          "club": "MUN",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "8b548d4d9235f124",
+      "headline": "Sunderland great Kerr dies aged 79",
+      "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2026-12-28T15:41:22Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "4f0880f521a605ec",
+      "headline": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+      "claimed_at": "2026-12-28T15:30:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "f4aa074f4b2e80d6",
+      "headline": "Nottingham Forest trio doubts to face Newcastle",
+      "summary": "Nottingham Forest boss Oliver Glasner has revealed Xaver Schlager, Daniel Munoz and Jair Cunha are all nursing knocks ahead of Wednesday\u2019s clash with Newcastle United. All three players were substituted during Sunday\u2019s 2-0 defeat to Manchester United.",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/nottingham-forest-trio-doubts-to-face-newcastle/",
+      "claimed_at": "2026-12-28T14:26:01Z",
+      "players": [
+        {
+          "element_id": 558,
+          "name": "Schlager",
+          "club": "NFO",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "eb21a1d68205e28c",
+      "headline": "De Zerbi gives updates on Marmoush and Maddison ahead of Spurs\u2019 clash with Brighton",
+      "summary": "Tottenham boss Roberto De Zerbi has confirmed Omar Marmoush will return to the squad for Tuesday\u2019s clash with Brighton. Marmoush was left out of the squad for Spurs\u2019 1-0 win over Bournemouth on Boxing Day, with De Ze",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/de-zerbi-gives-updates-on-marmoush-and-maddison-ahead-of-spurs-clash-with-brighton/",
+      "claimed_at": "2026-12-28T14:17:44Z",
+      "players": [
+        {
+          "element_id": 401,
+          "name": "Marmoush",
+          "club": "TOT",
           "held": false
         },
         {
-          "element_id": 26,
-          "name": "Havertz",
-          "club": "ARS",
-          "held": true
+          "element_id": 515,
+          "name": "Maddison",
+          "club": "TOT",
+          "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
+    },
+    {
+      "digest": "74af4b886665cd0a",
+      "headline": "Farke on Leeds duo\u2019s fitness ahead of Hull match",
+      "summary": "Leeds United boss Daniel Farke will make late decisions on the fitness of Gabriel Gudmundsson and Anton Stach ahead of Tuesday\u2019s clash with Hull City. Both players missed the 2-0 defeat to Aston Villa on Boxing Day, with Gudmundsson struggling with an",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/farke-on-leeds-duos-fitness-ahead-of-hull-match/",
+      "claimed_at": "2026-12-28T14:10:34Z",
+      "players": [
+        {
+          "element_id": 331,
+          "name": "Gudmundsson",
+          "club": "LEE",
+          "held": false
+        },
+        {
+          "element_id": 335,
+          "name": "Stach",
+          "club": "LEE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "e31aecbe6272ce41",
+      "headline": "Hull City facing major shortage for Leeds clash amid injury and suspension issues",
+      "summary": "Hull City assistant boss Dean Holden admits his side are facing a shortage of defensive options ahead of Tuesday\u2019s clash with Leeds United. Nobel Mendy is a doubt for the game, while Holden admits it is unlikely that L",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/hull-city-facing-major-shortage-for-leeds-clash-amid-injury-and-suspension-issues/",
+      "claimed_at": "2026-12-28T14:03:20Z",
+      "players": [
+        {
+          "element_id": 280,
+          "name": "Coyle",
+          "club": "HUL",
+          "held": false
+        },
+        {
+          "element_id": 282,
+          "name": "Giles",
+          "club": "HUL",
+          "held": false
+        },
+        {
+          "element_id": 586,
+          "name": "Mendy",
+          "club": "HUL",
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "b7e3b493a6cb56ac",
@@ -279,6 +531,24 @@
           "element_id": 121,
           "name": "Mitoma",
           "club": "BHA",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "491541108febb493",
+      "headline": "Man City latest: Maresca seeing signs of consistency needed for title challenge",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2026-12-28T13:30:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
           "held": false
         }
       ],
@@ -381,6 +651,24 @@
       "touches_squad": false
     },
     {
+      "digest": "3974720761c5d0c4",
+      "headline": "Why Gomez is the Premier League's most unusual player",
+      "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thi",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
+      "claimed_at": "2026-12-28T09:29:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "6ac7aabe4f27aa89",
       "headline": "Why Gomez is the Premier League's most unique player",
       "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thin",
@@ -393,6 +681,30 @@
           "element_id": 0,
           "name": null,
           "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "4c83317e8ddd4a1e",
+      "headline": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
+      "summary": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarum",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
+      "claimed_at": "2026-12-28T08:00:00Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        },
+        {
+          "element_id": 587,
+          "name": "Rulli",
+          "club": "MCI",
           "held": false
         }
       ],
@@ -939,6 +1251,24 @@
       "touches_squad": false
     },
     {
+      "digest": "ecbb0f0f56466274",
+      "headline": "Poch says Rashford Man Utd exit 'not on the table' amid Bayern interest",
+      "summary": "Mauricio Pochettino has appeared to rule out Marcus Rashord leaving Manchester United in January amid interest from Bayern Munich.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
+      "claimed_at": "2026-12-27T19:36:00Z",
+      "players": [
+        {
+          "element_id": 429,
+          "name": "Rashford",
+          "club": "MUN",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "77da35e59ab97892",
       "headline": "Pochettino 'so happy' with win over Forest",
       "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
@@ -975,78 +1305,6 @@
       "touches_squad": false
     },
     {
-      "digest": "9907e51522ec8666",
-      "headline": "Man Utd latest: Pochettino makes Rashford stance clear amid Bayern links",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-27T19:00:00Z",
-      "players": [
-        {
-          "element_id": 429,
-          "name": "Rashford",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "aa0c1f3c49c54e9f",
-      "headline": "Forest latest: Glasner takes blame for Man Utd defeat",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "claimed_at": "2026-12-27T19:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "ab87ea12b07780d7",
-      "headline": "Forest latest: Gary Neville on 'nothing performance' vs Man Utd",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "claimed_at": "2026-12-27T19:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d69fd89685312948",
-      "headline": "Man Utd latest: Gary Neville calls for TWO new defenders in January",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-27T19:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "d1171ff71e1f1fa9",
       "headline": "Palace v Arsenal team news: Calafiori + Dowman start, Konsa benched",
       "summary": "The line-ups from Gameweek 17\u2019s final match The post Palace v Arsenal team news: Calafiori + Dowman start, Konsa benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1065,84 +1323,6 @@
           "element_id": 20,
           "name": "Dowman",
           "club": "ARS",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "9b239c4e2b20ac0f",
-      "headline": "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
-      "summary": "Highlights from the Premier League match between Manchester United and Nottingham Forest.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
-      "claimed_at": "2026-12-27T18:31:00Z",
-      "players": [
-        {
-          "element_id": 429,
-          "name": "Rashford",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "8170c95b3ddc713d",
-      "headline": "Rashford to the rescue as Man Utd win to move out of drop zone",
-      "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
-      "claimed_at": "2026-12-27T18:30:00Z",
-      "players": [
-        {
-          "element_id": 429,
-          "name": "Rashford",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "4289bc76bcccbaee",
-      "headline": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-27T18:24:04Z",
-      "players": [
-        {
-          "element_id": 43,
-          "name": "Tielemans",
-          "club": "MUN",
-          "held": false
-        },
-        {
-          "element_id": 429,
-          "name": "Rashford",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "e59bd41d64803f62",
-      "headline": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-27T18:07:23Z",
-      "players": [
-        {
-          "element_id": 40,
-          "name": "Rogers",
-          "club": "CHE",
           "held": false
         }
       ],
@@ -1347,60 +1527,6 @@
       "touches_squad": false
     },
     {
-      "digest": "eef477e48e4cb67d",
-      "headline": "Is the injury time out law flawed?",
-      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull Ci",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-27T00:10:58Z",
-      "players": [
-        {
-          "element_id": 359,
-          "name": "Gomez",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "81879c0bfde332fc",
-      "headline": "Donnarumma needs to be taken out of Man City team - Rooney",
-      "summary": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-27T00:10:52Z",
-      "players": [
-        {
-          "element_id": 384,
-          "name": "Donnarumma",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "eca8fe8e0e57b7c7",
-      "headline": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-26T23:41:23Z",
-      "players": [
-        {
-          "element_id": 384,
-          "name": "Donnarumma",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "61994468f6f00d9f",
       "headline": "Jaissle gives update on Thiaw\u2019s injury \u2013 and insists Newcastle are on the right track despite Man City defeat",
       "summary": "Newcastle United boss Matthias Jaissle is hopeful Malick Thiaw will be available to face Nottingham Forest after suffering a head cut during his side\u2019s 2-1 defeat to Manchester City. The def",
@@ -1455,60 +1581,6 @@
       "touches_squad": false
     },
     {
-      "digest": "cb53b69d5058b545",
-      "headline": "Arteta urges Arsenal to keep spending ambition alive despite title race lead",
-      "summary": "Mikel Arteta insists Arsenal must not allow their commanding position at the top of the Premier League to dampen their ambition in the January transfer market, believing the club should always be looking for ways to improve",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/arteta-urges-arsenal-to-keep-spending-ambition-alive-despite-title-race-lead/",
-      "claimed_at": "2026-12-26T22:30:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "1c218ba4955a2569",
-      "headline": "Doku stunner earns Manchester City win over Newcastle",
-      "summary": "Manchester City secured a hard-fought 2-1 victory over Newcastle United at St James\u2019 Park. Newcastle battled hard throughout but ultimately came away with nothing, with goals from Erling Haaland and J\u00e9r\u00e9my Doku sealing the win for the visitors. N",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/doku-stunner-earns-manchester-city-win-over-newcastle/",
-      "claimed_at": "2026-12-26T22:07:25Z",
-      "players": [
-        {
-          "element_id": 411,
-          "name": "Haaland",
-          "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "935292be770d1da5",
-      "headline": "Iraola unhappy with referee after Liverpool draw with Hull",
-      "summary": "Liverpool boss Andoni Iraola says referee Darren England made a series of mistakes in the build-up to Hull City\u2019s equaliser in their 1-1 draw. Liverpool were temporarily reduced to ten men when Joe Gomez was instructed to leave the pitch aft",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/iraola-unhappy-with-referee-after-liverpool-draw-with-hull/",
-      "claimed_at": "2026-12-26T20:27:31Z",
-      "players": [
-        {
-          "element_id": 359,
-          "name": "Gomez",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "60fa3f6586d2e225",
       "headline": "Newcastle v Man City team news: Cherki benched, Burn fit",
       "summary": "Newcastle are unchanged, while Man City make two alterations The post Newcastle v Man City team news: Cherki benched, Burn fit appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
@@ -1521,42 +1593,6 @@
           "element_id": 399,
           "name": "Cherki",
           "club": "MCI",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "f87486c2393139c8",
-      "headline": "Liverpool held as Hull City maintain impressive unbeaten home record",
-      "summary": "Liverpool were held to a 1-1 draw by Hull City at the MKM Stadium on as John Egan cancelled out Alexis Mac Allister\u2019s opener. Andoni Iraola\u2019s side were unable to build on their 2-1 victory over Tottenham last weekend, while Hull ma",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/liverpool-held-as-hull-city-maintain-impressive-unbeaten-home-record/",
-      "claimed_at": "2026-12-26T19:32:44Z",
-      "players": [
-        {
-          "element_id": 372,
-          "name": "Mac Allister",
-          "club": "LIV",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "df3aa01433d0e4e6",
-      "headline": "Defeat to Brighton \u2018hard to accept\u2019 says Arbeloa as pressure mounts on Fulham boss",
-      "summary": "Fulham boss \u00c1lvaro Arbeloa described his side\u2019s 4-0 defeat to Brighton as their worst performance of the season and says supporters deserve better. The Cottagers suffered a heavy defeat at Craven Cottage on Boxing Day",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/defeat-to-brighton-hard-to-accept-says-arbeloa-as-pressure-mounts-on-fulham-boss/",
-      "claimed_at": "2026-12-26T18:59:15Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
           "held": false
         }
       ],
@@ -1701,24 +1737,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "c26d5b7b47bf9d57",
-      "headline": "Knock - 50% chance of playing",
-      "summary": null,
-      "source": "fpl_news_parse",
-      "tier": 1,
-      "url": null,
-      "claimed_at": "2026-12-23T14:30:06.433985Z",
-      "players": [
-        {
-          "element_id": 335,
-          "name": "Stach",
-          "club": "LEE",
           "held": false
         }
       ],
