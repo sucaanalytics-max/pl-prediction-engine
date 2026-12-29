@@ -1,0 +1,510 @@
+{
+  "gameweek": 17,
+  "n_scored": 519,
+  "provisional": false,
+  "schema_version": 1,
+  "scored_at": "2026-12-29T03:14:38.630152+00:00",
+  "sealed_at": "2026-12-26T09:35:33.266398+00:00",
+  "deadline_time": "2026-12-26T11:00:00+00:00",
+  "hours_before_deadline": 1.41,
+  "universe_digest": "47ae8d2d862d8ea37dd67e5b4e3724227ce59d79fb0a551422dd087dea7535cf",
+  "universe_size": 519,
+  "n_missing_outcome": 0,
+  "outcome_revision": 1,
+  "distribution": {
+    "n": 519,
+    "coverage": {
+      "q10": {
+        "nominal": 0.1,
+        "closed": 0.5202312138728323,
+        "open": 0.030828516377649325,
+        "miss": 0.0,
+        "calibrated": true
+      },
+      "q50": {
+        "nominal": 0.5,
+        "closed": 0.6994219653179191,
+        "open": 0.19845857418111754,
+        "miss": 0.0,
+        "calibrated": true
+      },
+      "q90": {
+        "nominal": 0.9,
+        "closed": 0.9267822736030829,
+        "open": 0.5934489402697495,
+        "miss": 0.0,
+        "calibrated": true
+      },
+      "q99": {
+        "nominal": 0.99,
+        "closed": 0.9922928709055877,
+        "open": 0.9210019267822736,
+        "miss": 0.0,
+        "calibrated": true
+      }
+    },
+    "tails": {
+      "p_ge_2": {
+        "threshold": 2,
+        "predicted": 0.3288086705202312,
+        "actual": 0.35260115606936415,
+        "bias": -0.023792485549132936
+      },
+      "p_ge_5": {
+        "threshold": 5,
+        "predicted": 0.12924296724470136,
+        "actual": 0.1329479768786127,
+        "bias": -0.003705009633911349
+      },
+      "p_ge_10": {
+        "threshold": 10,
+        "predicted": 0.024880346820809248,
+        "actual": 0.028901734104046242,
+        "bias": -0.004021387283236994
+      },
+      "p_ge_15": {
+        "threshold": 15,
+        "predicted": 0.004817341040462428,
+        "actual": 0.0038535645472061657,
+        "bias": 0.0009637764932562622
+      }
+    }
+  },
+  "points": {
+    "mae": 1.3646778420038537,
+    "rmse": 2.2629623537669543,
+    "bias": -0.04477764932562623,
+    "mean_actual": 1.770712909441233,
+    "mean_predicted": 1.7259352601156073,
+    "mae_zeros": 0.6123818181818182,
+    "mae_returners": 1.9680819444444444,
+    "n_zeros": 231
+  },
+  "components": {
+    "p_appears": {
+      "n": 519,
+      "base_rate": 0.5857418111753372,
+      "mean_predicted": 0.577395183044316,
+      "brier": 0.10594435624277458,
+      "ece": 0.05228111753371867,
+      "calibration": {
+        "bins": [
+          {
+            "bin_center": 0.05,
+            "predicted_mean": 0.027327692307692306,
+            "actual_mean": 0.038461538461538464,
+            "count": 130
+          },
+          {
+            "bin_center": 0.15000000000000002,
+            "predicted_mean": 0.1343241379310345,
+            "actual_mean": 0.1724137931034483,
+            "count": 29
+          },
+          {
+            "bin_center": 0.25,
+            "predicted_mean": 0.2315411764705882,
+            "actual_mean": 0.4117647058823529,
+            "count": 17
+          },
+          {
+            "bin_center": 0.35000000000000003,
+            "predicted_mean": 0.3488923076923077,
+            "actual_mean": 0.38461538461538464,
+            "count": 13
+          },
+          {
+            "bin_center": 0.45,
+            "predicted_mean": 0.4469941176470588,
+            "actual_mean": 0.7058823529411765,
+            "count": 17
+          },
+          {
+            "bin_center": 0.55,
+            "predicted_mean": 0.5385708333333333,
+            "actual_mean": 0.625,
+            "count": 24
+          },
+          {
+            "bin_center": 0.6500000000000001,
+            "predicted_mean": 0.6546857142857142,
+            "actual_mean": 0.7619047619047619,
+            "count": 21
+          },
+          {
+            "bin_center": 0.75,
+            "predicted_mean": 0.7490095238095238,
+            "actual_mean": 0.6666666666666666,
+            "count": 42
+          },
+          {
+            "bin_center": 0.8500000000000001,
+            "predicted_mean": 0.8507363636363636,
+            "actual_mean": 0.8787878787878788,
+            "count": 33
+          },
+          {
+            "bin_center": 0.95,
+            "predicted_mean": 0.9841585492227979,
+            "actual_mean": 0.9430051813471503,
+            "count": 193
+          }
+        ],
+        "ece": 0.05228111753371867
+      }
+    },
+    "p_60": {
+      "n": 519,
+      "base_rate": 0.4007707129094412,
+      "mean_predicted": 0.3914423892100192,
+      "brier": 0.11123298944123315,
+      "ece": 0.049577649325626236,
+      "calibration": {
+        "bins": [
+          {
+            "bin_center": 0.05,
+            "predicted_mean": 0.01994235807860262,
+            "actual_mean": 0.039301310043668124,
+            "count": 229
+          },
+          {
+            "bin_center": 0.15000000000000002,
+            "predicted_mean": 0.14796785714285715,
+            "actual_mean": 0.2857142857142857,
+            "count": 28
+          },
+          {
+            "bin_center": 0.25,
+            "predicted_mean": 0.24001999999999998,
+            "actual_mean": 0.3,
+            "count": 20
+          },
+          {
+            "bin_center": 0.35000000000000003,
+            "predicted_mean": 0.3603523809523809,
+            "actual_mean": 0.42857142857142855,
+            "count": 21
+          },
+          {
+            "bin_center": 0.45,
+            "predicted_mean": 0.44800555555555555,
+            "actual_mean": 0.5555555555555556,
+            "count": 18
+          },
+          {
+            "bin_center": 0.55,
+            "predicted_mean": 0.5481624999999999,
+            "actual_mean": 0.6875,
+            "count": 16
+          },
+          {
+            "bin_center": 0.6500000000000001,
+            "predicted_mean": 0.6593086956521741,
+            "actual_mean": 0.6086956521739131,
+            "count": 23
+          },
+          {
+            "bin_center": 0.75,
+            "predicted_mean": 0.7524523809523811,
+            "actual_mean": 0.7619047619047619,
+            "count": 21
+          },
+          {
+            "bin_center": 0.8500000000000001,
+            "predicted_mean": 0.8628310344827587,
+            "actual_mean": 0.8275862068965517,
+            "count": 29
+          },
+          {
+            "bin_center": 0.95,
+            "predicted_mean": 0.9584078947368422,
+            "actual_mean": 0.8859649122807017,
+            "count": 114
+          }
+        ],
+        "ece": 0.049577649325626236
+      }
+    },
+    "p_goal": {
+      "n": 519,
+      "base_rate": 0.03468208092485549,
+      "mean_predicted": 0.04983718689788053,
+      "brier": 0.03254779184971098,
+      "ece": 0.01748766859344894,
+      "calibration": {
+        "bins": [
+          {
+            "bin_center": 0.05,
+            "predicted_mean": 0.025313769751693003,
+            "actual_mean": 0.022573363431151242,
+            "count": 443
+          },
+          {
+            "bin_center": 0.15000000000000002,
+            "predicted_mean": 0.13353125,
+            "actual_mean": 0.08333333333333333,
+            "count": 48
+          },
+          {
+            "bin_center": 0.25,
+            "predicted_mean": 0.2467823529411765,
+            "actual_mean": 0.058823529411764705,
+            "count": 17
+          },
+          {
+            "bin_center": 0.35000000000000003,
+            "predicted_mean": 0.3315,
+            "actual_mean": 0.125,
+            "count": 8
+          },
+          {
+            "bin_center": 0.45,
+            "predicted_mean": 0.46490000000000004,
+            "actual_mean": 0.6666666666666666,
+            "count": 3
+          }
+        ],
+        "ece": 0.01748766859344894
+      }
+    },
+    "p_multi_goal": {
+      "n": 519,
+      "base_rate": 0.0038535645472061657,
+      "mean_predicted": 0.005188053949903661,
+      "brier": 0.003951062697495183,
+      "ece": 0.0013344894026974957,
+      "calibration": {
+        "bins": [
+          {
+            "bin_center": 0.05,
+            "predicted_mean": 0.004451162790697675,
+            "actual_mean": 0.003875968992248062,
+            "count": 516
+          },
+          {
+            "bin_center": 0.15000000000000002,
+            "predicted_mean": 0.13193333333333335,
+            "actual_mean": 0.0,
+            "count": 3
+          }
+        ],
+        "ece": 0.0013344894026974957
+      }
+    },
+    "p_clean_sheet": {
+      "n": 519,
+      "base_rate": 0.15414258188824662,
+      "mean_predicted": 0.10174547206165703,
+      "brier": 0.11357748337186897,
+      "ece": 0.05239710982658959,
+      "calibration": {
+        "bins": [
+          {
+            "bin_center": 0.05,
+            "predicted_mean": 0.01775032894736842,
+            "actual_mean": 0.046052631578947366,
+            "count": 304
+          },
+          {
+            "bin_center": 0.15000000000000002,
+            "predicted_mean": 0.14714588235294118,
+            "actual_mean": 0.2235294117647059,
+            "count": 85
+          },
+          {
+            "bin_center": 0.25,
+            "predicted_mean": 0.24450408163265308,
+            "actual_mean": 0.30612244897959184,
+            "count": 98
+          },
+          {
+            "bin_center": 0.35000000000000003,
+            "predicted_mean": 0.34190625,
+            "actual_mean": 0.53125,
+            "count": 32
+          }
+        ],
+        "ece": 0.05239710982658959
+      }
+    },
+    "p_ge_2": {
+      "n": 519,
+      "base_rate": 0.35260115606936415,
+      "mean_predicted": 0.3288086705202312,
+      "brier": 0.13386302429672448,
+      "ece": 0.049386705202312156,
+      "calibration": {
+        "bins": [
+          {
+            "bin_center": 0.05,
+            "predicted_mean": 0.023899090909090908,
+            "actual_mean": 0.02727272727272727,
+            "count": 220
+          },
+          {
+            "bin_center": 0.15000000000000002,
+            "predicted_mean": 0.14482619047619047,
+            "actual_mean": 0.23809523809523808,
+            "count": 42
+          },
+          {
+            "bin_center": 0.25,
+            "predicted_mean": 0.24093157894736839,
+            "actual_mean": 0.47368421052631576,
+            "count": 19
+          },
+          {
+            "bin_center": 0.35000000000000003,
+            "predicted_mean": 0.35881538461538465,
+            "actual_mean": 0.38461538461538464,
+            "count": 26
+          },
+          {
+            "bin_center": 0.45,
+            "predicted_mean": 0.4529363636363637,
+            "actual_mean": 0.5909090909090909,
+            "count": 22
+          },
+          {
+            "bin_center": 0.55,
+            "predicted_mean": 0.5504977272727273,
+            "actual_mean": 0.6363636363636364,
+            "count": 44
+          },
+          {
+            "bin_center": 0.6500000000000001,
+            "predicted_mean": 0.6489,
+            "actual_mean": 0.6,
+            "count": 50
+          },
+          {
+            "bin_center": 0.75,
+            "predicted_mean": 0.7520026315789473,
+            "actual_mean": 0.8157894736842105,
+            "count": 38
+          },
+          {
+            "bin_center": 0.8500000000000001,
+            "predicted_mean": 0.8502822222222224,
+            "actual_mean": 0.8222222222222222,
+            "count": 45
+          },
+          {
+            "bin_center": 0.95,
+            "predicted_mean": 0.9179999999999999,
+            "actual_mean": 0.6923076923076923,
+            "count": 13
+          }
+        ],
+        "ece": 0.049386705202312156
+      }
+    },
+    "p_ge_5": {
+      "n": 519,
+      "base_rate": 0.1329479768786127,
+      "mean_predicted": 0.12924296724470136,
+      "brier": 0.09816211007707128,
+      "ece": 0.02355048169556839,
+      "calibration": {
+        "bins": [
+          {
+            "bin_center": 0.05,
+            "predicted_mean": 0.022099999999999998,
+            "actual_mean": 0.017985611510791366,
+            "count": 278
+          },
+          {
+            "bin_center": 0.15000000000000002,
+            "predicted_mean": 0.15481294117647063,
+            "actual_mean": 0.2235294117647059,
+            "count": 85
+          },
+          {
+            "bin_center": 0.25,
+            "predicted_mean": 0.2518350649350649,
+            "actual_mean": 0.2077922077922078,
+            "count": 77
+          },
+          {
+            "bin_center": 0.35000000000000003,
+            "predicted_mean": 0.33773125,
+            "actual_mean": 0.328125,
+            "count": 64
+          },
+          {
+            "bin_center": 0.45,
+            "predicted_mean": 0.43499166666666667,
+            "actual_mean": 0.5,
+            "count": 12
+          },
+          {
+            "bin_center": 0.55,
+            "predicted_mean": 0.5160666666666667,
+            "actual_mean": 0.6666666666666666,
+            "count": 3
+          }
+        ],
+        "ece": 0.02355048169556839
+      }
+    },
+    "p_ge_10": {
+      "n": 519,
+      "base_rate": 0.028901734104046242,
+      "mean_predicted": 0.024880346820809248,
+      "brier": 0.027015674508670522,
+      "ece": 0.004864932562620422,
+      "calibration": {
+        "bins": [
+          {
+            "bin_center": 0.05,
+            "predicted_mean": 0.020621042084168338,
+            "actual_mean": 0.02404809619238477,
+            "count": 499
+          },
+          {
+            "bin_center": 0.15000000000000002,
+            "predicted_mean": 0.1265315789473684,
+            "actual_mean": 0.15789473684210525,
+            "count": 19
+          },
+          {
+            "bin_center": 0.25,
+            "predicted_mean": 0.2189,
+            "actual_mean": 0.0,
+            "count": 1
+          }
+        ],
+        "ece": 0.004864932562620422
+      }
+    },
+    "p_ge_15": {
+      "n": 519,
+      "base_rate": 0.0038535645472061657,
+      "mean_predicted": 0.004817341040462428,
+      "brier": 0.0038511236608863198,
+      "ece": 0.0009637764932562622,
+      "calibration": {
+        "bins": [
+          {
+            "bin_center": 0.05,
+            "predicted_mean": 0.004817341040462428,
+            "actual_mean": 0.0038535645472061657,
+            "count": 519
+          }
+        ],
+        "ece": 0.0009637764932562622
+      }
+    }
+  },
+  "baselines": {
+    "zero": {
+      "mae": 1.7745664739884393,
+      "rmse": 3.2121517827064943
+    },
+    "position_mean": {
+      "mae": 1.8957978326483786,
+      "rmse": 2.680017699098771
+    }
+  },
+  "beats_zero_baseline": true
+}
