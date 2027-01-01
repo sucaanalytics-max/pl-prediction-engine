@@ -1,44 +1,68 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:37:44.580204Z",
-  "n_dropped": 177,
+  "generated_at": "2027-01-01T21:50:03.371306Z",
+  "n_dropped": 148,
   "dropped_by_source": {
-    "bbc_football": 60,
-    "hayters": 23,
-    "sky_football": 94
+    "bbc_football": 49,
+    "hayters": 16,
+    "sky_football": 83
   },
   "window_days": 5,
   "squad_known": true,
-  "n_articles": 267,
+  "n_articles": 238,
   "n_shown": 90,
   "basis": "Headlines the parser could not turn into an availability claim. None of this has moved a projection \u2014 the model uses FPL's own availability field and parsed tier-2/3 claims only. This is a reading list.",
   "items": [
     {
-      "digest": "74914d1d7e41174f",
-      "headline": "Newcastle spurn two-goal lead to draw at home to Nottingham Forest",
-      "summary": "Newcastle United blew a two-goal half-time lead to take just a point against Nottingham Forest at St. James' Park. United had stormed into the lead thanks to two goals from Harvey Barnes, but were a shadow of themselves in the second",
+      "digest": "6c28762798b2e9da",
+      "headline": "Liverpool come from two goals down to thrash Aston Villa after Mings red card",
+      "summary": "Liverpool overturned an early 2-0 deficit to claim a comeback 5-2 win against Aston Villa at Villa Park. Pau Torres and John McGinn put the hosts ahead in the first-half but Tyrone Mings\u2019 red card proved pivotal as the vis",
       "source": "hayters",
       "tier": 2,
-      "url": "https://hayters.com/newcastle-spurn-two-goal-lead-to-draw-at-home-to-nottingham-forest/",
-      "claimed_at": "2026-12-30T21:39:08Z",
+      "url": "https://hayters.com/liverpool-come-from-two-goals-down-to-thrash-aston-villa-after-mings-red-card/",
+      "claimed_at": "2026-12-30T22:26:37Z",
       "players": [
         {
-          "element_id": 167,
-          "name": "Delap",
-          "club": "NFO",
+          "element_id": 33,
+          "name": "Mings",
+          "club": "AVL",
           "held": false
         },
         {
-          "element_id": 453,
-          "name": "Barnes",
-          "club": "NEW",
+          "element_id": 34,
+          "name": "Pau",
+          "club": "AVL",
+          "held": false
+        },
+        {
+          "element_id": 45,
+          "name": "McGinn",
+          "club": "AVL",
           "held": true
         },
         {
-          "element_id": 480,
-          "name": "Gibbs-White",
-          "club": "NFO",
-          "held": true
+          "element_id": 370,
+          "name": "Chiesa",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 372,
+          "name": "Mac Allister",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 375,
+          "name": "Nyoni",
+          "club": "LIV",
+          "held": false
+        },
+        {
+          "element_id": 381,
+          "name": "Koumas",
+          "club": "LIV",
+          "held": false
         }
       ],
       "touches_squad": true
@@ -68,13 +92,13 @@
           "element_id": 346,
           "name": "Calvert-Lewin",
           "club": "LEE",
-          "held": false
+          "held": true
         },
         {
           "element_id": 598,
           "name": "Elvedi",
           "club": "LEE",
-          "held": true
+          "held": false
         }
       ],
       "touches_squad": true
@@ -200,22 +224,202 @@
       "touches_squad": true
     },
     {
-      "digest": "aea4f4924ae79d35",
-      "headline": "\u2018It\u2019s clear that it hits his arm\u2019 \u2013 Frank frustrated by decision to allow Havertz goal",
-      "summary": "Crystal Palace boss Thomas Frank has called for more VAR cameras to be introduced in the Premier League after insisting Kai Havertz\u2019s goal in his side\u2019s 1-1 draw with Arsenal should have been disallowed. Frank bel",
-      "source": "hayters",
-      "tier": 2,
-      "url": "https://hayters.com/its-clear-that-it-hits-his-arm-frank-frustrated-by-decision-to-allow-havertz-goal/",
-      "claimed_at": "2026-12-27T21:47:16Z",
+      "digest": "72ef3103fd1a9151",
+      "headline": "Longstaff STUNNER doubles Leeds' lead over Everton",
+      "summary": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+      "claimed_at": "2027-01-01T20:33:00Z",
       "players": [
         {
-          "element_id": 26,
-          "name": "Havertz",
-          "club": "ARS",
-          "held": true
+          "element_id": 339,
+          "name": "Longstaff",
+          "club": "LEE",
+          "held": false
         }
       ],
-      "touches_squad": true
+      "touches_squad": false
+    },
+    {
+      "digest": "01250b84350372be",
+      "headline": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+      "source": "bbc_football",
+      "tier": 3,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+      "claimed_at": "2027-01-01T20:17:58Z",
+      "players": [
+        {
+          "element_id": 392,
+          "name": "A\u00eft-Nouri",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "006ccff2ae098618",
+      "headline": "Man Utd latest: Would you sell Amad to AC Milan? Have your say!",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2027-01-01T20:00:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "39c680279e51523c",
+      "headline": "Leeds v Everton team news: Barry benched again",
+      "summary": "It's one change apiece at Elland Road this evening The post Leeds v Everton team news: Barry benched again appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
+      "source": "fantasyfootballscout",
+      "tier": 3,
+      "url": "https://www.fantasyfootballscout.co.uk/2027/01/01/leeds-v-everton-team-news-barry-benched-again",
+      "claimed_at": "2027-01-01T19:40:00Z",
+      "players": [
+        {
+          "element_id": 249,
+          "name": "Barry",
+          "club": "EVE",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "d20e2eb7c29736c9",
+      "headline": "Chelsea latest: 'Roma in talks to sign Garnacho'",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2027-01-01T19:28:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "52d0f803335cc7ca",
+      "headline": "Forest latest: 'Offer rejected for Premier League defender'",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "claimed_at": "2027-01-01T18:42:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "6fe0e0eec19995e1",
+      "headline": "Transfer Centre LIVE! AC Milan approach Man Utd for Amad",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "claimed_at": "2027-01-01T18:30:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "8f7e05c455897866",
+      "headline": "Sorry Everton pull one back at Leeds LIVE!",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
+      "claimed_at": "2027-01-01T18:28:00Z",
+      "players": [
+        {
+          "element_id": 0,
+          "name": null,
+          "club": null,
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "0ded693a1e40bffe",
+      "headline": "Hull latest: Tigers interested in Liverpool's Elliott",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "claimed_at": "2027-01-01T17:35:00Z",
+      "players": [
+        {
+          "element_id": 383,
+          "name": "Elliott",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "af409cf7ee19d4de",
+      "headline": "Liverpool latest: Van Dijk injury update ahead of Coventry game",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2027-01-01T17:17:00Z",
+      "players": [
+        {
+          "element_id": 356,
+          "name": "Virgil",
+          "club": "LIV",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "a6aa5d3a8bb4d151",
+      "headline": "Man City latest: Donnarumma aware we are 'not happy' with errors, says Maresca",
+      "summary": null,
+      "source": "sky_football",
+      "tier": 3,
+      "url": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "claimed_at": "2027-01-01T16:44:00Z",
+      "players": [
+        {
+          "element_id": 384,
+          "name": "Donnarumma",
+          "club": "MCI",
+          "held": false
+        }
+      ],
+      "touches_squad": false
     },
     {
       "digest": "eade2ff65678b85f",
@@ -788,24 +992,6 @@
       "touches_squad": false
     },
     {
-      "digest": "bc14b08d8ff47ab8",
-      "headline": "Farke signs new Leeds contract",
-      "summary": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
-      "claimed_at": "2026-12-31T14:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "d00b7edd755fb813",
       "headline": "Farke signs new Leeds deal until 2029",
       "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
@@ -836,60 +1022,6 @@
           "element_id": 0,
           "name": null,
           "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d83ae2487aebc157",
-      "headline": "Newcastle latest: Jaissle admits Burn suspension a 'big loss'",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-31T13:02:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "1b52d1f51a25acd2",
-      "headline": "Chelsea latest: Colwill's contract talks on hold after agreement not reached",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-31T12:58:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "51dddf590d880a88",
-      "headline": "Arsenal latest: Should Dowman start more for Gunners?",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "claimed_at": "2026-12-31T12:38:00Z",
-      "players": [
-        {
-          "element_id": 20,
-          "name": "Dowman",
-          "club": "ARS",
           "held": false
         }
       ],
@@ -932,42 +1064,6 @@
       "touches_squad": false
     },
     {
-      "digest": "090673f8e0145244",
-      "headline": "Dowman signs first professional Arsenal contract after turning 17",
-      "summary": "Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
-      "claimed_at": "2026-12-31T12:00:00Z",
-      "players": [
-        {
-          "element_id": 20,
-          "name": "Dowman",
-          "club": "ARS",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "77c3f5c9b8d35627",
-      "headline": "Fulham latest: 'We have enough to beat drop', says Arbeloa",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "claimed_at": "2026-12-31T12:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
       "digest": "b0f44360e405579c",
       "headline": "Arsenal secure Max Dowman\u2019s future with long-term professional contract",
       "summary": "Arsenal have secured the future of teenage sensation Max Dowman, with the forward signing his first professional contract on his 17th birthday. Dowman, who turns 17 on Thursday, has agreed an initial deal running until June 2029",
@@ -980,42 +1076,6 @@
           "element_id": 20,
           "name": "Dowman",
           "club": "ARS",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d4d9e4cf646b4178",
-      "headline": "How Pochettino has reawakened Man Utd's difference-makers",
-      "summary": "Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a sudden rise up the standings is arguably just as confounding.",
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
-      "claimed_at": "2026-12-31T12:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "fab0fe1b3ae54b5b",
-      "headline": "Fulham latest: Arbeloa expected to be in charge for Forest clash",
-      "summary": null,
-      "source": "sky_football",
-      "tier": 3,
-      "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "claimed_at": "2026-12-31T12:00:00Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
           "held": false
         }
       ],
@@ -1316,72 +1376,30 @@
       "touches_squad": false
     },
     {
-      "digest": "b17b652e75722f0b",
-      "headline": "How Arsenal keep finding different ways to win",
-      "summary": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage.",
-      "source": "bbc_football",
-      "tier": 3,
-      "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
-      "claimed_at": "2026-12-30T23:55:58Z",
-      "players": [
-        {
-          "element_id": 0,
-          "name": null,
-          "club": null,
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "6c28762798b2e9da",
-      "headline": "Liverpool come from two goals down to thrash Aston Villa after Mings red card",
-      "summary": "Liverpool overturned an early 2-0 deficit to claim a comeback 5-2 win against Aston Villa at Villa Park. Pau Torres and John McGinn put the hosts ahead in the first-half but Tyrone Mings\u2019 red card proved pivotal as the vis",
+      "digest": "74914d1d7e41174f",
+      "headline": "Newcastle spurn two-goal lead to draw at home to Nottingham Forest",
+      "summary": "Newcastle United blew a two-goal half-time lead to take just a point against Nottingham Forest at St. James' Park. United had stormed into the lead thanks to two goals from Harvey Barnes, but were a shadow of themselves in the second",
       "source": "hayters",
       "tier": 2,
-      "url": "https://hayters.com/liverpool-come-from-two-goals-down-to-thrash-aston-villa-after-mings-red-card/",
-      "claimed_at": "2026-12-30T22:26:37Z",
+      "url": "https://hayters.com/newcastle-spurn-two-goal-lead-to-draw-at-home-to-nottingham-forest/",
+      "claimed_at": "2026-12-30T21:39:08Z",
       "players": [
         {
-          "element_id": 33,
-          "name": "Mings",
-          "club": "AVL",
+          "element_id": 167,
+          "name": "Delap",
+          "club": "NFO",
           "held": false
         },
         {
-          "element_id": 34,
-          "name": "Pau",
-          "club": "AVL",
+          "element_id": 453,
+          "name": "Barnes",
+          "club": "NEW",
           "held": false
         },
         {
-          "element_id": 45,
-          "name": "McGinn",
-          "club": "AVL",
-          "held": false
-        },
-        {
-          "element_id": 370,
-          "name": "Chiesa",
-          "club": "LIV",
-          "held": false
-        },
-        {
-          "element_id": 372,
-          "name": "Mac Allister",
-          "club": "LIV",
-          "held": false
-        },
-        {
-          "element_id": 375,
-          "name": "Nyoni",
-          "club": "LIV",
-          "held": false
-        },
-        {
-          "element_id": 381,
-          "name": "Koumas",
-          "club": "LIV",
+          "element_id": 480,
+          "name": "Gibbs-White",
+          "club": "NFO",
           "held": false
         }
       ],
@@ -1556,6 +1574,42 @@
       "touches_squad": false
     },
     {
+      "digest": "73f947b008e6af80",
+      "headline": "De Zerbi on Marmoush\u2019s response, Brighton draw and duo\u2019s fitness",
+      "summary": "Tottenham boss Roberto De Zerbi says he loved Omar Marmoush\u2019s response to his public criticism after the forward scored in the 1-1 draw with Brighton. Marmoush was left out of the squad for Spurs\u2019 Boxing Day win over Bournemouth, with",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/de-zerbi-on-marmoushs-response-brighton-draw-and-duos-fitness/",
+      "claimed_at": "2026-12-29T22:57:32Z",
+      "players": [
+        {
+          "element_id": 401,
+          "name": "Marmoush",
+          "club": "TOT",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
+      "digest": "4c02753bb253e870",
+      "headline": "Arteta hints at more first-team opportunities for Dowman as forward approaches 17th birthday",
+      "summary": "Arsenal boss Mikel Arteta suggested Max Dowman is in line for more first-team opportunities after starting the 1-1 draw with Crystal Palace. The 16-year-old was handed his second Premier League start against",
+      "source": "hayters",
+      "tier": 2,
+      "url": "https://hayters.com/arteta-hints-at-more-first-team-opportunities-for-dowman-as-forward-approaches-17th-birthday/",
+      "claimed_at": "2026-12-29T22:30:00Z",
+      "players": [
+        {
+          "element_id": 20,
+          "name": "Dowman",
+          "club": "ARS",
+          "held": false
+        }
+      ],
+      "touches_squad": false
+    },
+    {
       "digest": "9c841f967d88a6b7",
       "headline": "Ineligible to face parent club - Expected back 6 Jan",
       "summary": null,
@@ -1604,6 +1658,18 @@
           "element_id": 581,
           "name": "Diomande",
           "club": "NFO",
+          "held": false
+        },
+        {
+          "element_id": 77,
+          "name": "Adli",
+          "club": "BOU",
+          "held": false
+        },
+        {
+          "element_id": 358,
+          "name": "Kerkez",
+          "club": "LIV",
           "held": false
         }
       ],
@@ -1706,66 +1772,6 @@
           "element_id": 634,
           "name": "Fernandez-Pardo",
           "club": "NEW",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "5f81c45a42624edf",
-      "headline": "Knock - 75% chance of playing",
-      "summary": null,
-      "source": "fpl_news_parse",
-      "tier": 1,
-      "url": null,
-      "claimed_at": "2026-12-27T20:30:06.417195Z",
-      "players": [
-        {
-          "element_id": 415,
-          "name": "Dorgu",
-          "club": "MUN",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "d1171ff71e1f1fa9",
-      "headline": "Palace v Arsenal team news: Calafiori + Dowman start, Konsa benched",
-      "summary": "The line-ups from Gameweek 17\u2019s final match The post Palace v Arsenal team news: Calafiori + Dowman start, Konsa benched appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/palace-v-arsenal-team-news-calafiori-dowman-start-konsa-benched",
-      "claimed_at": "2026-12-27T18:40:00Z",
-      "players": [
-        {
-          "element_id": 8,
-          "name": "Calafiori",
-          "club": "ARS",
-          "held": false
-        },
-        {
-          "element_id": 20,
-          "name": "Dowman",
-          "club": "ARS",
-          "held": false
-        }
-      ],
-      "touches_squad": false
-    },
-    {
-      "digest": "cd3b2402bdc95d61",
-      "headline": "Man Utd v Forest team news: Rashford starts again, no Cunha",
-      "summary": "Two alterations for the hosts The post Man Utd v Forest team news: Rashford starts again, no Cunha appeared first on Best FPL Tips, Advice, Team News, Picks, and Statistics from Fantasy Football Scout.",
-      "source": "fantasyfootballscout",
-      "tier": 3,
-      "url": "https://www.fantasyfootballscout.co.uk/2026/12/27/man-utd-v-forest-team-news-rashford-starts-again-no-cunha",
-      "claimed_at": "2026-12-27T16:10:00Z",
-      "players": [
-        {
-          "element_id": 429,
-          "name": "Rashford",
-          "club": "MUN",
           "held": false
         }
       ],
