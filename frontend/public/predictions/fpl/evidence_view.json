@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T02:47:00.696711Z",
+  "generated_at": "2027-01-01T10:38:35.836387Z",
   "gameweek": 19,
   "players": [
     {
@@ -196,6 +196,102 @@
       "needs_attention": true
     },
     {
+      "element_id": 483,
+      "player_name": "Ndoye",
+      "club": "Nott'm Forest",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 25,
+          "rule": "tier_precedence",
+          "n_conflicts": 3,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "221f88de7bb8e631",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 25,
+              "claimed_at": "2026-12-30T20:00:07.158787Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "0b680cd8365d090a",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 25,
+              "claimed_at": "2026-12-30T20:00:07.158787Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": "Thigh injury - 25% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            },
+            {
+              "claim_id": "37c92a50ffb5acc1",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-30T20:00:07.158787Z",
+              "observed_at": "2026-12-30T20:55:27.406791Z",
+              "quote": null,
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            },
+            {
+              "claim_id": "17aab66894382adc",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-30T20:00:07.158787Z",
+              "observed_at": "2026-12-30T20:55:27.406791Z",
+              "quote": "Thigh injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "406ca456d169edd5",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-30T20:00:07.158787Z",
+              "observed_at": "2026-12-30T20:55:27.406791Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 3,
+      "needs_attention": false
+    },
+    {
       "element_id": 543,
       "player_name": "Diarra",
       "club": "Sunderland",
@@ -388,76 +484,6 @@
       "needs_attention": false
     },
     {
-      "element_id": 483,
-      "player_name": "Ndoye",
-      "club": "Nott'm Forest",
-      "entries": [
-        {
-          "claim_type": "chance_of_playing",
-          "resolved_value": 25,
-          "rule": "live_bootstrap_authority",
-          "n_conflicts": 2,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "37c92a50ffb5acc1",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-30T20:00:07.158787Z",
-              "observed_at": "2026-12-30T20:55:27.406791Z",
-              "quote": null,
-              "url": null,
-              "verdict": "lost",
-              "beaten_by": "live_bootstrap_authority"
-            },
-            {
-              "claim_id": "17aab66894382adc",
-              "source": "fpl_news_parse",
-              "source_tier": 1,
-              "claim_type": "chance_of_playing",
-              "value": 75,
-              "claimed_at": "2026-12-30T20:00:07.158787Z",
-              "observed_at": "2026-12-30T20:55:27.406791Z",
-              "quote": "Thigh injury - 75% chance of playing",
-              "url": null,
-              "verdict": "lost",
-              "beaten_by": "live_bootstrap_authority"
-            }
-          ]
-        },
-        {
-          "claim_type": "status",
-          "resolved_value": "d",
-          "rule": "only_claim",
-          "n_conflicts": 0,
-          "n_dropped": 0,
-          "unresolved": false,
-          "escalation": null,
-          "claims": [
-            {
-              "claim_id": "406ca456d169edd5",
-              "source": "fpl_bootstrap",
-              "source_tier": 1,
-              "claim_type": "status",
-              "value": "d",
-              "claimed_at": "2026-12-30T20:00:07.158787Z",
-              "observed_at": "2026-12-30T20:55:27.406791Z",
-              "quote": null,
-              "url": null,
-              "verdict": "won",
-              "beaten_by": null
-            }
-          ]
-        }
-      ],
-      "total_conflicts": 2,
-      "needs_attention": false
-    },
-    {
       "element_id": 643,
       "player_name": "Chilwell",
       "club": "Crystal Palace",
@@ -496,6 +522,30 @@
               "url": null,
               "verdict": "lost",
               "beaten_by": "live_bootstrap_authority"
+            }
+          ]
+        },
+        {
+          "claim_type": "return_date",
+          "resolved_value": "2027-01-24",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "25dd2890db95c0bd",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "return_date",
+              "value": "2027-01-24",
+              "claimed_at": "2026-12-20T16:00:07.509779Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": "Calf injury - Expected back 24 Jan",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
             }
           ]
         }
@@ -806,6 +856,76 @@
       "needs_attention": false
     },
     {
+      "element_id": 471,
+      "player_name": "Milenkovi\u0107",
+      "club": "Nott'm Forest",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "tier_precedence",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "ae3d7417f029dedf",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-31T15:30:07.132035Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "9c1312eded7d3b84",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-31T15:30:07.132035Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": "Ankle injury - 75% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "1170529adf3b5f4e",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-31T15:30:07.132035Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 1,
+      "needs_attention": false
+    },
+    {
       "element_id": 512,
       "player_name": "Kudus",
       "club": "Spurs",
@@ -946,6 +1066,76 @@
       "needs_attention": false
     },
     {
+      "element_id": 644,
+      "player_name": "Timber",
+      "club": "Crystal Palace",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 50,
+          "rule": "tier_precedence",
+          "n_conflicts": 1,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "e127bcd437c64aec",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-12-18T15:00:07.016936Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            },
+            {
+              "claim_id": "732880ac3b6ef909",
+              "source": "fpl_news_parse",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 50,
+              "claimed_at": "2026-12-18T15:00:07.016936Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": "Ankle injury - 50% chance of playing",
+              "url": null,
+              "verdict": "lost",
+              "beaten_by": "tier_precedence"
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "d",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "7c19a0b0bd53ca4a",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "d",
+              "claimed_at": "2026-12-18T15:00:07.016936Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 1,
+      "needs_attention": false
+    },
+    {
       "element_id": 33,
       "player_name": "Mings",
       "club": "Aston Villa",
@@ -1016,6 +1206,63 @@
               "claimed_at": "2026-12-30T21:00:06.391617Z",
               "observed_at": "2026-12-31T01:30:56.993378Z",
               "quote": "Suspended until 16 Jan",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
+    },
+    {
+      "element_id": 72,
+      "player_name": "Gannon-Doak",
+      "club": "Bournemouth",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 0,
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "b569a702aae0a2b0",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 0,
+              "claimed_at": "2026-12-31T16:00:06.890055Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": null,
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        },
+        {
+          "claim_type": "status",
+          "resolved_value": "i",
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "366e441e14dec586",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "status",
+              "value": "i",
+              "claimed_at": "2026-12-31T16:00:06.890055Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": null,
               "url": null,
               "verdict": "won",
               "beaten_by": null
@@ -1397,6 +1644,39 @@
               "claimed_at": "2026-12-30T20:00:06.928679Z",
               "observed_at": "2026-12-30T20:55:27.406791Z",
               "quote": "Suspended until 6 Jan",
+              "url": null,
+              "verdict": "won",
+              "beaten_by": null
+            }
+          ]
+        }
+      ],
+      "total_conflicts": 0,
+      "needs_attention": false
+    },
+    {
+      "element_id": 280,
+      "player_name": "Coyle",
+      "club": "Hull City",
+      "entries": [
+        {
+          "claim_type": "chance_of_playing",
+          "resolved_value": 75,
+          "rule": "only_claim",
+          "n_conflicts": 0,
+          "n_dropped": 0,
+          "unresolved": false,
+          "escalation": null,
+          "claims": [
+            {
+              "claim_id": "4963e86876119f10",
+              "source": "fpl_bootstrap",
+              "source_tier": 1,
+              "claim_type": "chance_of_playing",
+              "value": 75,
+              "claimed_at": "2026-12-23T12:00:06.636171Z",
+              "observed_at": "2027-01-01T02:47:41.031716Z",
+              "quote": null,
               "url": null,
               "verdict": "won",
               "beaten_by": null
@@ -1856,10 +2136,10 @@
     }
   ],
   "counts": {
-    "n_claims": 316,
-    "n_players_with_claims": 87,
-    "n_players_shown": 26,
+    "n_claims": 331,
+    "n_players_with_claims": 90,
+    "n_players_shown": 30,
     "n_escalations": 4,
-    "n_players_resolved": 48
+    "n_players_resolved": 52
   }
 }
