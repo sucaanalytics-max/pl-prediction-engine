@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31T13:37:54.543841Z",
+    "generated_at": "2027-01-01T14:06:26.787607Z",
     "season": "2026-27",
     "gameweek": 19,
     "pipeline_version": "4.1.0",
@@ -18,7 +18,7 @@
     "n_simulations": 5000,
     "n_simulations_requested": 5000,
     "portfolio": {
-      "total_exposure_pct": 0.1,
+      "total_exposure_pct": 0.08166951434155152,
       "n_bets_before_limits": 6,
       "n_bets_after_limits": 4,
       "n_reduced_by_limits": 1,
@@ -794,29 +794,29 @@
       "odds_comparison": {
         "h2h": {
           "matchbook": {
-            "away": 5.1,
-            "home": 1.88,
+            "away": 4.9,
+            "home": 1.9,
             "draw": 3.65
           },
           "williamhill": {
-            "away": 4.5,
-            "home": 1.75,
-            "draw": 3.5
+            "away": 4.4,
+            "home": 1.85,
+            "draw": 3.3
           },
           "betvictor": {
             "away": 4.0,
-            "home": 1.73,
-            "draw": 3.5
+            "home": 1.75,
+            "draw": 3.4
           },
           "betfred_uk": {
-            "away": 4.6,
-            "home": 1.8,
+            "away": 4.5,
+            "home": 1.83,
             "draw": 3.5
           },
           "smarkets": {
-            "away": 5.0,
-            "home": 1.87,
-            "draw": 3.65
+            "away": 4.9,
+            "home": 1.9,
+            "draw": 3.6
           },
           "boylesports": {
             "away": 4.5,
@@ -825,91 +825,91 @@
           },
           "betano_uk": {
             "away": 4.0,
-            "home": 1.73,
-            "draw": 3.5
+            "home": 1.75,
+            "draw": 3.4
           },
           "casumo": {
             "away": 4.33,
-            "home": 1.75,
+            "home": 1.83,
             "draw": 3.4
           },
           "unibet_uk": {
             "away": 4.5,
-            "home": 1.84,
+            "home": 1.88,
             "draw": 3.5
           },
           "betway": {
             "away": 4.33,
-            "home": 1.8,
+            "home": 1.83,
             "draw": 3.5
           },
           "sport888": {
-            "away": 4.4,
-            "home": 1.75,
-            "draw": 3.5
+            "away": 4.33,
+            "home": 1.83,
+            "draw": 3.3
           },
           "leovegas": {
             "away": 4.33,
-            "home": 1.77,
-            "draw": 3.5
+            "home": 1.8,
+            "draw": 3.45
           },
           "paddypower": {
             "away": 4.5,
-            "home": 1.75,
-            "draw": 3.5
+            "home": 1.8,
+            "draw": 3.4
           },
           "betfair_ex_uk": {
-            "away": 5.1,
-            "home": 1.88,
+            "away": 4.9,
+            "home": 1.9,
             "draw": 3.65
           },
           "skybet": {
             "away": 4.5,
             "home": 1.8,
-            "draw": 3.4
+            "draw": 3.5
           },
           "grosvenor": {
-            "away": 4.7,
-            "home": 1.76,
-            "draw": 3.65
+            "away": 4.8,
+            "home": 1.77,
+            "draw": 3.55
           },
           "livescorebet": {
-            "away": 4.6,
-            "home": 1.77,
-            "draw": 3.65
+            "away": 4.75,
+            "home": 1.79,
+            "draw": 3.5
           },
           "virginbet": {
-            "away": 4.6,
-            "home": 1.75,
-            "draw": 3.6
+            "away": 4.7,
+            "home": 1.77,
+            "draw": 3.45
           },
           "ladbrokes_uk": {
             "away": 4.4,
-            "home": 1.83,
-            "draw": 3.5
+            "home": 1.85,
+            "draw": 3.4
           },
           "coral": {
             "away": 4.4,
-            "home": 1.83,
-            "draw": 3.5
+            "home": 1.85,
+            "draw": 3.4
           },
           "betfair_sb_uk": {
-            "away": 4.75,
-            "home": 1.8,
+            "away": 4.6,
+            "home": 1.83,
             "draw": 3.5
           }
         },
         "totals": {
           "2.25": {
-            "over": 1.75,
+            "over": 1.85,
             "bookmaker_over": "casumo",
             "under": 1.91,
             "bookmaker_under": "casumo"
           },
           "2.5": {
-            "over": 2.02,
+            "over": 2.1,
             "bookmaker_over": "leovegas",
-            "under": 1.8,
+            "under": 1.75,
             "bookmaker_under": "grosvenor"
           }
         },
@@ -919,26 +919,7 @@
       },
       "model_disagreement": 0.008442182928137051,
       "shap_features": [],
-      "value_bets": [
-        {
-          "market": "Under 2.5 Goals",
-          "market_type": "over_under",
-          "confidence": "low",
-          "confidence_tier": "low",
-          "bookmaker": "grosvenor",
-          "full_kelly": 50.0,
-          "half_kelly": 25.0,
-          "full_kelly_pct": 0.05,
-          "half_kelly_pct": 0.025,
-          "edge": 0.05995733996563657,
-          "model_prob": 0.5887531514839612,
-          "implied_prob": 0.5287958115183247,
-          "raw_implied_prob": 0.5555555555555556,
-          "expected_value": 0.059755672671130244,
-          "recommendation": "bet",
-          "decimal_odds": 1.8
-        }
-      ],
+      "value_bets": [],
       "narrative": "Leeds vs Everton \u2014 Matchweek 19\n\nOur model rates Leeds as 50% favorites (fair odds: 1.98), driven primarily by form and recent results. Leeds's expected goals stand at 1.5 while Everton are projected for 0.9 xG.\n\nThe match has a 41% chance of going over 2.5 goals, with both teams to score probability at 45%. We expect around 9 total corners and 4 cards.",
       "held_bets": []
     },
@@ -1693,11 +1674,11 @@
           },
           "williamhill": {
             "home": 1.8,
-            "away": 3.8,
-            "draw": 3.9
+            "away": 3.9,
+            "draw": 3.8
           },
           "betvictor": {
-            "home": 1.67,
+            "home": 1.7,
             "away": 3.4,
             "draw": 4.0
           },
@@ -1714,47 +1695,47 @@
           "boylesports": {
             "home": 1.8,
             "away": 4.0,
-            "draw": 4.0
+            "draw": 3.8
           },
           "betano_uk": {
-            "home": 1.67,
+            "home": 1.7,
             "away": 3.4,
             "draw": 4.0
           },
           "casumo": {
-            "home": 1.75,
-            "away": 3.9,
-            "draw": 3.9
+            "home": 1.8,
+            "away": 3.8,
+            "draw": 3.8
           },
           "unibet_uk": {
             "home": 1.84,
-            "away": 3.9,
+            "away": 4.0,
             "draw": 4.0
           },
           "betway": {
-            "home": 1.77,
+            "home": 1.8,
             "away": 3.8,
             "draw": 4.0
           },
           "sport888": {
             "home": 1.8,
-            "away": 3.8,
-            "draw": 3.9
+            "away": 3.9,
+            "draw": 3.8
           },
           "leovegas": {
             "home": 1.83,
-            "away": 3.65,
+            "away": 3.8,
             "draw": 3.9
           },
           "paddypower": {
             "home": 1.75,
-            "away": 3.8,
+            "away": 4.0,
             "draw": 3.8
           },
           "skybet": {
-            "home": 1.8,
-            "away": 3.9,
-            "draw": 3.9
+            "home": 1.75,
+            "away": 4.0,
+            "draw": 4.0
           },
           "betfair_ex_uk": {
             "home": 1.87,
@@ -1762,19 +1743,19 @@
             "draw": 4.2
           },
           "grosvenor": {
-            "home": 1.77,
-            "away": 4.0,
-            "draw": 4.1
+            "home": 1.81,
+            "away": 4.1,
+            "draw": 3.9
           },
           "livescorebet": {
-            "home": 1.75,
+            "home": 1.79,
             "away": 3.85,
-            "draw": 3.9
+            "draw": 3.75
           },
           "virginbet": {
-            "home": 1.75,
+            "home": 1.79,
             "away": 3.85,
-            "draw": 3.9
+            "draw": 3.75
           },
           "ladbrokes_uk": {
             "home": 1.83,
@@ -1782,33 +1763,33 @@
             "draw": 3.9
           },
           "coral": {
-            "home": 1.83,
+            "home": 1.85,
             "away": 3.9,
-            "draw": 4.0
+            "draw": 3.9
           },
           "betfair_sb_uk": {
             "home": 1.8,
-            "away": 4.0,
+            "away": 4.1,
             "draw": 4.0
           }
         },
         "totals": {
           "3.0": {
-            "over": 1.75,
+            "over": 1.8,
             "bookmaker_over": "casumo",
             "under": 1.91,
             "bookmaker_under": "casumo"
           },
           "3.5": {
-            "over": 2.2,
+            "over": 2.25,
             "bookmaker_over": "leovegas",
-            "under": 1.62,
+            "under": 1.6,
             "bookmaker_under": "leovegas"
           },
           "2.5": {
-            "over": 1.55,
+            "over": 1.56,
             "bookmaker_over": "grosvenor",
-            "under": 2.43,
+            "under": 2.4,
             "bookmaker_under": "grosvenor"
           }
         },
@@ -1825,17 +1806,17 @@
           "confidence": "low",
           "confidence_tier": "low",
           "bookmaker": "leovegas",
-          "full_kelly": 50.0,
-          "half_kelly": 25.0,
-          "full_kelly_pct": 0.05,
-          "half_kelly_pct": 0.025,
-          "edge": 0.06105986094749993,
+          "full_kelly": 31.936243503979103,
+          "half_kelly": 15.968121751989552,
+          "full_kelly_pct": 0.031936243503979105,
+          "half_kelly_pct": 0.015968121751989552,
+          "edge": 0.052560506898407744,
           "model_prob": 0.6369760913139921,
-          "implied_prob": 0.5759162303664922,
-          "raw_implied_prob": 0.6172839506172839,
-          "expected_value": 0.03190126792866732,
+          "implied_prob": 0.5844155844155844,
+          "raw_implied_prob": 0.625,
+          "expected_value": 0.019161746102387467,
           "recommendation": "bet",
-          "decimal_odds": 1.62
+          "decimal_odds": 1.6
         }
       ],
       "narrative": "Brighton vs Man United \u2014 Matchweek 19\n\nOur model rates Brighton as 56% favorites (fair odds: 1.77), driven primarily by form and recent results. Brighton's expected goals stand at 2.0 while Man United are projected for 1.1 xG.\n\nThe match has a 58% chance of going over 2.5 goals, with both teams to score probability at 57%. We expect around 9 total corners and 4 cards.",
@@ -2586,19 +2567,19 @@
       "odds_comparison": {
         "h2h": {
           "matchbook": {
-            "home": 1.18,
-            "away": 20.0,
-            "draw": 9.0
+            "home": 1.17,
+            "away": 21.0,
+            "draw": 9.4
           },
           "williamhill": {
-            "home": 1.17,
-            "away": 15.0,
-            "draw": 7.5
+            "home": 1.15,
+            "away": 17.0,
+            "draw": 8.0
           },
           "betvictor": {
-            "home": 1.12,
-            "away": 13.0,
-            "draw": 7.5
+            "home": 1.1,
+            "away": 14.0,
+            "draw": 8.0
           },
           "betfred_uk": {
             "home": 1.17,
@@ -2606,102 +2587,102 @@
             "draw": 8.0
           },
           "smarkets": {
-            "home": 1.18,
-            "away": 19.49,
-            "draw": 9.0
+            "home": 1.17,
+            "away": 20.0,
+            "draw": 9.2
           },
           "boylesports": {
-            "home": 1.17,
-            "away": 17.0,
-            "draw": 7.5
+            "home": 1.15,
+            "away": 19.0,
+            "draw": 8.0
           },
           "betano_uk": {
-            "home": 1.12,
-            "away": 13.0,
-            "draw": 7.5
+            "home": 1.1,
+            "away": 14.0,
+            "draw": 8.0
           },
           "casumo": {
             "home": 1.14,
-            "away": 13.0,
+            "away": 15.0,
             "draw": 7.0
           },
           "unibet_uk": {
-            "home": 1.17,
-            "away": 17.0,
-            "draw": 7.5
-          },
-          "betway": {
-            "home": 1.17,
-            "away": 13.0,
+            "home": 1.16,
+            "away": 18.0,
             "draw": 8.0
           },
+          "betway": {
+            "home": 1.15,
+            "away": 15.0,
+            "draw": 8.5
+          },
           "sport888": {
-            "home": 1.17,
-            "away": 13.0,
-            "draw": 7.5
+            "home": 1.15,
+            "away": 17.0,
+            "draw": 8.0
           },
           "leovegas": {
-            "home": 1.14,
-            "away": 13.0,
+            "home": 1.13,
+            "away": 15.0,
             "draw": 7.5
           },
           "paddypower": {
-            "home": 1.14,
-            "away": 15.0,
+            "home": 1.12,
+            "away": 17.0,
             "draw": 8.0
           },
           "skybet": {
+            "home": 1.13,
+            "away": 15.0,
+            "draw": 8.0
+          },
+          "betfair_ex_uk": {
+            "home": 1.17,
+            "away": 21.0,
+            "draw": 9.4
+          },
+          "grosvenor": {
+            "home": 1.15,
+            "away": 17.0,
+            "draw": 8.0
+          },
+          "livescorebet": {
             "home": 1.14,
             "away": 15.0,
             "draw": 7.5
           },
-          "betfair_ex_uk": {
-            "home": 1.18,
-            "away": 20.0,
-            "draw": 9.0
-          },
-          "grosvenor": {
-            "home": 1.16,
-            "away": 16.0,
-            "draw": 7.5
-          },
-          "livescorebet": {
-            "home": 1.15,
-            "away": 14.0,
-            "draw": 7.5
-          },
           "virginbet": {
-            "home": 1.15,
-            "away": 14.0,
+            "home": 1.14,
+            "away": 15.0,
             "draw": 7.5
           },
           "ladbrokes_uk": {
-            "home": 1.18,
-            "away": 12.0,
-            "draw": 7.5
-          },
-          "coral": {
-            "home": 1.18,
-            "away": 12.0,
+            "home": 1.17,
+            "away": 13.0,
             "draw": 8.0
           },
+          "coral": {
+            "home": 1.17,
+            "away": 13.0,
+            "draw": 8.5
+          },
           "betfair_sb_uk": {
-            "home": 1.15,
-            "away": 17.0,
+            "home": 1.14,
+            "away": 18.0,
             "draw": 8.5
           }
         },
         "totals": {
           "3.5": {
-            "over": 2.18,
+            "over": 2.16,
             "bookmaker_over": "matchbook",
-            "under": 1.81,
+            "under": 1.82,
             "bookmaker_under": "matchbook"
           },
           "3.25": {
-            "over": 1.83,
+            "over": 1.8,
             "bookmaker_over": "casumo",
-            "under": 1.85,
+            "under": 1.91,
             "bookmaker_under": "casumo"
           }
         },
@@ -3200,13 +3181,13 @@
             "team": "Crystal Palace",
             "position": "FWD",
             "side": "away",
-            "lambda_player": 0.17201114129055672,
-            "anytime_prob": 0.15803020751385455,
-            "two_plus_prob": 0.01320202257613945,
-            "first_scorer_prob": 0.025983215318581877,
+            "lambda_player": 0.16253580889337715,
+            "anytime_prob": 0.15001434736517416,
+            "two_plus_prob": 0.011861241766407654,
+            "first_scorer_prob": 0.02330311146578057,
             "xg_per_90": 0.3015056461731493,
             "goals_scored": 3,
-            "xg_share": 0.16382770234408603,
+            "xg_share": 0.15480315937594033,
             "minutes": 797
           },
           {
@@ -3216,13 +3197,13 @@
             "team": "Crystal Palace",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.161703357542808,
-            "anytime_prob": 0.1493064810694248,
-            "two_plus_prob": 0.011746482818444481,
-            "first_scorer_prob": 0.02307777325065913,
+            "lambda_player": 0.1527958353267328,
+            "anytime_prob": 0.14169506052831216,
+            "two_plus_prob": 0.01054964033667477,
+            "first_scorer_prob": 0.02069180070304456,
             "xg_per_90": 0.18072,
             "goals_scored": 3,
-            "xg_share": 0.15401031194144418,
+            "xg_share": 0.14552656555565924,
             "minutes": 1250
           },
           {
@@ -3232,14 +3213,30 @@
             "team": "Crystal Palace",
             "position": "FWD",
             "side": "away",
-            "lambda_player": 0.15977064809010513,
-            "anytime_prob": 0.14766074781420968,
-            "two_plus_prob": 0.011481953099850395,
-            "first_scorer_prob": 0.022550608479431883,
+            "lambda_player": 0.15096959028298704,
+            "anytime_prob": 0.14012615321802757,
+            "two_plus_prob": 0.010311350874297215,
+            "first_scorer_prob": 0.020218118369689213,
             "xg_per_90": 0.5443902439024391,
             "goals_scored": 1,
-            "xg_share": 0.15216955124094883,
+            "xg_share": 0.1437872042143566,
             "minutes": 410
+          },
+          {
+            "player_id": 644,
+            "name": "Quinten Timber",
+            "web_name": "Timber",
+            "team": "Crystal Palace",
+            "position": "MID",
+            "side": "away",
+            "lambda_player": 0.08937509319455456,
+            "anytime_prob": 0.08549751442525466,
+            "two_plus_prob": 0.0037637695503600077,
+            "first_scorer_prob": 0.00730301269265941,
+            "xg_per_90": 0.07374581939799331,
+            "goals_scored": 0,
+            "xg_share": 0.08512306851170387,
+            "minutes": 598
           },
           {
             "player_id": 588,
@@ -3248,13 +3245,13 @@
             "team": "Crystal Palace",
             "position": "DEF",
             "side": "away",
-            "lambda_player": 0.08246226998198976,
-            "anytime_prob": 0.07915381925564036,
-            "two_plus_prob": 0.0032187528872148347,
-            "first_scorer_prob": 0.0062391203781532725,
+            "lambda_player": 0.07791978853315458,
+            "anytime_prob": 0.07496137772739353,
+            "two_plus_prob": 0.002882563894911372,
+            "first_scorer_prob": 0.0055823541333359546,
             "xg_per_90": 0.10746268656716418,
             "goals_scored": 1,
-            "xg_share": 0.07853912322113489,
+            "xg_share": 0.07421275056224855,
             "minutes": 1072
           },
           {
@@ -3264,13 +3261,13 @@
             "team": "Crystal Palace",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.06700059436036666,
-            "anytime_prob": 0.06480535450602098,
-            "two_plus_prob": 0.0021467574152919944,
-            "first_scorer_prob": 0.004150359824931126,
+            "lambda_player": 0.0633098281831881,
+            "anytime_prob": 0.06134739239985343,
+            "two_plus_prob": 0.0019214570889866667,
+            "first_scorer_prob": 0.0037119259268048334,
             "xg_per_90": 0.18317025440313112,
             "goals_scored": 1,
-            "xg_share": 0.0638130376171721,
+            "xg_share": 0.06029785983182695,
             "minutes": 511
           },
           {
@@ -3280,13 +3277,13 @@
             "team": "Crystal Palace",
             "position": "DEF",
             "side": "away",
-            "lambda_player": 0.062490938970726606,
-            "anytime_prob": 0.06057842509869815,
-            "two_plus_prob": 0.0018730887937570273,
-            "first_scorer_prob": 0.0036185221319909575,
+            "lambda_player": 0.059048589747781204,
+            "anytime_prob": 0.05733903561421505,
+            "two_plus_prob": 0.0016762350569510462,
+            "first_scorer_prob": 0.0032358767587389132,
             "xg_per_90": 0.08402309913378248,
             "goals_scored": 1,
-            "xg_share": 0.05951792931601628,
+            "xg_share": 0.056239350035453974,
             "minutes": 1039
           },
           {
@@ -3296,30 +3293,14 @@
             "team": "Crystal Palace",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.05991399303378942,
-            "anytime_prob": 0.05815446462202367,
-            "two_plus_prob": 0.0017247377764819313,
-            "first_scorer_prob": 0.0033304853755183983,
+            "lambda_player": 0.05661359635612014,
+            "anytime_prob": 0.05504086551638265,
+            "two_plus_prob": 0.0015433305036984882,
+            "first_scorer_prob": 0.002978091639098467,
             "xg_per_90": 0.1924137931034483,
             "goals_scored": 2,
-            "xg_share": 0.05706358171535581,
+            "xg_share": 0.05392020158038372,
             "minutes": 435
-          },
-          {
-            "player_id": 204,
-            "name": "Tyrick Mitchell",
-            "web_name": "Mitchell",
-            "team": "Crystal Palace",
-            "position": "DEF",
-            "side": "away",
-            "lambda_player": 0.0508946822545093,
-            "anytime_prob": 0.0496212429900561,
-            "two_plus_prob": 0.001252018130599504,
-            "first_scorer_prob": 0.0024139943581485968,
-            "xg_per_90": 0.05851851851851852,
-            "goals_scored": 2,
-            "xg_share": 0.04847336511304419,
-            "minutes": 1215
           }
         ],
         "top_scorers": [
@@ -3426,13 +3407,13 @@
             "team": "Crystal Palace",
             "position": "FWD",
             "side": "away",
-            "lambda_player": 0.17201114129055672,
-            "anytime_prob": 0.15803020751385455,
-            "two_plus_prob": 0.01320202257613945,
-            "first_scorer_prob": 0.025983215318581877,
+            "lambda_player": 0.16253580889337715,
+            "anytime_prob": 0.15001434736517416,
+            "two_plus_prob": 0.011861241766407654,
+            "first_scorer_prob": 0.02330311146578057,
             "xg_per_90": 0.3015056461731493,
             "goals_scored": 3,
-            "xg_share": 0.16382770234408603,
+            "xg_share": 0.15480315937594033,
             "minutes": 797
           },
           {
@@ -3442,13 +3423,13 @@
             "team": "Crystal Palace",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.161703357542808,
-            "anytime_prob": 0.1493064810694248,
-            "two_plus_prob": 0.011746482818444481,
-            "first_scorer_prob": 0.02307777325065913,
+            "lambda_player": 0.1527958353267328,
+            "anytime_prob": 0.14169506052831216,
+            "two_plus_prob": 0.01054964033667477,
+            "first_scorer_prob": 0.02069180070304456,
             "xg_per_90": 0.18072,
             "goals_scored": 3,
-            "xg_share": 0.15401031194144418,
+            "xg_share": 0.14552656555565924,
             "minutes": 1250
           }
         ],
@@ -3460,129 +3441,123 @@
       "odds_comparison": {
         "h2h": {
           "matchbook": {
-            "home": 1.66,
-            "away": 5.6,
+            "home": 1.65,
+            "away": 5.8,
             "draw": 4.4
           },
           "williamhill": {
-            "home": 1.65,
-            "away": 4.75,
+            "home": 1.6,
+            "away": 5.0,
             "draw": 4.0
           },
           "betvictor": {
-            "home": 1.53,
-            "away": 4.2,
+            "home": 1.5,
+            "away": 4.5,
             "draw": 4.2
           },
           "betfred_uk": {
             "home": 1.6,
             "away": 5.0,
-            "draw": 4.33
+            "draw": 4.2
           },
           "smarkets": {
-            "home": 1.66,
-            "away": 5.6,
+            "home": 1.65,
+            "away": 5.8,
             "draw": 4.4
           },
           "boylesports": {
             "home": 1.6,
-            "away": 4.75,
-            "draw": 4.33
+            "away": 5.0,
+            "draw": 4.2
           },
           "betano_uk": {
-            "home": 1.53,
-            "away": 4.2,
+            "home": 1.5,
+            "away": 4.5,
             "draw": 4.2
           },
           "casumo": {
-            "home": 1.6,
+            "home": 1.57,
             "away": 4.75,
             "draw": 4.0
           },
           "unibet_uk": {
-            "home": 1.62,
-            "away": 5.0,
+            "home": 1.6,
+            "away": 5.25,
             "draw": 4.35
           },
           "betway": {
-            "home": 1.6,
-            "away": 4.75,
+            "home": 1.57,
+            "away": 5.25,
             "draw": 4.33
           },
           "sport888": {
-            "home": 1.65,
-            "away": 4.6,
+            "home": 1.6,
+            "away": 5.0,
             "draw": 4.0
           },
           "leovegas": {
-            "home": 1.58,
-            "away": 4.75,
+            "home": 1.55,
+            "away": 5.0,
             "draw": 4.2
           },
           "paddypower": {
-            "home": 1.6,
+            "home": 1.57,
             "away": 5.0,
-            "draw": 4.0
+            "draw": 4.2
           },
           "skybet": {
-            "home": 1.6,
+            "home": 1.57,
             "away": 5.0,
-            "draw": 4.0
+            "draw": 4.2
           },
           "betfair_ex_uk": {
-            "home": 1.66,
-            "away": 5.6,
+            "home": 1.65,
+            "away": 5.8,
             "draw": 4.4
           },
           "grosvenor": {
-            "home": 1.6,
-            "away": 5.1,
-            "draw": 4.2
+            "home": 1.56,
+            "away": 5.4,
+            "draw": 4.25
           },
           "livescorebet": {
-            "home": 1.58,
-            "away": 4.9,
-            "draw": 4.0
+            "home": 1.54,
+            "away": 5.25,
+            "draw": 4.1
           },
           "virginbet": {
-            "home": 1.58,
-            "away": 4.9,
-            "draw": 4.0
+            "home": 1.54,
+            "away": 5.25,
+            "draw": 4.1
           },
           "ladbrokes_uk": {
-            "home": 1.61,
-            "away": 4.8,
+            "home": 1.6,
+            "away": 5.0,
             "draw": 4.2
           },
           "coral": {
-            "home": 1.65,
-            "away": 4.8,
+            "home": 1.61,
+            "away": 5.0,
             "draw": 4.2
           },
           "betfair_sb_uk": {
-            "home": 1.62,
+            "home": 1.6,
             "away": 5.0,
-            "draw": 4.2
+            "draw": 4.33
           }
         },
         "totals": {
           "2.5": {
-            "over": 1.65,
+            "over": 1.66,
             "bookmaker_over": "matchbook",
-            "under": 2.5,
+            "under": 2.48,
             "bookmaker_under": "matchbook"
           },
           "3.0": {
             "over": 1.85,
             "bookmaker_over": "casumo",
-            "under": 1.83,
+            "under": 1.8,
             "bookmaker_under": "casumo"
-          },
-          "3.5": {
-            "over": 2.3,
-            "bookmaker_over": "leovegas",
-            "under": 1.57,
-            "bookmaker_under": "leovegas"
           }
         },
         "bookmaker_home": "matchbook",
@@ -3950,13 +3925,13 @@
             "team": "Liverpool",
             "position": "FWD",
             "side": "home",
-            "lambda_player": 0.7524828809612156,
-            "anytime_prob": 0.5288048223852369,
-            "two_plus_prob": 0.17423851763864823,
-            "first_scorer_prob": 0.14300461482602028,
+            "lambda_player": 0.6855597667409442,
+            "anytime_prob": 0.4961918644093444,
+            "two_plus_prob": 0.1508012764916245,
+            "first_scorer_prob": 0.12223312211698868,
             "xg_per_90": 0.6536707056307911,
             "goals_scored": 7,
-            "xg_share": 0.2699570161669547,
+            "xg_share": 0.24594801252766008,
             "minutes": 1403
           },
           {
@@ -3966,14 +3941,30 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.3071961515994757,
-            "anytime_prob": 0.2644936839834513,
-            "two_plus_prob": 0.03854897422605971,
-            "first_scorer_prob": 0.029200419985567102,
+            "lambda_player": 0.27987523352721577,
+            "anytime_prob": 0.24412195618990173,
+            "two_plus_prob": 0.03257041216045545,
+            "first_scorer_prob": 0.024550777677021858,
             "xg_per_90": 0.26181818181818184,
             "goals_scored": 4,
-            "xg_share": 0.11020816361673522,
+            "xg_share": 0.10040664692002611,
             "minutes": 1430
+          },
+          {
+            "player_id": 371,
+            "name": "Ryan Gravenberch",
+            "web_name": "Gravenberch",
+            "team": "Liverpool",
+            "position": "MID",
+            "side": "home",
+            "lambda_player": 0.24600198783557714,
+            "anytime_prob": 0.2180793294057951,
+            "two_plus_prob": 0.02572529010989319,
+            "first_scorer_prob": 0.01927733802298359,
+            "xg_per_90": 0.04486803519061584,
+            "goals_scored": 0,
+            "xg_share": 0.08825444975226591,
+            "minutes": 341
           },
           {
             "player_id": 368,
@@ -3982,13 +3973,13 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.25033532546207277,
-            "anytime_prob": 0.22146032488052225,
-            "two_plus_prob": 0.026564341924351392,
-            "first_scorer_prob": 0.01992397978662767,
+            "lambda_player": 0.22807140424453398,
+            "anytime_prob": 0.2039325847863772,
+            "two_plus_prob": 0.022372371525289758,
+            "first_scorer_prob": 0.01671288418002336,
             "xg_per_90": 0.2387323943661972,
             "goals_scored": 3,
-            "xg_share": 0.0898090564088299,
+            "xg_share": 0.0818217627545405,
             "minutes": 1278
           },
           {
@@ -3998,13 +3989,13 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.23410783644428793,
-            "anytime_prob": 0.20872351714769888,
-            "two_plus_prob": 0.02347949171790098,
-            "first_scorer_prob": 0.017560842876999327,
+            "lambda_player": 0.2143507900316637,
+            "anytime_prob": 0.19293477507509083,
+            "two_plus_prob": 0.019939706505354177,
+            "first_scorer_prob": 0.014860367330100916,
             "xg_per_90": 0.05625,
             "goals_scored": 1,
-            "xg_share": 0.0839873631504699,
+            "xg_share": 0.07689942343413904,
             "minutes": 720
           },
           {
@@ -4014,13 +4005,13 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.22596639997461435,
-            "anytime_prob": 0.20225509453555757,
-            "two_plus_prob": 0.02199155014966847,
-            "first_scorer_prob": 0.016424847946996973,
+            "lambda_player": 0.20586976312338467,
+            "anytime_prob": 0.18606092573686484,
+            "two_plus_prob": 0.018495481321446183,
+            "first_scorer_prob": 0.013763905602606019,
             "xg_per_90": 0.28538860103626945,
             "goals_scored": 1,
-            "xg_share": 0.08106658189115619,
+            "xg_share": 0.07385681239790383,
             "minutes": 965
           },
           {
@@ -4030,13 +4021,13 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.212674258799637,
-            "anytime_prob": 0.19158057015299335,
-            "two_plus_prob": 0.01965056711105606,
-            "first_scorer_prob": 0.014642809446219115,
+            "lambda_player": 0.1937597770573032,
+            "anytime_prob": 0.17614421043854223,
+            "two_plus_prob": 0.01651409632574566,
+            "first_scorer_prob": 0.012263824938341899,
             "xg_per_90": 0.20297572435395458,
             "goals_scored": 3,
-            "xg_share": 0.07629795942697053,
+            "xg_share": 0.06951229402155654,
             "minutes": 1277
           },
           {
@@ -4046,30 +4037,14 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.1528596235122391,
-            "anytime_prob": 0.1417498084968568,
-            "two_plus_prob": 0.010558007344379228,
-            "first_scorer_prob": 0.007787055819974221,
+            "lambda_player": 0.1392648397599367,
+            "anytime_prob": 0.13000241200764973,
+            "two_plus_prob": 0.008842337324363639,
+            "first_scorer_prob": 0.006505592211996537,
             "xg_per_90": 0.22775061124694376,
             "goals_scored": 3,
-            "xg_share": 0.05483915833813507,
+            "xg_share": 0.04996196132799376,
             "minutes": 818
-          },
-          {
-            "player_id": 367,
-            "name": "Cody Gakpo",
-            "web_name": "Gakpo",
-            "team": "Liverpool",
-            "position": "MID",
-            "side": "home",
-            "lambda_player": 0.14621355292475044,
-            "anytime_prob": 0.13602682051682857,
-            "two_plus_prob": 0.009702232312900988,
-            "first_scorer_prob": 0.0071477639012843585,
-            "xg_per_90": 0.22904884318766067,
-            "goals_scored": 3,
-            "xg_share": 0.052454847106042236,
-            "minutes": 778
           }
         ],
         "away_scorers": [
@@ -4210,13 +4185,13 @@
             "team": "Liverpool",
             "position": "FWD",
             "side": "home",
-            "lambda_player": 0.7524828809612156,
-            "anytime_prob": 0.5288048223852369,
-            "two_plus_prob": 0.17423851763864823,
-            "first_scorer_prob": 0.14300461482602028,
+            "lambda_player": 0.6855597667409442,
+            "anytime_prob": 0.4961918644093444,
+            "two_plus_prob": 0.1508012764916245,
+            "first_scorer_prob": 0.12223312211698868,
             "xg_per_90": 0.6536707056307911,
             "goals_scored": 7,
-            "xg_share": 0.2699570161669547,
+            "xg_share": 0.24594801252766008,
             "minutes": 1403
           },
           {
@@ -4226,14 +4201,30 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.3071961515994757,
-            "anytime_prob": 0.2644936839834513,
-            "two_plus_prob": 0.03854897422605971,
-            "first_scorer_prob": 0.029200419985567102,
+            "lambda_player": 0.27987523352721577,
+            "anytime_prob": 0.24412195618990173,
+            "two_plus_prob": 0.03257041216045545,
+            "first_scorer_prob": 0.024550777677021858,
             "xg_per_90": 0.26181818181818184,
             "goals_scored": 4,
-            "xg_share": 0.11020816361673522,
+            "xg_share": 0.10040664692002611,
             "minutes": 1430
+          },
+          {
+            "player_id": 371,
+            "name": "Ryan Gravenberch",
+            "web_name": "Gravenberch",
+            "team": "Liverpool",
+            "position": "MID",
+            "side": "home",
+            "lambda_player": 0.24600198783557714,
+            "anytime_prob": 0.2180793294057951,
+            "two_plus_prob": 0.02572529010989319,
+            "first_scorer_prob": 0.01927733802298359,
+            "xg_per_90": 0.04486803519061584,
+            "goals_scored": 0,
+            "xg_share": 0.08825444975226591,
+            "minutes": 341
           },
           {
             "player_id": 368,
@@ -4242,13 +4233,13 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.25033532546207277,
-            "anytime_prob": 0.22146032488052225,
-            "two_plus_prob": 0.026564341924351392,
-            "first_scorer_prob": 0.01992397978662767,
+            "lambda_player": 0.22807140424453398,
+            "anytime_prob": 0.2039325847863772,
+            "two_plus_prob": 0.022372371525289758,
+            "first_scorer_prob": 0.01671288418002336,
             "xg_per_90": 0.2387323943661972,
             "goals_scored": 3,
-            "xg_share": 0.0898090564088299,
+            "xg_share": 0.0818217627545405,
             "minutes": 1278
           },
           {
@@ -4258,13 +4249,13 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.23410783644428793,
-            "anytime_prob": 0.20872351714769888,
-            "two_plus_prob": 0.02347949171790098,
-            "first_scorer_prob": 0.017560842876999327,
+            "lambda_player": 0.2143507900316637,
+            "anytime_prob": 0.19293477507509083,
+            "two_plus_prob": 0.019939706505354177,
+            "first_scorer_prob": 0.014860367330100916,
             "xg_per_90": 0.05625,
             "goals_scored": 1,
-            "xg_share": 0.0839873631504699,
+            "xg_share": 0.07689942343413904,
             "minutes": 720
           },
           {
@@ -4274,13 +4265,13 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.22596639997461435,
-            "anytime_prob": 0.20225509453555757,
-            "two_plus_prob": 0.02199155014966847,
-            "first_scorer_prob": 0.016424847946996973,
+            "lambda_player": 0.20586976312338467,
+            "anytime_prob": 0.18606092573686484,
+            "two_plus_prob": 0.018495481321446183,
+            "first_scorer_prob": 0.013763905602606019,
             "xg_per_90": 0.28538860103626945,
             "goals_scored": 1,
-            "xg_share": 0.08106658189115619,
+            "xg_share": 0.07385681239790383,
             "minutes": 965
           },
           {
@@ -4290,13 +4281,13 @@
             "team": "Liverpool",
             "position": "MID",
             "side": "home",
-            "lambda_player": 0.212674258799637,
-            "anytime_prob": 0.19158057015299335,
-            "two_plus_prob": 0.01965056711105606,
-            "first_scorer_prob": 0.014642809446219115,
+            "lambda_player": 0.1937597770573032,
+            "anytime_prob": 0.17614421043854223,
+            "two_plus_prob": 0.01651409632574566,
+            "first_scorer_prob": 0.012263824938341899,
             "xg_per_90": 0.20297572435395458,
             "goals_scored": 3,
-            "xg_share": 0.07629795942697053,
+            "xg_share": 0.06951229402155654,
             "minutes": 1277
           },
           {
@@ -4314,22 +4305,6 @@
             "goals_scored": 2,
             "xg_share": 0.20365497668835453,
             "minutes": 984
-          },
-          {
-            "player_id": 377,
-            "name": "Victor Munoz",
-            "web_name": "Munoz",
-            "team": "Liverpool",
-            "position": "MID",
-            "side": "home",
-            "lambda_player": 0.1528596235122391,
-            "anytime_prob": 0.1417498084968568,
-            "two_plus_prob": 0.010558007344379228,
-            "first_scorer_prob": 0.007787055819974221,
-            "xg_per_90": 0.22775061124694376,
-            "goals_scored": 3,
-            "xg_share": 0.05483915833813507,
-            "minutes": 818
           }
         ],
         "match_xg": {
@@ -4341,8 +4316,8 @@
         "h2h": {
           "matchbook": {
             "away": 13.0,
-            "home": 1.26,
-            "draw": 7.4
+            "home": 1.27,
+            "draw": 7.2
           },
           "williamhill": {
             "away": 10.0,
@@ -4361,13 +4336,13 @@
           },
           "smarkets": {
             "away": 13.0,
-            "home": 1.26,
-            "draw": 7.4
+            "home": 1.27,
+            "draw": 7.2
           },
           "boylesports": {
             "away": 11.0,
             "home": 1.22,
-            "draw": 6.5
+            "draw": 6.0
           },
           "betano_uk": {
             "away": 8.5,
@@ -4375,18 +4350,18 @@
             "draw": 6.5
           },
           "casumo": {
-            "away": 10.0,
-            "home": 1.2,
-            "draw": 6.5
+            "away": 9.0,
+            "home": 1.22,
+            "draw": 6.0
           },
           "unibet_uk": {
-            "away": 10.5,
+            "away": 11.0,
             "home": 1.23,
-            "draw": 6.5
+            "draw": 7.0
           },
           "betway": {
             "away": 9.0,
-            "home": 1.22,
+            "home": 1.25,
             "draw": 6.5
           },
           "sport888": {
@@ -4397,7 +4372,7 @@
           "leovegas": {
             "away": 9.5,
             "home": 1.21,
-            "draw": 6.5
+            "draw": 6.75
           },
           "paddypower": {
             "away": 10.0,
@@ -4410,24 +4385,24 @@
             "draw": 6.5
           },
           "betfair_ex_uk": {
-            "away": 13.0,
-            "home": 1.26,
-            "draw": 7.4
+            "away": 12.5,
+            "home": 1.27,
+            "draw": 7.2
           },
           "grosvenor": {
-            "away": 11.0,
-            "home": 1.24,
-            "draw": 6.5
+            "away": 11.5,
+            "home": 1.22,
+            "draw": 7.0
           },
           "livescorebet": {
-            "away": 10.0,
-            "home": 1.22,
-            "draw": 6.0
+            "away": 10.5,
+            "home": 1.2,
+            "draw": 6.5
           },
           "virginbet": {
-            "away": 10.0,
-            "home": 1.22,
-            "draw": 6.0
+            "away": 10.5,
+            "home": 1.2,
+            "draw": 6.5
           },
           "coral": {
             "away": 8.5,
@@ -4447,9 +4422,9 @@
         },
         "totals": {
           "3.5": {
-            "over": 1.91,
+            "over": 1.94,
             "bookmaker_over": "matchbook",
-            "under": 2.08,
+            "under": 2.02,
             "bookmaker_under": "matchbook"
           }
         },
@@ -5208,7 +5183,7 @@
       "odds_comparison": {
         "h2h": {
           "matchbook": {
-            "away": 4.6,
+            "away": 4.7,
             "home": 1.94,
             "draw": 3.65
           },
@@ -5218,9 +5193,9 @@
             "draw": 3.4
           },
           "betvictor": {
-            "away": 3.6,
-            "home": 1.8,
-            "draw": 3.4
+            "away": 3.7,
+            "home": 1.77,
+            "draw": 3.5
           },
           "betfred_uk": {
             "away": 4.2,
@@ -5228,7 +5203,7 @@
             "draw": 3.5
           },
           "smarkets": {
-            "away": 4.6,
+            "away": 4.7,
             "home": 1.94,
             "draw": 3.65
           },
@@ -5238,9 +5213,9 @@
             "draw": 3.5
           },
           "betano_uk": {
-            "away": 3.6,
-            "home": 1.8,
-            "draw": 3.4
+            "away": 3.7,
+            "home": 1.77,
+            "draw": 3.5
           },
           "casumo": {
             "away": 4.0,
@@ -5249,23 +5224,23 @@
           },
           "unibet_uk": {
             "away": 4.25,
-            "home": 1.88,
-            "draw": 3.6
+            "home": 1.9,
+            "draw": 3.5
           },
           "betway": {
             "away": 4.0,
-            "home": 1.85,
-            "draw": 3.6
+            "home": 1.88,
+            "draw": 3.5
           },
           "sport888": {
-            "away": 3.9,
+            "away": 4.0,
             "home": 1.85,
             "draw": 3.4
           },
           "leovegas": {
-            "away": 3.95,
-            "home": 1.85,
-            "draw": 3.45
+            "away": 4.0,
+            "home": 1.83,
+            "draw": 3.5
           },
           "paddypower": {
             "away": 4.33,
@@ -5278,7 +5253,7 @@
             "draw": 3.4
           },
           "betfair_ex_uk": {
-            "away": 4.6,
+            "away": 4.7,
             "home": 1.94,
             "draw": 3.65
           },
@@ -5300,7 +5275,7 @@
           "ladbrokes_uk": {
             "away": 4.0,
             "home": 1.91,
-            "draw": 3.4
+            "draw": 3.5
           },
           "coral": {
             "away": 4.0,
@@ -5315,10 +5290,10 @@
         },
         "totals": {
           "2.5": {
-            "over": 2.06,
-            "bookmaker_over": "matchbook",
-            "under": 1.92,
-            "bookmaker_under": "matchbook"
+            "over": 2.0,
+            "bookmaker_over": "grosvenor",
+            "under": 1.8,
+            "bookmaker_under": "leovegas"
           }
         },
         "bookmaker_home": "matchbook",
@@ -5816,13 +5791,13 @@
             "team": "Hull City",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.31461446920722025,
-            "anytime_prob": 0.269929715404997,
-            "two_plus_prob": 0.04023904033317591,
-            "first_scorer_prob": 0.07740624727975486,
+            "lambda_player": 0.2760036853804946,
+            "anytime_prob": 0.24118986574797951,
+            "two_plus_prob": 0.03175547219035399,
+            "first_scorer_prob": 0.060669064456792716,
             "xg_per_90": 0.25502471169686985,
             "goals_scored": 4,
-            "xg_share": 0.28630430085654923,
+            "xg_share": 0.2511678575235725,
             "minutes": 1214
           },
           {
@@ -5832,13 +5807,13 @@
             "team": "Hull City",
             "position": "DEF",
             "side": "away",
-            "lambda_player": 0.14267400347769293,
-            "anytime_prob": 0.13296332623075535,
-            "two_plus_prob": 0.009259732822114827,
-            "first_scorer_prob": 0.017291128684879746,
+            "lambda_player": 0.12516446197487546,
+            "anytime_prob": 0.11764822266470554,
+            "two_plus_prob": 0.007209137181958286,
+            "first_scorer_prob": 0.013420224116678361,
             "xg_per_90": 0.10384615384615385,
             "goals_scored": 1,
-            "xg_share": 0.12983567131866772,
+            "xg_share": 0.11390170283045731,
             "minutes": 1352
           },
           {
@@ -5848,14 +5823,30 @@
             "team": "Hull City",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.10883465649900935,
-            "anytime_prob": 0.10312130169679468,
-            "two_plus_prob": 0.005509816645686685,
-            "first_scorer_prob": 0.010229684073867996,
+            "lambda_player": 0.09547801907057808,
+            "anytime_prob": 0.09106165925639231,
+            "two_plus_prob": 0.004278027024894535,
+            "first_scorer_prob": 0.007923778383522538,
             "xg_per_90": 0.27251908396946567,
             "goals_scored": 1,
-            "xg_share": 0.09904131337770164,
+            "xg_share": 0.0868865553642591,
             "minutes": 393
+          },
+          {
+            "player_id": 576,
+            "name": "Elliot Stroud",
+            "web_name": "Stroud",
+            "team": "Hull City",
+            "position": "MID",
+            "side": "away",
+            "lambda_player": 0.09022913503058043,
+            "anytime_prob": 0.08627820438868816,
+            "two_plus_prob": 0.0038338771120906973,
+            "first_scorer_prob": 0.00709481790292803,
+            "xg_per_90": 0.023142857142857142,
+            "goals_scored": 0,
+            "xg_share": 0.08210998523658698,
+            "minutes": 700
           },
           {
             "player_id": 279,
@@ -5864,13 +5855,13 @@
             "team": "Hull City",
             "position": "DEF",
             "side": "away",
-            "lambda_player": 0.10151804093605074,
-            "anytime_prob": 0.09653512015692933,
-            "two_plus_prob": 0.004817135500736328,
-            "first_scorer_prob": 0.008932544612228735,
+            "lambda_player": 0.08905932871289216,
+            "anytime_prob": 0.08520870142587433,
+            "two_plus_prob": 0.0037380024624678043,
+            "first_scorer_prob": 0.006916027717935179,
             "xg_per_90": 0.06359007001909613,
             "goals_scored": 1,
-            "xg_share": 0.09238307382289818,
+            "xg_share": 0.08104544239859462,
             "minutes": 1571
           },
           {
@@ -5880,13 +5871,13 @@
             "team": "Hull City",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.09430330924480633,
-            "anytime_prob": 0.08999329306922843,
-            "two_plus_prob": 0.004176649170688038,
-            "first_scorer_prob": 0.007735416476167074,
+            "lambda_player": 0.08692832351414044,
+            "anytime_prob": 0.08325719781918572,
+            "two_plus_prob": 0.0035662829319522554,
+            "first_scorer_prob": 0.00659593633133894,
             "xg_per_90": 0.028094725511302474,
             "goals_scored": 0,
-            "xg_share": 0.08581755025389534,
+            "xg_share": 0.07910619289399402,
             "minutes": 929
           },
           {
@@ -5896,13 +5887,13 @@
             "team": "Hull City",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.09248586193896739,
-            "anytime_prob": 0.08833789999224051,
-            "two_plus_prob": 0.004022044875933786,
-            "first_scorer_prob": 0.0074467889103478685,
+            "lambda_player": 0.08513750890434604,
+            "anytime_prob": 0.0816140105328611,
+            "two_plus_prob": 0.0034249151769759206,
+            "first_scorer_prob": 0.006332555716015649,
             "xg_per_90": 0.047435897435897434,
             "goals_scored": 1,
-            "xg_share": 0.08416364354848214,
+            "xg_share": 0.07747652237657361,
             "minutes": 702
           },
           {
@@ -5912,30 +5903,14 @@
             "team": "Hull City",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.07499530952032576,
-            "anytime_prob": 0.0722521620992761,
-            "two_plus_prob": 0.002675425839098286,
-            "first_scorer_prob": 0.004938915246883053,
+            "lambda_player": 0.06579157616628069,
+            "anytime_prob": 0.06367400339037599,
+            "two_plus_prob": 0.00207164026796524,
+            "first_scorer_prob": 0.0038179110701380475,
             "xg_per_90": 0.09224999999999998,
             "goals_scored": 1,
-            "xg_share": 0.06824695543673558,
+            "xg_share": 0.05987140789806089,
             "minutes": 800
-          },
-          {
-            "player_id": 290,
-            "name": "Regan Slater",
-            "web_name": "Slater",
-            "team": "Hull City",
-            "position": "MID",
-            "side": "away",
-            "lambda_player": 0.06402038617588784,
-            "anytime_prob": 0.062014122609260314,
-            "two_plus_prob": 0.0019639045111761733,
-            "first_scorer_prob": 0.0036187244705846544,
-            "xg_per_90": 0.040229885057471264,
-            "goals_scored": 1,
-            "xg_share": 0.058259596104530374,
-            "minutes": 1566
           }
         ],
         "top_scorers": [
@@ -5946,13 +5921,13 @@
             "team": "Hull City",
             "position": "MID",
             "side": "away",
-            "lambda_player": 0.31461446920722025,
-            "anytime_prob": 0.269929715404997,
-            "two_plus_prob": 0.04023904033317591,
-            "first_scorer_prob": 0.07740624727975486,
+            "lambda_player": 0.2760036853804946,
+            "anytime_prob": 0.24118986574797951,
+            "two_plus_prob": 0.03175547219035399,
+            "first_scorer_prob": 0.060669064456792716,
             "xg_per_90": 0.25502471169686985,
             "goals_scored": 4,
-            "xg_share": 0.28630430085654923,
+            "xg_share": 0.2511678575235725,
             "minutes": 1214
           },
           {
@@ -5994,13 +5969,13 @@
             "team": "Hull City",
             "position": "DEF",
             "side": "away",
-            "lambda_player": 0.14267400347769293,
-            "anytime_prob": 0.13296332623075535,
-            "two_plus_prob": 0.009259732822114827,
-            "first_scorer_prob": 0.017291128684879746,
+            "lambda_player": 0.12516446197487546,
+            "anytime_prob": 0.11764822266470554,
+            "two_plus_prob": 0.007209137181958286,
+            "first_scorer_prob": 0.013420224116678361,
             "xg_per_90": 0.10384615384615385,
             "goals_scored": 1,
-            "xg_share": 0.12983567131866772,
+            "xg_share": 0.11390170283045731,
             "minutes": 1352
           },
           {
@@ -6020,22 +5995,6 @@
             "minutes": 1360
           },
           {
-            "player_id": 617,
-            "name": "Mohamed-Ali Cho",
-            "web_name": "Cho",
-            "team": "Hull City",
-            "position": "MID",
-            "side": "away",
-            "lambda_player": 0.10883465649900935,
-            "anytime_prob": 0.10312130169679468,
-            "two_plus_prob": 0.005509816645686685,
-            "first_scorer_prob": 0.010229684073867996,
-            "xg_per_90": 0.27251908396946567,
-            "goals_scored": 1,
-            "xg_share": 0.09904131337770164,
-            "minutes": 393
-          },
-          {
             "player_id": 548,
             "name": "Chris Rigg",
             "web_name": "Rigg",
@@ -6052,20 +6011,36 @@
             "minutes": 520
           },
           {
-            "player_id": 279,
-            "name": "Semi Ajayi",
-            "web_name": "Ajayi",
+            "player_id": 617,
+            "name": "Mohamed-Ali Cho",
+            "web_name": "Cho",
             "team": "Hull City",
-            "position": "DEF",
+            "position": "MID",
             "side": "away",
-            "lambda_player": 0.10151804093605074,
-            "anytime_prob": 0.09653512015692933,
-            "two_plus_prob": 0.004817135500736328,
-            "first_scorer_prob": 0.008932544612228735,
-            "xg_per_90": 0.06359007001909613,
+            "lambda_player": 0.09547801907057808,
+            "anytime_prob": 0.09106165925639231,
+            "two_plus_prob": 0.004278027024894535,
+            "first_scorer_prob": 0.007923778383522538,
+            "xg_per_90": 0.27251908396946567,
             "goals_scored": 1,
-            "xg_share": 0.09238307382289818,
-            "minutes": 1571
+            "xg_share": 0.0868865553642591,
+            "minutes": 393
+          },
+          {
+            "player_id": 576,
+            "name": "Elliot Stroud",
+            "web_name": "Stroud",
+            "team": "Hull City",
+            "position": "MID",
+            "side": "away",
+            "lambda_player": 0.09022913503058043,
+            "anytime_prob": 0.08627820438868816,
+            "two_plus_prob": 0.0038338771120906973,
+            "first_scorer_prob": 0.00709481790292803,
+            "xg_per_90": 0.023142857142857142,
+            "goals_scored": 0,
+            "xg_share": 0.08210998523658698,
+            "minutes": 700
           }
         ],
         "match_xg": {
@@ -6076,38 +6051,38 @@
       "odds_comparison": {
         "h2h": {
           "unibet_uk": {
-            "away": 4.0,
-            "home": 2.0,
-            "draw": 3.4
-          },
-          "smarkets": {
-            "away": 4.3,
-            "home": 2.04,
-            "draw": 3.4
-          },
-          "casumo": {
             "away": 3.9,
-            "home": 1.95,
-            "draw": 3.2
-          },
-          "betfred_uk": {
-            "away": 3.75,
-            "home": 2.0,
-            "draw": 3.4
-          },
-          "betway": {
-            "away": 3.8,
-            "home": 2.0,
-            "draw": 3.3
-          },
-          "leovegas": {
-            "away": 3.75,
-            "home": 1.98,
+            "home": 2.05,
             "draw": 3.25
           },
-          "ladbrokes_uk": {
-            "away": 3.7,
+          "smarkets": {
+            "away": 4.1,
+            "home": 2.1,
+            "draw": 3.3
+          },
+          "casumo": {
+            "away": 3.8,
             "home": 2.0,
+            "draw": 3.1
+          },
+          "betfred_uk": {
+            "away": 4.0,
+            "home": 2.0,
+            "draw": 3.25
+          },
+          "betway": {
+            "away": 4.0,
+            "home": 2.0,
+            "draw": 3.25
+          },
+          "leovegas": {
+            "away": 3.7,
+            "home": 2.02,
+            "draw": 3.2
+          },
+          "ladbrokes_uk": {
+            "away": 3.6,
+            "home": 2.05,
             "draw": 3.25
           },
           "boylesports": {
@@ -6116,39 +6091,39 @@
             "draw": 3.3
           },
           "coral": {
-            "away": 3.7,
-            "home": 2.0,
+            "away": 3.6,
+            "home": 2.05,
             "draw": 3.25
           },
           "paddypower": {
-            "away": 4.0,
-            "home": 1.95,
-            "draw": 3.25
+            "away": 3.8,
+            "home": 2.0,
+            "draw": 3.2
           },
           "skybet": {
-            "away": 4.0,
-            "home": 1.95,
+            "away": 3.8,
+            "home": 2.0,
             "draw": 3.2
           },
           "betfair_ex_uk": {
-            "away": 4.3,
-            "home": 2.06,
-            "draw": 3.45
+            "away": 4.1,
+            "home": 2.12,
+            "draw": 3.35
           },
           "betano_uk": {
             "away": 3.5,
-            "home": 1.9,
+            "home": 1.93,
             "draw": 3.25
           },
           "betvictor": {
             "away": 3.5,
-            "home": 1.9,
+            "home": 1.93,
             "draw": 3.25
           },
           "matchbook": {
-            "away": 4.3,
-            "home": 2.06,
-            "draw": 3.45
+            "away": 4.1,
+            "home": 2.12,
+            "draw": 3.35
           },
           "sport888": {
             "away": 3.75,
@@ -6163,7 +6138,7 @@
           "grosvenor": {
             "away": 4.0,
             "home": 1.95,
-            "draw": 3.4
+            "draw": 3.35
           },
           "livescorebet": {
             "away": 3.9,
@@ -6176,23 +6151,23 @@
             "draw": 3.3
           },
           "betfair_sb_uk": {
-            "away": 4.2,
-            "home": 1.95,
+            "away": 3.9,
+            "home": 2.05,
             "draw": 3.3
           }
         },
         "totals": {
           "2.25": {
-            "over": 1.91,
+            "over": 1.95,
             "bookmaker_over": "casumo",
-            "under": 1.8,
+            "under": 1.75,
             "bookmaker_under": "casumo"
           },
           "2.5": {
-            "over": 2.34,
-            "bookmaker_over": "matchbook",
-            "under": 1.72,
-            "bookmaker_under": "matchbook"
+            "over": 2.2,
+            "bookmaker_over": "grosvenor",
+            "under": 1.66,
+            "bookmaker_under": "grosvenor"
           }
         },
         "bookmaker_home": "betfair_ex_uk",
@@ -6214,17 +6189,17 @@
           "half_kelly": 0.0,
           "full_kelly_pct": 0.0,
           "half_kelly_pct": 0.0,
-          "edge": 0.09917857324849011,
+          "edge": 0.08941599668387143,
           "model_prob": 0.32992532649524337,
-          "implied_prob": 0.23074675324675326,
-          "raw_implied_prob": 0.23255813953488372,
-          "expected_value": 0.41867890392954643,
+          "implied_prob": 0.24050932981137194,
+          "raw_implied_prob": 0.24390243902439027,
+          "expected_value": 0.35269383863049764,
           "recommendation": "hold_for_review",
-          "decimal_odds": 4.3,
-          "market_gap_1x2": 0.1261380797621271,
+          "decimal_odds": 4.1,
+          "market_gap_1x2": 0.10961820363770969,
           "market_favourite": "home",
           "hold_reasons": [
-            "model_market_gap_1x2 (0.126 > 0.10)"
+            "model_market_gap_1x2 (0.110 > 0.10)"
           ]
         }
       ]
@@ -6974,123 +6949,129 @@
       "odds_comparison": {
         "h2h": {
           "matchbook": {
-            "away": 3.1,
-            "home": 2.36,
+            "away": 3.25,
+            "home": 2.3,
             "draw": 3.8
           },
           "betvictor": {
-            "away": 2.55,
-            "home": 2.1,
+            "away": 2.62,
+            "home": 2.05,
             "draw": 3.7
           },
           "betfred_uk": {
-            "away": 2.88,
+            "away": 3.0,
             "home": 2.25,
-            "draw": 3.75
+            "draw": 3.6
           },
           "smarkets": {
-            "away": 3.1,
-            "home": 2.36,
+            "away": 3.25,
+            "home": 2.28,
             "draw": 3.8
           },
           "boylesports": {
-            "away": 2.88,
-            "home": 2.25,
-            "draw": 3.75
+            "away": 3.1,
+            "home": 2.2,
+            "draw": 3.6
           },
           "betano_uk": {
-            "away": 2.55,
-            "home": 2.1,
+            "away": 2.62,
+            "home": 2.05,
             "draw": 3.7
           },
           "casumo": {
-            "away": 2.88,
-            "home": 2.25,
-            "draw": 3.4
+            "away": 2.9,
+            "home": 2.2,
+            "draw": 3.5
           },
           "unibet_uk": {
-            "away": 2.9,
+            "away": 3.0,
             "home": 2.25,
             "draw": 3.75
           },
           "betway": {
-            "away": 2.8,
-            "home": 2.25,
-            "draw": 3.75
+            "away": 3.0,
+            "home": 2.2,
+            "draw": 3.6
           },
           "sport888": {
-            "away": 2.8,
-            "home": 2.25,
+            "away": 2.9,
+            "home": 2.2,
             "draw": 3.5
           },
           "leovegas": {
-            "away": 2.8,
-            "home": 2.25,
+            "away": 2.85,
+            "home": 2.2,
             "draw": 3.6
           },
           "paddypower": {
-            "away": 2.88,
-            "home": 2.25,
-            "draw": 3.5
+            "away": 3.0,
+            "home": 2.2,
+            "draw": 3.6
           },
           "skybet": {
-            "away": 2.88,
-            "home": 2.25,
+            "away": 3.0,
+            "home": 2.2,
             "draw": 3.5
           },
           "betfair_ex_uk": {
-            "away": 3.1,
-            "home": 2.36,
+            "away": 3.25,
+            "home": 2.3,
             "draw": 3.8
           },
           "grosvenor": {
-            "away": 2.88,
-            "home": 2.3,
+            "away": 3.0,
+            "home": 2.23,
             "draw": 3.65
           },
           "livescorebet": {
-            "away": 2.8,
-            "home": 2.28,
+            "away": 2.95,
+            "home": 2.18,
             "draw": 3.55
           },
           "virginbet": {
-            "away": 2.8,
-            "home": 2.28,
+            "away": 2.95,
+            "home": 2.18,
             "draw": 3.55
           },
           "williamhill": {
-            "away": 2.8,
-            "home": 2.3,
+            "away": 2.9,
+            "home": 2.2,
             "draw": 3.5
           },
           "coral": {
             "away": 2.9,
-            "home": 2.3,
-            "draw": 3.6
+            "home": 2.25,
+            "draw": 3.7
           },
           "ladbrokes_uk": {
-            "away": 2.87,
-            "home": 2.3,
+            "away": 2.9,
+            "home": 2.25,
             "draw": 3.6
           },
           "betfair_sb_uk": {
-            "away": 2.9,
-            "home": 2.3,
+            "away": 3.1,
+            "home": 2.25,
             "draw": 3.6
           }
         },
         "totals": {
-          "2.5": {
-            "over": 1.64,
-            "bookmaker_over": "matchbook",
-            "under": 2.5,
-            "bookmaker_under": "matchbook"
-          },
           "3.0": {
-            "over": 1.95,
+            "over": 1.91,
             "bookmaker_over": "casumo",
-            "under": 1.73,
+            "under": 1.8,
             "bookmaker_under": "casumo"
+          },
+          "3.5": {
+            "over": 2.3,
+            "bookmaker_over": "leovegas",
+            "under": 1.58,
+            "bookmaker_under": "leovegas"
+          },
+          "2.5": {
+            "over": 1.6,
+            "bookmaker_over": "grosvenor",
+            "under": 2.32,
+            "bookmaker_under": "grosvenor"
           }
         },
         "bookmaker_home": "matchbook",
@@ -7099,7 +7080,26 @@
       },
       "model_disagreement": 0.0024172780474722663,
       "shap_features": [],
-      "value_bets": [],
+      "value_bets": [
+        {
+          "market": "Under 3.5 Goals",
+          "market_type": "over_under",
+          "confidence": "low",
+          "confidence_tier": "low",
+          "bookmaker": "leovegas",
+          "full_kelly": 31.402785179123928,
+          "half_kelly": 15.701392589561964,
+          "full_kelly_pct": 0.031402785179123927,
+          "half_kelly_pct": 0.015701392589561963,
+          "edge": 0.0516554919364316,
+          "model_prob": 0.6444389970910708,
+          "implied_prob": 0.5927835051546392,
+          "raw_implied_prob": 0.6329113924050632,
+          "expected_value": 0.01821361540389188,
+          "recommendation": "bet",
+          "decimal_odds": 1.58
+        }
+      ],
       "narrative": "Bournemouth vs Aston Villa \u2014 Matchweek 19\n\nOur model rates Bournemouth as 40% favorites (fair odds: 2.50), driven primarily by form and recent results. Bournemouth's expected goals stand at 1.6 while Aston Villa are projected for 1.4 xG.\n\nThe match has a 57% chance of going over 2.5 goals, with both teams to score probability at 60%. We expect around 8 total corners and 5 cards.",
       "held_bets": []
     },
@@ -7848,9 +7848,9 @@
       "odds_comparison": {
         "h2h": {
           "betvictor": {
-            "home": 1.65,
+            "home": 1.67,
             "away": 3.6,
-            "draw": 4.0
+            "draw": 3.9
           },
           "betfred_uk": {
             "home": 1.8,
@@ -7859,8 +7859,8 @@
           },
           "smarkets": {
             "home": 1.83,
-            "away": 4.4,
-            "draw": 4.3
+            "away": 4.5,
+            "draw": 4.2
           },
           "boylesports": {
             "home": 1.75,
@@ -7868,17 +7868,17 @@
             "draw": 4.0
           },
           "betano_uk": {
-            "home": 1.65,
+            "home": 1.67,
             "away": 3.6,
-            "draw": 4.0
+            "draw": 3.9
           },
           "casumo": {
-            "home": 1.73,
-            "away": 3.9,
+            "home": 1.75,
+            "away": 4.0,
             "draw": 3.8
           },
           "unibet_uk": {
-            "home": 1.75,
+            "home": 1.78,
             "away": 4.25,
             "draw": 4.0
           },
@@ -7894,8 +7894,8 @@
           },
           "leovegas": {
             "home": 1.75,
-            "away": 4.0,
-            "draw": 3.95
+            "away": 3.95,
+            "draw": 3.9
           },
           "paddypower": {
             "home": 1.75,
@@ -7909,28 +7909,28 @@
           },
           "betfair_ex_uk": {
             "home": 1.83,
-            "away": 4.4,
-            "draw": 4.3
+            "away": 4.5,
+            "draw": 4.2
           },
           "livescorebet": {
-            "home": 1.74,
-            "away": 4.1,
-            "draw": 3.85
+            "home": 1.68,
+            "away": 4.35,
+            "draw": 3.95
           },
           "virginbet": {
-            "home": 1.74,
-            "away": 4.1,
-            "draw": 3.85
+            "home": 1.68,
+            "away": 4.35,
+            "draw": 3.95
           },
           "grosvenor": {
-            "home": 1.76,
-            "away": 4.2,
-            "draw": 4.0
+            "home": 1.7,
+            "away": 4.5,
+            "draw": 4.1
           },
           "matchbook": {
             "home": 1.83,
-            "away": 4.4,
-            "draw": 4.3
+            "away": 4.5,
+            "draw": 4.2
           },
           "williamhill": {
             "home": 1.8,
@@ -7938,8 +7938,8 @@
             "draw": 3.9
           },
           "ladbrokes_uk": {
-            "home": 1.75,
-            "away": 4.2,
+            "home": 1.8,
+            "away": 4.0,
             "draw": 3.9
           },
           "coral": {
@@ -7949,27 +7949,27 @@
           },
           "betfair_sb_uk": {
             "home": 1.75,
-            "away": 4.1,
+            "away": 4.2,
             "draw": 4.0
           }
         },
         "totals": {
           "3.0": {
-            "over": 1.83,
+            "over": 1.85,
             "bookmaker_over": "casumo",
-            "under": 1.83,
+            "under": 1.85,
             "bookmaker_under": "casumo"
           },
           "3.5": {
-            "over": 2.38,
+            "over": 2.54,
             "bookmaker_over": "matchbook",
-            "under": 1.6,
-            "bookmaker_under": "leovegas"
+            "under": 1.62,
+            "bookmaker_under": "matchbook"
           },
           "2.5": {
-            "over": 1.56,
+            "over": 1.55,
             "bookmaker_over": "grosvenor",
-            "under": 2.4,
+            "under": 2.43,
             "bookmaker_under": "grosvenor"
           }
         },
@@ -7983,21 +7983,21 @@
         {
           "market": "Away Win",
           "market_type": "1x2",
-          "confidence": "low",
-          "confidence_tier": "low",
+          "confidence": "medium",
+          "confidence_tier": "medium",
           "bookmaker": "smarkets",
           "full_kelly": 50.0,
           "half_kelly": 25.0,
           "full_kelly_pct": 0.05,
           "half_kelly_pct": 0.025,
-          "edge": 0.0723208415391575,
+          "edge": 0.07744656762594651,
           "model_prob": 0.29817543813512204,
-          "implied_prob": 0.22585459659596455,
-          "raw_implied_prob": 0.22727272727272727,
-          "expected_value": 0.311971927794537,
+          "implied_prob": 0.22072887050917553,
+          "raw_implied_prob": 0.2222222222222222,
+          "expected_value": 0.3417894716080492,
           "recommendation": "bet",
-          "decimal_odds": 4.4,
-          "market_gap_1x2": 0.0866801024253343,
+          "decimal_odds": 4.5,
+          "market_gap_1x2": 0.08641763918437584,
           "market_favourite": "home"
         }
       ],
@@ -8759,9 +8759,9 @@
             "draw": 4.2
           },
           "smarkets": {
-            "home": 1.71,
+            "home": 1.72,
             "away": 5.0,
-            "draw": 4.4
+            "draw": 4.5
           },
           "boylesports": {
             "home": 1.62,
@@ -8775,18 +8775,18 @@
           },
           "casumo": {
             "home": 1.62,
-            "away": 4.2,
-            "draw": 3.9
+            "away": 4.33,
+            "draw": 4.0
           },
           "unibet_uk": {
-            "home": 1.7,
-            "away": 4.5,
+            "home": 1.67,
+            "away": 4.75,
             "draw": 4.25
           },
           "betway": {
             "home": 1.65,
-            "away": 4.33,
-            "draw": 4.2
+            "away": 4.5,
+            "draw": 4.0
           },
           "sport888": {
             "home": 1.65,
@@ -8794,24 +8794,24 @@
             "draw": 4.0
           },
           "leovegas": {
-            "home": 1.67,
-            "away": 4.3,
+            "home": 1.64,
+            "away": 4.4,
             "draw": 4.0
           },
           "paddypower": {
-            "home": 1.65,
+            "home": 1.62,
             "away": 4.5,
             "draw": 4.2
           },
           "skybet": {
-            "home": 1.67,
+            "home": 1.62,
             "away": 4.5,
             "draw": 4.2
           },
           "betfair_ex_uk": {
-            "home": 1.71,
+            "home": 1.72,
             "away": 5.0,
-            "draw": 4.4
+            "draw": 4.5
           },
           "livescorebet": {
             "home": 1.63,
@@ -8829,7 +8829,7 @@
             "draw": 4.1
           },
           "matchbook": {
-            "home": 1.71,
+            "home": 1.72,
             "away": 5.0,
             "draw": 4.4
           },
@@ -8851,7 +8851,7 @@
         },
         "totals": {
           "3.0": {
-            "over": 1.8,
+            "over": 1.85,
             "bookmaker_over": "casumo",
             "under": 1.85,
             "bookmaker_under": "casumo"
